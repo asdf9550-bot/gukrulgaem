@@ -1,5 +1,5 @@
 {
- "fetched_date": "2026-12-01",
+ "fetched_date": "2026-12-02",
  "products": {
   "275d0530-d0ca-4bba-a145-f3eb4241e193": {
    "product_id": "275d0530-d0ca-4bba-a145-f3eb4241e193",
@@ -71,7 +71,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-01T05:42:53+00:00"
+   "fetched_at": "2026-12-02T05:42:53+00:00"
   },
   "3c1f2958-7690-4ddd-b973-bf72cc663f00": {
    "product_id": "3c1f2958-7690-4ddd-b973-bf72cc663f00",
@@ -115,7 +115,7 @@
      "price": 67000,
      "regular": 69800,
      "cut": 4,
-     "sku": null
+     "sku": "0cfa09d2-2891-46b5-9909-542fea0033e2"
     }
    ],
    "editions": [
@@ -135,7 +135,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:23+00:00"
+   "fetched_at": "2026-12-02T05:43:23+00:00"
   },
   "18552a8c-7114-4d87-865d-32e178c0f8ff": {
    "product_id": "18552a8c-7114-4d87-865d-32e178c0f8ff",
@@ -247,7 +247,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:17+00:00"
+   "fetched_at": "2026-12-02T05:43:17+00:00"
   },
   "f20b8f08-9ac8-403f-a101-1f4244391d80": {
    "product_id": "f20b8f08-9ac8-403f-a101-1f4244391d80",
@@ -390,7 +390,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:26+00:00"
+   "fetched_at": "2026-12-02T05:43:33+00:00"
   },
   "30116fa7-1dc5-406c-8ce1-5767c60264a2": {
    "product_id": "30116fa7-1dc5-406c-8ce1-5767c60264a2",
@@ -414,7 +414,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:29+00:00"
+   "fetched_at": "2026-12-02T05:43:05+00:00"
   },
   "cd3500c1-2db8-4915-972b-9be4b92c28ec": {
    "product_id": "cd3500c1-2db8-4915-972b-9be4b92c28ec",
@@ -438,7 +438,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:32+00:00"
+   "fetched_at": "2026-12-02T05:43:45+00:00"
   },
   "c2e8a7c2-2c6d-4f6a-9ce8-4ac4b97f8200": {
    "product_id": "c2e8a7c2-2c6d-4f6a-9ce8-4ac4b97f8200",
@@ -447,18 +447,18 @@
    "base": [
     {
      "name": "스텔라 블레이드",
-     "price": 39800,
+     "price": 59500,
      "regular": 62800,
-     "cut": 37,
+     "cut": 5,
      "sku": "cdc95ab7-e01c-4c02-bc34-a2e4c52cc5a4"
     }
    ],
    "editions": [
     {
      "name": "스텔라 블레이드 컴플리트 에디션",
-     "price": 52800,
+     "price": 79500,
      "regular": 83800,
-     "cut": 37,
+     "cut": 5,
      "sku": "3d476213-1b2c-4822-b0ae-8fad1e1b2d70"
     }
    ],
@@ -470,7 +470,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:35+00:00"
+   "fetched_at": "2026-12-02T05:43:39+00:00"
   },
   "2139b954-cece-48b7-9356-803c130833a4": {
    "product_id": "2139b954-cece-48b7-9356-803c130833a4",
@@ -502,7 +502,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:38+00:00"
+   "fetched_at": "2026-12-02T05:43:02+00:00"
   },
   "a647bff7-44e6-49fe-86ed-8f59d936ee4e": {
    "product_id": "a647bff7-44e6-49fe-86ed-8f59d936ee4e",
@@ -781,7 +781,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:44:14+00:00"
+   "fetched_at": "2026-12-02T05:44:17+00:00"
   },
   "f72e96bd-1691-46b4-bef4-c70172c6635d": {
    "product_id": "f72e96bd-1691-46b4-bef4-c70172c6635d",
@@ -820,7 +820,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:44:20+00:00"
+   "fetched_at": "2026-12-02T05:44:23+00:00"
   },
   "2458af03-e862-4c13-86d1-b7539a5e1b33": {
    "product_id": "2458af03-e862-4c13-86d1-b7539a5e1b33",
@@ -1426,7 +1426,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-11-25T05:42:51+00:00"
+   "fetched_at": "2026-12-02T05:43:20+00:00"
   },
   "45f9e75c-0ceb-42e9-a651-92ea0f9d4d72": {
    "product_id": "45f9e75c-0ceb-42e9-a651-92ea0f9d4d72",
@@ -1802,7 +1802,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-11-16T04:50:27+00:00"
+   "fetched_at": "2026-12-02T05:43:26+00:00"
   },
   "4e30c124-7fd5-4b25-a2b7-6fbb58a1d274": {
    "product_id": "4e30c124-7fd5-4b25-a2b7-6fbb58a1d274",
@@ -1842,7 +1842,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-01T05:43:08+00:00"
+   "fetched_at": "2026-12-02T05:43:08+00:00"
   },
   "b5f3961f-f978-454f-a118-06c6c93be6d9": {
    "product_id": "b5f3961f-f978-454f-a118-06c6c93be6d9",
@@ -1858,7 +1858,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-01T05:43:11+00:00"
+   "fetched_at": "2026-12-02T05:43:12+00:00"
   },
   "b6a5d2ec-024c-49ad-8538-a01a488b79ec": {
    "product_id": "b6a5d2ec-024c-49ad-8538-a01a488b79ec",
@@ -1961,7 +1961,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-01T05:42:50+00:00"
+   "fetched_at": "2026-12-02T05:42:50+00:00"
   },
   "2162155b-fe11-4dfc-9b86-3cedc6d28983": {
    "product_id": "2162155b-fe11-4dfc-9b86-3cedc6d28983",
@@ -2119,7 +2119,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:44:17+00:00"
+   "fetched_at": "2026-12-02T05:44:20+00:00"
   },
   "733ec60a-476c-4d3f-9d49-169eef720915": {
    "product_id": "733ec60a-476c-4d3f-9d49-169eef720915",
@@ -2143,7 +2143,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:44:02+00:00"
+   "fetched_at": "2026-12-02T05:42:47+00:00"
   },
   "34127863-0f2c-4253-8086-e7c42b31591e": {
    "product_id": "34127863-0f2c-4253-8086-e7c42b31591e",
@@ -2271,12 +2271,307 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-01T05:43:50+00:00"
+   "fetched_at": "2026-12-02T05:44:14+00:00"
+  },
+  "84fc34fd-b4a9-4b55-af5f-7c8ef2edddff": {
+   "product_id": "84fc34fd-b4a9-4b55-af5f-7c8ef2edddff",
+   "url": "https://directg.net/game/game_view.html?product_id=84fc34fd-b4a9-4b55-af5f-7c8ef2edddff",
+   "title": "붉은사막 인핸스드",
+   "base": [
+    {
+     "name": "붉은사막 인핸스드",
+     "price": 74800,
+     "regular": 79800,
+     "cut": 6,
+     "sku": null
+    }
+   ],
+   "editions": [
+    {
+     "name": "붉은사막 인핸스드 디럭스 에디션",
+     "price": 86800,
+     "regular": 92800,
+     "cut": 6,
+     "sku": null
+    }
+   ],
+   "appid_hint": 3321460,
+   "region_lock": "kr",
+   "korean": {
+    "subtitle": true,
+    "voice": true,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:29+00:00"
+  },
+  "3aa602b5-cec2-44e8-b261-0c2ae0d5f4d4": {
+   "product_id": "3aa602b5-cec2-44e8-b261-0c2ae0d5f4d4",
+   "url": "https://directg.net/game/game_view.html?product_id=3aa602b5-cec2-44e8-b261-0c2ae0d5f4d4",
+   "title": "빅토리아 3",
+   "base": [
+    {
+     "name": "빅토리아 3",
+     "price": 49800,
+     "regular": 55000,
+     "cut": 9,
+     "sku": "6b65ac0a-fba5-4e7f-8b45-f9ae29478725"
+    }
+   ],
+   "editions": [
+    {
+     "name": "빅토리아 3: 뉴 플레이어 초이스",
+     "price": 69800,
+     "regular": 77000,
+     "cut": 9,
+     "sku": "bded1b70-3dcb-41e0-af87-e902144f0019"
+    },
+    {
+     "name": "빅토리아 3 그랜드 에디션",
+     "price": 79800,
+     "regular": 88000,
+     "cut": 9,
+     "sku": "a38bcb0b-72e0-4cf7-a4f0-0e5d533a91cf"
+    }
+   ],
+   "appid_hint": 529340,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:36+00:00"
+  },
+  "c172f292-ab6b-47bc-9bf9-b8ca6852fb3b": {
+   "product_id": "c172f292-ab6b-47bc-9bf9-b8ca6852fb3b",
+   "url": "https://directg.net/game/game_view.html?product_id=c172f292-ab6b-47bc-9bf9-b8ca6852fb3b",
+   "title": "디제이맥스 리스펙트 V",
+   "base": [
+    {
+     "name": "디제이맥스 리스펙트 V",
+     "price": 44000,
+     "regular": 49800,
+     "cut": 12,
+     "sku": "db5d3f27-1ba2-4796-9da6-777078683508"
+    }
+   ],
+   "editions": [],
+   "appid_hint": null,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:41+00:00"
+  },
+  "a83a1bd9-2a73-4a18-bfb2-cf704552bad8": {
+   "product_id": "a83a1bd9-2a73-4a18-bfb2-cf704552bad8",
+   "url": "https://directg.net/game/game_view.html?product_id=a83a1bd9-2a73-4a18-bfb2-cf704552bad8",
+   "title": "사일런트 힐 에프",
+   "base": [
+    {
+     "name": "사일런트 힐 에프",
+     "price": 19800,
+     "regular": 93300,
+     "cut": 79,
+     "sku": null
+    }
+   ],
+   "editions": [
+    {
+     "name": "사일런트 힐 에프 - 디지털 디럭스",
+     "price": 96800,
+     "regular": 106700,
+     "cut": 9,
+     "sku": "6d064f3f-c114-4a46-a19d-0c200cda1c44"
+    }
+   ],
+   "appid_hint": 2947440,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:47+00:00"
+  },
+  "4b54d3e7-dee4-4d21-9efb-8955bcbc4be3": {
+   "product_id": "4b54d3e7-dee4-4d21-9efb-8955bcbc4be3",
+   "url": "https://directg.net/game/game_view.html?product_id=4b54d3e7-dee4-4d21-9efb-8955bcbc4be3",
+   "title": "언사이티드",
+   "base": [
+    {
+     "name": "언사이티드",
+     "price": 8100,
+     "regular": 20500,
+     "cut": 60,
+     "sku": "c970d592-fa4d-48b3-a897-abdf23bdc231"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 1062110,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:51+00:00"
+  },
+  "0fb01fc4-23f7-4142-9fca-d1300820ace8": {
+   "product_id": "0fb01fc4-23f7-4142-9fca-d1300820ace8",
+   "url": "https://directg.net/game/game_view.html?product_id=0fb01fc4-23f7-4142-9fca-d1300820ace8",
+   "title": "프로젝트 윙맨",
+   "base": [
+    {
+     "name": "프로젝트 윙맨",
+     "price": 12900,
+     "regular": 26000,
+     "cut": 50,
+     "sku": "7d9b1bab-e295-486c-91ba-4063b3bcdf62"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 895870,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:54+00:00"
+  },
+  "26402f0e-8a16-403c-a73e-2dc6d14e8080": {
+   "product_id": "26402f0e-8a16-403c-a73e-2dc6d14e8080",
+   "url": "https://directg.net/game/game_view.html?product_id=26402f0e-8a16-403c-a73e-2dc6d14e8080",
+   "title": "프로데우스",
+   "base": [
+    {
+     "name": "프로데우스",
+     "price": 18100,
+     "regular": 26000,
+     "cut": 30,
+     "sku": "442f1b48-24a3-4a7e-a4ec-94368607de78"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 964800,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:56+00:00"
+  },
+  "cca839ff-309c-4d66-8ec6-0177b303d0c3": {
+   "product_id": "cca839ff-309c-4d66-8ec6-0177b303d0c3",
+   "url": "https://directg.net/game/game_view.html?product_id=cca839ff-309c-4d66-8ec6-0177b303d0c3",
+   "title": "문스카스",
+   "base": [
+    {
+     "name": "문스카스",
+     "price": 8100,
+     "regular": 20500,
+     "cut": 60,
+     "sku": "ae07af25-1f83-44c7-bcf6-d20ba93aca37"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 1374970,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": false,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:43:59+00:00"
+  },
+  "58e8d1bd-3054-4804-8afc-f6188002c7c2": {
+   "product_id": "58e8d1bd-3054-4804-8afc-f6188002c7c2",
+   "url": "https://directg.net/game/game_view.html?product_id=58e8d1bd-3054-4804-8afc-f6188002c7c2",
+   "title": "포리저",
+   "base": [
+    {
+     "name": "포리저",
+     "price": 6100,
+     "regular": 20500,
+     "cut": 70,
+     "sku": "be1e6379-7f41-4d14-af80-ed4ef1638727"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 751780,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:44:03+00:00"
+  },
+  "52fcc6e2-0671-42af-8887-c3c662573cf6": {
+   "product_id": "52fcc6e2-0671-42af-8887-c3c662573cf6",
+   "url": "https://directg.net/game/game_view.html?product_id=52fcc6e2-0671-42af-8887-c3c662573cf6",
+   "title": "카토",
+   "base": [
+    {
+     "name": "카토",
+     "price": 6100,
+     "regular": 20500,
+     "cut": 70,
+     "sku": "e8bada97-5b69-4162-8dda-8101ecd15f68"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 1172450,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:44:05+00:00"
+  },
+  "4b76ad57-3554-4eaf-83c0-287829ebcb7f": {
+   "product_id": "4b76ad57-3554-4eaf-83c0-287829ebcb7f",
+   "url": "https://directg.net/game/game_view.html?product_id=4b76ad57-3554-4eaf-83c0-287829ebcb7f",
+   "title": "보우:월하의 청연",
+   "base": [
+    {
+     "name": "보우:월하의 청연",
+     "price": 13400,
+     "regular": 27000,
+     "cut": 50,
+     "sku": "44eae57c-6fbb-48d1-95d0-c211925c3769"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 1614440,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-02T05:44:08+00:00"
   }
  },
  "last_run": {
-  "at": "2026-12-01T05:44:20+00:00",
-  "ok": 33,
+  "at": "2026-12-02T05:44:23+00:00",
+  "ok": 34,
   "fail": 0,
   "limit": null
  }

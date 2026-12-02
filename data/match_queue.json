@@ -28,6 +28,11 @@
   "price": 47800,
   "candidates": [
    {
+    "appid": 703080,
+    "name": "플래닛 주",
+    "score": 0.89
+   },
+   {
     "appid": 2688950,
     "name": "플래닛 코스터 2",
     "score": 0.67
