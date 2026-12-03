@@ -1,35 +1,25 @@
 {
- "updated_at": "2026-12-03T05:44:30+00:00",
+ "updated_at": "2026-12-03T17:44:41+00:00",
  "items": [
   {
    "source": "epic",
-   "title": "파이어스톤  - 방치 클릭커 온라인 RPG",
-   "status": "now",
-   "start": "2026-11-26T16:00:00.000Z",
-   "end": "2026-12-03T16:00:00.000Z",
-   "url": "https://store.epicgames.com/ko/p/firestone-online-idle-rpg-bfd04b",
-   "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-ed9ba.jpg?resize=1&w=480&quality=medium",
-   "regular_price_krw": 0
-  },
-  {
-   "source": "epic",
-   "title": "Bread and Fred",
-   "status": "now",
-   "start": "2026-11-26T16:00:00.000Z",
-   "end": "2026-12-03T16:00:00.000Z",
-   "url": "https://store.epicgames.com/ko/p/bread-and-fred-1db362",
-   "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg?resize=1&w=480&quality=medium",
-   "regular_price_krw": 15300
-  },
-  {
-   "source": "epic",
    "title": "Strange Antiquities",
-   "status": "upcoming",
+   "status": "now",
    "start": "2026-12-03T16:00:00.000Z",
    "end": "2026-12-10T16:00:00.000Z",
    "url": "https://store.epicgames.com/ko/p/strange-antiquities-e37660",
    "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png?resize=1&w=480&quality=medium",
    "regular_price_krw": 18400
+  },
+  {
+   "source": "epic",
+   "title": "Mystery Game 1 - Holiday Sale 2026",
+   "status": "upcoming",
+   "start": "2026-12-10T16:00:00.000Z",
+   "end": "2026-12-17T16:00:00.000Z",
+   "url": "https://store.epicgames.com/ko/p/[]",
+   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5?resize=1&w=480&quality=medium",
+   "regular_price_krw": 0
   }
  ]
 }
