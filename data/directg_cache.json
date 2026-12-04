@@ -1,5 +1,5 @@
 {
- "fetched_date": "2026-12-03",
+ "fetched_date": "2026-12-04",
  "products": {
   "275d0530-d0ca-4bba-a145-f3eb4241e193": {
    "product_id": "275d0530-d0ca-4bba-a145-f3eb4241e193",
@@ -71,7 +71,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-03T05:42:58+00:00"
+   "fetched_at": "2026-12-04T05:43:00+00:00"
   },
   "3c1f2958-7690-4ddd-b973-bf72cc663f00": {
    "product_id": "3c1f2958-7690-4ddd-b973-bf72cc663f00",
@@ -135,7 +135,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:28+00:00"
+   "fetched_at": "2026-12-04T05:43:24+00:00"
   },
   "18552a8c-7114-4d87-865d-32e178c0f8ff": {
    "product_id": "18552a8c-7114-4d87-865d-32e178c0f8ff",
@@ -247,7 +247,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:22+00:00"
+   "fetched_at": "2026-12-04T05:43:18+00:00"
   },
   "f20b8f08-9ac8-403f-a101-1f4244391d80": {
    "product_id": "f20b8f08-9ac8-403f-a101-1f4244391d80",
@@ -390,7 +390,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:38+00:00"
+   "fetched_at": "2026-12-04T05:43:33+00:00"
   },
   "30116fa7-1dc5-406c-8ce1-5767c60264a2": {
    "product_id": "30116fa7-1dc5-406c-8ce1-5767c60264a2",
@@ -438,7 +438,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:49+00:00"
+   "fetched_at": "2026-12-04T05:43:45+00:00"
   },
   "c2e8a7c2-2c6d-4f6a-9ce8-4ac4b97f8200": {
    "product_id": "c2e8a7c2-2c6d-4f6a-9ce8-4ac4b97f8200",
@@ -470,7 +470,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:44+00:00"
+   "fetched_at": "2026-12-04T05:43:39+00:00"
   },
   "2139b954-cece-48b7-9356-803c130833a4": {
    "product_id": "2139b954-cece-48b7-9356-803c130833a4",
@@ -781,7 +781,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:22+00:00"
+   "fetched_at": "2026-12-04T05:44:15+00:00"
   },
   "f72e96bd-1691-46b4-bef4-c70172c6635d": {
    "product_id": "f72e96bd-1691-46b4-bef4-c70172c6635d",
@@ -820,7 +820,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:29+00:00"
+   "fetched_at": "2026-12-04T05:44:21+00:00"
   },
   "2458af03-e862-4c13-86d1-b7539a5e1b33": {
    "product_id": "2458af03-e862-4c13-86d1-b7539a5e1b33",
@@ -1426,7 +1426,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:25+00:00"
+   "fetched_at": "2026-12-04T05:43:21+00:00"
   },
   "45f9e75c-0ceb-42e9-a651-92ea0f9d4d72": {
    "product_id": "45f9e75c-0ceb-42e9-a651-92ea0f9d4d72",
@@ -1788,7 +1788,7 @@
    "editions": [
     {
      "name": "사이버펑크 2077: 얼티밋 에디션",
-     "price": 37100,
+     "price": 37130,
      "regular": 92830,
      "cut": 60,
      "sku": "1f1847a0-7421-456b-8281-f7fc2414d397"
@@ -1802,7 +1802,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:31+00:00"
+   "fetched_at": "2026-12-04T05:43:27+00:00"
   },
   "4e30c124-7fd5-4b25-a2b7-6fbb58a1d274": {
    "product_id": "4e30c124-7fd5-4b25-a2b7-6fbb58a1d274",
@@ -1842,7 +1842,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-03T05:43:13+00:00"
+   "fetched_at": "2026-12-04T05:43:09+00:00"
   },
   "b5f3961f-f978-454f-a118-06c6c93be6d9": {
    "product_id": "b5f3961f-f978-454f-a118-06c6c93be6d9",
@@ -1858,7 +1858,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-03T05:43:16+00:00"
+   "fetched_at": "2026-12-04T05:43:12+00:00"
   },
   "b6a5d2ec-024c-49ad-8538-a01a488b79ec": {
    "product_id": "b6a5d2ec-024c-49ad-8538-a01a488b79ec",
@@ -1961,7 +1961,7 @@
     "exclusive": false
    },
    "platform": "other",
-   "fetched_at": "2026-12-03T05:42:55+00:00"
+   "fetched_at": "2026-12-04T05:42:57+00:00"
   },
   "2162155b-fe11-4dfc-9b86-3cedc6d28983": {
    "product_id": "2162155b-fe11-4dfc-9b86-3cedc6d28983",
@@ -2119,7 +2119,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:25+00:00"
+   "fetched_at": "2026-12-04T05:44:18+00:00"
   },
   "733ec60a-476c-4d3f-9d49-169eef720915": {
    "product_id": "733ec60a-476c-4d3f-9d49-169eef720915",
@@ -2271,7 +2271,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:19+00:00"
+   "fetched_at": "2026-12-04T05:42:51+00:00"
   },
   "84fc34fd-b4a9-4b55-af5f-7c8ef2edddff": {
    "product_id": "84fc34fd-b4a9-4b55-af5f-7c8ef2edddff",
@@ -2303,7 +2303,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:34+00:00"
+   "fetched_at": "2026-12-04T05:43:30+00:00"
   },
   "3aa602b5-cec2-44e8-b261-0c2ae0d5f4d4": {
    "product_id": "3aa602b5-cec2-44e8-b261-0c2ae0d5f4d4",
@@ -2342,7 +2342,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:40+00:00"
+   "fetched_at": "2026-12-04T05:43:36+00:00"
   },
   "c172f292-ab6b-47bc-9bf9-b8ca6852fb3b": {
    "product_id": "c172f292-ab6b-47bc-9bf9-b8ca6852fb3b",
@@ -2366,7 +2366,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:46+00:00"
+   "fetched_at": "2026-12-04T05:43:42+00:00"
   },
   "a83a1bd9-2a73-4a18-bfb2-cf704552bad8": {
    "product_id": "a83a1bd9-2a73-4a18-bfb2-cf704552bad8",
@@ -2375,9 +2375,9 @@
    "base": [
     {
      "name": "사일런트 힐 에프",
-     "price": 19800,
+     "price": 84800,
      "regular": 93300,
-     "cut": 79,
+     "cut": 9,
      "sku": null
     }
    ],
@@ -2398,7 +2398,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:52+00:00"
+   "fetched_at": "2026-12-04T05:43:48+00:00"
   },
   "4b54d3e7-dee4-4d21-9efb-8955bcbc4be3": {
    "product_id": "4b54d3e7-dee4-4d21-9efb-8955bcbc4be3",
@@ -2422,7 +2422,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:55+00:00"
+   "fetched_at": "2026-12-04T05:43:57+00:00"
   },
   "0fb01fc4-23f7-4142-9fca-d1300820ace8": {
    "product_id": "0fb01fc4-23f7-4142-9fca-d1300820ace8",
@@ -2446,7 +2446,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:43:58+00:00"
+   "fetched_at": "2026-12-04T05:44:00+00:00"
   },
   "26402f0e-8a16-403c-a73e-2dc6d14e8080": {
    "product_id": "26402f0e-8a16-403c-a73e-2dc6d14e8080",
@@ -2470,7 +2470,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:01+00:00"
+   "fetched_at": "2026-12-04T05:44:03+00:00"
   },
   "cca839ff-309c-4d66-8ec6-0177b303d0c3": {
    "product_id": "cca839ff-309c-4d66-8ec6-0177b303d0c3",
@@ -2494,7 +2494,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:05+00:00"
+   "fetched_at": "2026-12-04T05:44:06+00:00"
   },
   "58e8d1bd-3054-4804-8afc-f6188002c7c2": {
    "product_id": "58e8d1bd-3054-4804-8afc-f6188002c7c2",
@@ -2518,7 +2518,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:08+00:00"
+   "fetched_at": "2026-12-04T05:44:09+00:00"
   },
   "52fcc6e2-0671-42af-8887-c3c662573cf6": {
    "product_id": "52fcc6e2-0671-42af-8887-c3c662573cf6",
@@ -2542,7 +2542,7 @@
     "exclusive": false
    },
    "platform": "steam",
-   "fetched_at": "2026-12-03T05:44:10+00:00"
+   "fetched_at": "2026-12-04T05:44:12+00:00"
   },
   "4b76ad57-3554-4eaf-83c0-287829ebcb7f": {
    "product_id": "4b76ad57-3554-4eaf-83c0-287829ebcb7f",
@@ -2567,11 +2567,67 @@
    },
    "platform": "steam",
    "fetched_at": "2026-12-03T05:44:13+00:00"
+  },
+  "c017fcf1-eced-48ce-91f6-6bf46855e9de": {
+   "product_id": "c017fcf1-eced-48ce-91f6-6bf46855e9de",
+   "url": "https://directg.net/game/game_view.html?product_id=c017fcf1-eced-48ce-91f6-6bf46855e9de",
+   "title": "덤스터 갱",
+   "base": [
+    {
+     "name": "덤스터 갱",
+     "price": 9900,
+     "regular": 12500,
+     "cut": 21,
+     "sku": "7c2e6e6a-ccad-4277-8e11-c46bc277e79b"
+    }
+   ],
+   "editions": [],
+   "appid_hint": 2870790,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-04T05:43:54+00:00"
+  },
+  "7662b981-fcba-4f7b-ad17-c0c3b691e212": {
+   "product_id": "7662b981-fcba-4f7b-ad17-c0c3b691e212",
+   "url": "https://directg.net/game/game_view.html?product_id=7662b981-fcba-4f7b-ad17-c0c3b691e212",
+   "title": "엣지 오브 메모리즈",
+   "base": [
+    {
+     "name": "엣지 오브 메모리즈",
+     "price": 27800,
+     "regular": 36500,
+     "cut": 24,
+     "sku": "c4d6e916-fb83-41d3-b6a3-1d2e06d69c2e"
+    }
+   ],
+   "editions": [
+    {
+     "name": "엣지 오브 메모리즈 - 디럭스 에디션",
+     "price": 34800,
+     "regular": 46000,
+     "cut": 24,
+     "sku": "59749daa-c1b5-4beb-bb75-3d0c47951888"
+    }
+   ],
+   "appid_hint": 2738170,
+   "region_lock": "unknown",
+   "korean": {
+    "subtitle": true,
+    "voice": false,
+    "exclusive": false
+   },
+   "platform": "steam",
+   "fetched_at": "2026-12-04T05:43:51+00:00"
   }
  },
  "last_run": {
-  "at": "2026-12-03T05:44:29+00:00",
-  "ok": 34,
+  "at": "2026-12-04T05:44:21+00:00",
+  "ok": 33,
   "fail": 0,
   "limit": null
  }
