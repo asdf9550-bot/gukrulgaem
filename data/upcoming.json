@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T05:42:37+00:00",
+ "updated_at": "2026-12-07T17:40:09+00:00",
  "items": [
   {
    "appid": 4534960,
@@ -23,160 +23,8 @@
     "FLEXUS"
    ],
    "steam_url": "https://store.steampowered.com/app/4534960/",
-   "popular_rank": 27,
+   "popular_rank": 23,
    "wishlist_rank": 2
-  },
-  {
-   "appid": 4139890,
-   "name": "TROLLHEIM: GNOMES",
-   "release_text": "2026년 12월 7일",
-   "release_at": "2026-12-07",
-   "release_precision": "day",
-   "price": null,
-   "korean_support": "none",
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/5c59982e0114da0ff1a7709c3ea0453c26751a32/header_alt_assets_1.jpg?t=1796403083",
-   "platforms": [
-    "windows"
-   ],
-   "short_description": "북유럽 신화에서 영감받은 협동 PVE 생존 제작 어드벤처 속에서 작은 노움이 되어 고대의 살아 숨 쉬는 숲을 탐험하세요. 재료를 모으고, 물건을 제작해 나무 꼭대기 사이에 당신의 노움 가족을 위한 집을 지으세요. 친절하기도, 위험하기도 한 신화 속 존재들도 만날 수 있죠. 혼자 혹은 최대 8명까지 플레이할 수 있습니다.",
-   "developers": [
-    "Trollheim ",
-    "Off-leash Interactive "
-   ],
-   "steam_url": "https://store.steampowered.com/app/4139890/",
-   "popular_rank": 3,
-   "wishlist_rank": null,
-   "advance_access": false,
-   "advance_live": false,
-   "advance_editions": [],
-   "advance_dates": []
-  },
-  {
-   "appid": 2547010,
-   "name": "Mik",
-   "release_text": "2026년 12월 7일",
-   "release_at": "2026-12-07",
-   "release_precision": "day",
-   "price": null,
-   "korean_support": "none",
-   "genres": [
-    "액션",
-    "어드벤처",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/bb45b965274208663aa6d5ed0da252ee4de0eb6a/header.jpg?t=1796594821",
-   "platforms": [
-    "windows",
-    "mac",
-    "linux"
-   ],
-   "short_description": "A narrative first-person platformer set inside a decaying megastructure. Traverse through ruined architecture, solve environmental puzzles, and descend into the depths of a dying world to uncover an unsettling truth.",
-   "developers": [
-    "Stefaaan06"
-   ],
-   "steam_url": "https://store.steampowered.com/app/2547010/",
-   "popular_rank": 9,
-   "wishlist_rank": null,
-   "advance_access": false,
-   "advance_live": false,
-   "advance_editions": [],
-   "advance_dates": []
-  },
-  {
-   "appid": 5138990,
-   "name": "Unharvest",
-   "release_text": "2026년 12월 7일",
-   "release_at": "2026-12-07",
-   "release_precision": "day",
-   "price": null,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796601618",
-   "platforms": [
-    "windows"
-   ],
-   "short_description": "농사를 거꾸로 하는 인크리멘탈 게임에서 주변 모든 것의 생명을 빨아들이세요. 자라는 모든 것을 감염시키고, 역병을 강화하며, 살아 있는 것이 하나도 남지 않을 때까지 세상을 시들게 하세요.",
-   "developers": [
-    "SkorpionDev"
-   ],
-   "steam_url": "https://store.steampowered.com/app/5138990/",
-   "popular_rank": 10,
-   "wishlist_rank": null,
-   "advance_access": false,
-   "advance_live": false,
-   "advance_editions": [],
-   "advance_dates": []
-  },
-  {
-   "appid": 3284200,
-   "name": "Muri: Wildwoods",
-   "release_text": "2026년 12월 7일",
-   "release_at": "2026-12-07",
-   "release_precision": "day",
-   "price": null,
-   "korean_support": "voice_sub",
-   "genres": [
-    "어드벤처",
-    "캐주얼",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796577640",
-   "platforms": [
-    "windows",
-    "linux"
-   ],
-   "short_description": "호기심 많은 청소부 뮤리, 펠레가 되어 섬을 다시 생명으로 가득 채우세요! 귀여운 동물 친구들과 친해지고, 스케치를 모으며, 신비로운 유적을 탐사하여 오염을 씻어내 와일드우드의 숲의 정령을 구하세요! 포근하고 아늑한 청소 시뮬레이션 어드벤쳐가 당신을 기다립니다!",
-   "developers": [
-    "Speldosa Interactive"
-   ],
-   "steam_url": "https://store.steampowered.com/app/3284200/",
-   "popular_rank": 17,
-   "wishlist_rank": null,
-   "advance_access": false,
-   "advance_live": false,
-   "advance_editions": [],
-   "advance_dates": []
-  },
-  {
-   "appid": 5117550,
-   "name": "Fart Together",
-   "release_text": "2026년 12월 7일",
-   "release_at": "2026-12-07",
-   "release_precision": "day",
-   "price": null,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "어드벤처",
-    "캐주얼",
-    "인디",
-    "레이싱"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1796477361",
-   "platforms": [
-    "windows",
-    "mac"
-   ],
-   "short_description": "Fart Together는 방귀의 힘으로 같은 보트를 조종하는 물리 기반 협동 장애물 게임입니다. 클래식 모드에서 2–4명이 함께 장애물을 넘거나, 최대 16명이 참가하는 팀 레이스에서 다른 팀과 겨뤄 보세요.",
-   "developers": [
-    "GamesMrkt"
-   ],
-   "steam_url": "https://store.steampowered.com/app/5117550/",
-   "popular_rank": 20,
-   "wishlist_rank": null,
-   "advance_access": false,
-   "advance_live": false,
-   "advance_editions": [],
-   "advance_dates": []
   },
   {
    "appid": 4150720,
@@ -202,7 +50,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/4150720/",
    "popular_rank": 1,
-   "wishlist_rank": 21,
+   "wishlist_rank": 19,
    "advance_access": false,
    "advance_live": false,
    "advance_editions": [],
@@ -259,7 +107,36 @@
     "Pixelatus"
    ],
    "steam_url": "https://store.steampowered.com/app/2659460/",
-   "popular_rank": 16,
+   "popular_rank": 13,
+   "wishlist_rank": null,
+   "advance_access": false,
+   "advance_live": false,
+   "advance_editions": [],
+   "advance_dates": []
+  },
+  {
+   "appid": 2716830,
+   "name": "Don't Fret",
+   "release_text": "2026년 12월 8일",
+   "release_at": "2026-12-08",
+   "release_precision": "day",
+   "price": null,
+   "korean_support": "none",
+   "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2716830/4e7219a9e7033d739b1a0dd750463e05b1bb04fb/header.jpg?t=1796065972",
+   "platforms": [
+    "windows"
+   ],
+   "short_description": "악몽 같은 음악 학교에 갇힌, 지각이 깃든 기타. 끔찍한 괴물들을 피해 숨고 주의를 돌리며 생존하세요. 진실을 밝혀내기 위해 음악 퍼즐과 조각난 기억들을 조율하며 나아가세요.",
+   "developers": [
+    "Scary Kid Studios"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2716830/",
+   "popular_rank": 21,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -286,7 +163,7 @@
     "KOEI TECMO GAMES CO., LTD."
    ],
    "steam_url": "https://store.steampowered.com/app/2916700/",
-   "popular_rank": 4,
+   "popular_rank": 3,
    "wishlist_rank": null,
    "advance_access": true,
    "advance_live": true,
@@ -326,7 +203,7 @@
     "Lazy Turtle Games"
    ],
    "steam_url": "https://store.steampowered.com/app/5208540/",
-   "popular_rank": 6,
+   "popular_rank": 4,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -353,7 +230,7 @@
     "LEVEL5 Inc."
    ],
    "steam_url": "https://store.steampowered.com/app/3384600/",
-   "popular_rank": 7,
+   "popular_rank": 6,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -373,7 +250,7 @@
     "RPG",
     "시뮬레이션"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796369691",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg?t=1796626122",
    "platforms": [
     "windows"
    ],
@@ -382,7 +259,7 @@
     "Light Worm"
    ],
    "steam_url": "https://store.steampowered.com/app/3797790/",
-   "popular_rank": 19,
+   "popular_rank": 14,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -404,7 +281,7 @@
     "시뮬레이션",
     "전략"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167550/b85de99b473a45766735eafe94d181434c57bc5d/header.jpg?t=1796501553",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5167550/b85de99b473a45766735eafe94d181434c57bc5d/header.jpg?t=1796644525",
    "platforms": [
     "windows",
     "mac",
@@ -415,7 +292,7 @@
     "Samharia Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/5167550/",
-   "popular_rank": 21,
+   "popular_rank": 17,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -447,6 +324,34 @@
     "Millionhare Studios"
    ],
    "steam_url": "https://store.steampowered.com/app/2262630/",
+   "popular_rank": 19,
+   "wishlist_rank": null,
+   "advance_access": false,
+   "advance_live": false,
+   "advance_editions": [],
+   "advance_dates": []
+  },
+  {
+   "appid": 2097940,
+   "name": "Theatre of War: Rearmed",
+   "release_text": "2026년 12월 9일",
+   "release_at": "2026-12-09",
+   "release_precision": "day",
+   "price": null,
+   "korean_support": "sub",
+   "genres": [
+    "전략"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2097940/b885b2dbdb7aada73403ed3700ebd5ba97d171f9/header.jpg?t=1793795879",
+   "platforms": [
+    "windows"
+   ],
+   "short_description": "최신 엔진으로 통합된 ‘Theatre of War’ 시리즈 전작을 아우르며, 제2차 세계대전의 실시간 전투를 지휘하세요. 현대 시스템에 최적화된 전술 전투, 사실적인 탄도 시뮬레이션, 그리고 100개 이상의 미션을 경험해 보세요.",
+   "developers": [
+    "Sergey Solomanichev",
+    "Fulqrum Publishing"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2097940/",
    "popular_rank": 22,
    "wishlist_rank": null,
    "advance_access": false,
@@ -467,7 +372,7 @@
     "시뮬레이션",
     "전략"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796567957",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/be20def0e7a94da0b6b512ed76841153554de996/header.jpg?t=1796647299",
    "platforms": [
     "windows"
    ],
@@ -476,7 +381,7 @@
     "Meltdown Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4824220/",
-   "popular_rank": 11,
+   "popular_rank": 9,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -508,7 +413,7 @@
     "Andy Sztark"
    ],
    "steam_url": "https://store.steampowered.com/app/2828020/",
-   "popular_rank": 13,
+   "popular_rank": 10,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -535,7 +440,7 @@
     "RedOctane Games"
    ],
    "steam_url": "https://store.steampowered.com/app/4452700/",
-   "popular_rank": 14,
+   "popular_rank": 12,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -565,7 +470,7 @@
     "SillyWorks"
    ],
    "steam_url": "https://store.steampowered.com/app/5272700/",
-   "popular_rank": 8,
+   "popular_rank": 7,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -594,7 +499,34 @@
     "Fizzbox"
    ],
    "steam_url": "https://store.steampowered.com/app/3498670/",
-   "popular_rank": 18,
+   "popular_rank": 16,
+   "wishlist_rank": null,
+   "advance_access": false,
+   "advance_live": false,
+   "advance_editions": [],
+   "advance_dates": []
+  },
+  {
+   "appid": 2799050,
+   "name": "Mourning Tide",
+   "release_text": "2026년 12월 11일",
+   "release_at": "2026-12-11",
+   "release_precision": "day",
+   "price": null,
+   "korean_support": "none",
+   "genres": [
+    "어드벤처"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2799050/16caf793c69b41fb6221589c99f20647af01fa3a/header.jpg?t=1796415014",
+   "platforms": [
+    "windows"
+   ],
+   "short_description": "A guilt-ridden fisherman sails into forbidden waters. With every catch, the echoes of his life rise to the surface. Unravel the past, seek redemption’s light, or be consumed by the Mourning Tide. A fishing horror game.",
+   "developers": [
+    "Liquid Squid"
+   ],
+   "steam_url": "https://store.steampowered.com/app/2799050/",
+   "popular_rank": 20,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -623,7 +555,7 @@
     "Hipton"
    ],
    "steam_url": "https://store.steampowered.com/app/3585490/",
-   "popular_rank": 12,
+   "popular_rank": 11,
    "wishlist_rank": null,
    "advance_access": false,
    "advance_live": false,
@@ -653,7 +585,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/5246700/",
    "popular_rank": 5,
-   "wishlist_rank": 62,
+   "wishlist_rank": 60,
    "advance_access": false,
    "advance_live": false,
    "advance_editions": [],
@@ -758,7 +690,7 @@
     "sgthale"
    ],
    "steam_url": "https://store.steampowered.com/app/5072600/",
-   "popular_rank": 52,
+   "popular_rank": 47,
    "wishlist_rank": 23
   },
   {
@@ -1068,7 +1000,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/1586260/",
    "popular_rank": null,
-   "wishlist_rank": 63
+   "wishlist_rank": 64
   },
   {
    "appid": 2090210,
@@ -1299,7 +1231,7 @@
     "캐주얼",
     "시뮬레이션"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/header.jpg?t=1779138020",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426150/90b4672ab1da936ba6c39d21b54e40fd68fb7513/header.jpg?t=1796649775",
    "platforms": [
     "windows"
    ],
@@ -1394,7 +1326,7 @@
     "Naked Rain Studio"
    ],
    "steam_url": "https://store.steampowered.com/app/4814120/",
-   "popular_rank": 25,
+   "popular_rank": 24,
    "wishlist_rank": 66,
    "advance_access": false,
    "advance_live": false,
@@ -1416,7 +1348,7 @@
     "시뮬레이션",
     "앞서 해보기"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517740/28d1bf5419f7e715d062529dcac89b5bece219dd/header.jpg?t=1796329334",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3517740/28d1bf5419f7e715d062529dcac89b5bece219dd/header.jpg?t=1796633152",
    "platforms": [
     "windows"
    ],
@@ -1518,7 +1450,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/3710600/",
    "popular_rank": null,
-   "wishlist_rank": 19,
+   "wishlist_rank": 20,
    "advance_access": false,
    "advance_live": false,
    "advance_editions": [],
@@ -1818,7 +1750,7 @@
     "어드벤처",
     "RPG"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126410/0c5769178889b26efc561d94a9a378580ac1dcb9/header_alt_assets_1_koreana.jpg?t=1796393927",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126410/0c5769178889b26efc561d94a9a378580ac1dcb9/header_alt_assets_1_koreana.jpg?t=1796646212",
    "platforms": [
     "windows"
    ],
@@ -2252,7 +2184,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/2873440/",
    "popular_rank": null,
-   "wishlist_rank": 20
+   "wishlist_rank": 21
   },
   {
    "appid": 2582960,
@@ -2368,7 +2300,7 @@
     "시뮬레이션",
     "전략"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280190/header_koreana.jpg?t=1796334462",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1280190/header_koreana.jpg?t=1796662055",
    "platforms": [
     "windows"
    ],
@@ -2637,7 +2569,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/2239770/",
    "popular_rank": null,
-   "wishlist_rank": 60
+   "wishlist_rank": 61
   },
   {
    "appid": 1373910,
@@ -2660,7 +2592,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/1373910/",
    "popular_rank": null,
-   "wishlist_rank": 61
+   "wishlist_rank": 62
   },
   {
    "appid": 4228810,
@@ -2684,7 +2616,7 @@
    ],
    "steam_url": "https://store.steampowered.com/app/4228810/",
    "popular_rank": null,
-   "wishlist_rank": 64
+   "wishlist_rank": 63
   },
   {
    "appid": 3281420,
@@ -2959,7 +2891,7 @@
     "인디",
     "전략"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669200/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1796307665",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669200/ba1be5e06b4213bdc210aafb0fa151acf9947d34/header.jpg?t=1796650400",
    "platforms": [
     "windows",
     "mac"
@@ -3196,8 +3128,8 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 677,
-   "positive_all": 589,
+   "reviews_all": 708,
+   "positive_all": 609,
    "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/4004820/"
   },
@@ -3220,8 +3152,8 @@
     "windows",
     "mac"
    ],
-   "reviews_all": 6283,
-   "positive_all": 5216,
+   "reviews_all": 6306,
+   "positive_all": 5236,
    "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/4530370/"
   },
@@ -3243,8 +3175,8 @@
     "windows",
     "mac"
    ],
-   "reviews_all": 3527,
-   "positive_all": 2927,
+   "reviews_all": 3548,
+   "positive_all": 2941,
    "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/4459590/"
   },
@@ -3267,63 +3199,16 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 850,
-   "positive_all": 812,
+   "reviews_all": 927,
+   "positive_all": 885,
    "review_desc": "Overwhelmingly Positive",
    "steam_url": "https://store.steampowered.com/app/2870790/"
-  },
-  {
-   "appid": 1752080,
-   "name": "HUNGER",
-   "release_at": "2026-12-03",
-   "sales_rank": 5,
-   "price": 35820,
-   "regular_price": 39800,
-   "discount_pct": 10,
-   "korean_support": "none",
-   "genres": [
-    "액션",
-    "RPG",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 3014,
-   "positive_all": 2270,
-   "review_desc": "Mostly Positive",
-   "steam_url": "https://store.steampowered.com/app/1752080/"
-  },
-  {
-   "appid": 5404010,
-   "name": "Cinderwake",
-   "release_at": "2026-10-30",
-   "sales_rank": 6,
-   "price": 11000,
-   "regular_price": 11000,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "인디",
-    "RPG",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404010/bbadd75548c936150d02e2c21000d8b6cb4a47ab/header.jpg?t=1796034204",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 436,
-   "positive_all": 428,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/5404010/"
   },
   {
    "appid": 5279840,
    "name": "SCRAPSCRAP",
    "release_at": "2026-12-01",
-   "sales_rank": 7,
+   "sales_rank": 5,
    "price": 7160,
    "regular_price": 8950,
    "discount_pct": 20,
@@ -3336,38 +3221,38 @@
     "windows",
     "linux"
    ],
-   "reviews_all": 3305,
-   "positive_all": 3220,
+   "reviews_all": 3560,
+   "positive_all": 3466,
    "review_desc": "Overwhelmingly Positive",
    "steam_url": "https://store.steampowered.com/app/5279840/"
   },
   {
-   "appid": 2272360,
-   "name": "Warhammer 40,000: Dawn of War 4",
-   "release_at": "2026-12-03",
-   "sales_rank": 8,
-   "price": 67700,
-   "regular_price": 67700,
+   "appid": 4115450,
+   "name": "Phantom Blade Zero",
+   "release_at": "2026-10-28",
+   "sales_rank": 6,
+   "price": 69800,
+   "regular_price": 69800,
    "discount_pct": 0,
    "korean_support": "sub",
    "genres": [
     "액션",
-    "전략"
+    "RPG"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
    "platforms": [
     "windows"
    ],
-   "reviews_all": 11679,
-   "positive_all": 9340,
-   "review_desc": "Mostly Positive",
-   "steam_url": "https://store.steampowered.com/app/2272360/"
+   "reviews_all": 265859,
+   "positive_all": 255593,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/4115450/"
   },
   {
    "appid": 1799840,
    "name": "Queen's Domain",
    "release_at": "2026-10-30",
-   "sales_rank": 9,
+   "sales_rank": 7,
    "price": 18000,
    "regular_price": 22500,
    "discount_pct": 20,
@@ -3382,155 +3267,63 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 16538,
-   "positive_all": 15986,
+   "reviews_all": 16646,
+   "positive_all": 16084,
    "review_desc": "Overwhelmingly Positive",
    "steam_url": "https://store.steampowered.com/app/1799840/"
   },
   {
-   "appid": 4115450,
-   "name": "Phantom Blade Zero",
-   "release_at": "2026-10-28",
-   "sales_rank": 10,
-   "price": 69800,
-   "regular_price": 69800,
-   "discount_pct": 0,
-   "korean_support": "sub",
+   "appid": 1752080,
+   "name": "HUNGER",
+   "release_at": "2026-12-03",
+   "sales_rank": 8,
+   "price": 35820,
+   "regular_price": 39800,
+   "discount_pct": 10,
+   "korean_support": "none",
    "genres": [
     "액션",
-    "RPG"
+    "RPG",
+    "앞서 해보기"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
    "platforms": [
     "windows"
    ],
-   "reviews_all": 265440,
-   "positive_all": 255200,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/4115450/"
-  },
-  {
-   "appid": 5527800,
-   "name": "No Asteroids",
-   "release_at": "2026-11-24",
-   "sales_rank": 11,
-   "price": 7160,
-   "regular_price": 8950,
-   "discount_pct": 20,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796320161",
-   "platforms": [
-    "windows",
-    "mac"
-   ],
-   "reviews_all": 3852,
-   "positive_all": 3670,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/5527800/"
-  },
-  {
-   "appid": 5152560,
-   "name": "Quadrillion Carrots",
-   "release_at": "2026-12-03",
-   "sales_rank": 12,
-   "price": 5690,
-   "regular_price": 6700,
-   "discount_pct": 15,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796482172",
-   "platforms": [
-    "windows",
-    "linux"
-   ],
-   "reviews_all": 831,
-   "positive_all": 726,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/5152560/"
-  },
-  {
-   "appid": 5472080,
-   "name": "SHRED A BILLION",
-   "release_at": "2026-11-24",
-   "sales_rank": 13,
-   "price": 6240,
-   "regular_price": 7800,
-   "discount_pct": 20,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 5564,
-   "positive_all": 5395,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/5472080/"
-  },
-  {
-   "appid": 3681610,
-   "name": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라",
-   "release_at": "2026-12-03",
-   "sales_rank": 14,
-   "price": 69800,
-   "regular_price": 69800,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "어드벤처",
-    "RPG"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5efa9e62d38c12d3fbb0e3c52c6c89622d537bfc/header_koreana.jpg?t=1796383469",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 409,
-   "positive_all": 303,
+   "reviews_all": 3168,
+   "positive_all": 2381,
    "review_desc": "Mostly Positive",
-   "steam_url": "https://store.steampowered.com/app/3681610/"
+   "steam_url": "https://store.steampowered.com/app/1752080/"
   },
   {
-   "appid": 2686570,
-   "name": "왈츠앤잼",
-   "release_at": "2026-12-02",
-   "sales_rank": 15,
-   "price": 22950,
-   "regular_price": 27000,
-   "discount_pct": 15,
+   "appid": 5404010,
+   "name": "Cinderwake",
+   "release_at": "2026-10-30",
+   "sales_rank": 9,
+   "price": 11000,
+   "regular_price": 11000,
+   "discount_pct": 0,
    "korean_support": "sub",
    "genres": [
     "액션",
-    "어드벤처",
-    "캐주얼"
+    "인디",
+    "RPG",
+    "앞서 해보기"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/b64566030dcd0842a3f0c8eb4ed21681b828ed85/header.jpg?t=1796465290",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5404010/bbadd75548c936150d02e2c21000d8b6cb4a47ab/header.jpg?t=1796034204",
    "platforms": [
     "windows"
    ],
-   "reviews_all": 165,
-   "positive_all": 161,
+   "reviews_all": 443,
+   "positive_all": 435,
    "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/2686570/"
+   "steam_url": "https://store.steampowered.com/app/5404010/"
   },
   {
    "appid": 4348910,
    "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
    "release_at": "2026-10-28",
-   "sales_rank": 16,
+   "sales_rank": 10,
    "price": 19900,
    "regular_price": 19900,
    "discount_pct": 0,
@@ -3545,8 +3338,8 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 49951,
-   "positive_all": 47577,
+   "reviews_all": 50042,
+   "positive_all": 47666,
    "review_desc": "Overwhelmingly Positive",
    "steam_url": "https://store.steampowered.com/app/4348910/"
   },
@@ -3554,7 +3347,7 @@
    "appid": 5427110,
    "name": "Lost Bitcoin",
    "release_at": "2026-12-04",
-   "sales_rank": 17,
+   "sales_rank": 11,
    "price": 7160,
    "regular_price": 8950,
    "discount_pct": 20,
@@ -3568,65 +3361,87 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 792,
-   "positive_all": 648,
+   "reviews_all": 873,
+   "positive_all": 716,
    "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/5427110/"
   },
   {
-   "appid": 5458210,
-   "name": "How They Built the Pyramids",
-   "release_at": "2026-11-13",
-   "sales_rank": 18,
-   "price": 6700,
-   "regular_price": 6700,
-   "discount_pct": 0,
+   "appid": 5527800,
+   "name": "No Asteroids",
+   "release_at": "2026-11-24",
+   "sales_rank": 12,
+   "price": 7160,
+   "regular_price": 8950,
+   "discount_pct": 20,
    "korean_support": "sub",
    "genres": [
     "캐주얼",
     "인디",
     "시뮬레이션"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1796401694",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 1871,
-   "positive_all": 1811,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/5458210/"
-  },
-  {
-   "appid": 5335510,
-   "name": "Moon Sweepers",
-   "release_at": "2026-10-23",
-   "sales_rank": 19,
-   "price": 9650,
-   "regular_price": 9650,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "캐주얼",
-    "인디",
-    "시뮬레이션",
-    "전략"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/41e1e802dfc069cc245b91043e451a2f9ffa80e3/header.jpg?t=1795596232",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796320161",
    "platforms": [
     "windows",
     "mac"
    ],
-   "reviews_all": 20513,
-   "positive_all": 17226,
+   "reviews_all": 3899,
+   "positive_all": 3715,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/5527800/"
+  },
+  {
+   "appid": 5152560,
+   "name": "Quadrillion Carrots",
+   "release_at": "2026-12-03",
+   "sales_rank": 13,
+   "price": 5690,
+   "regular_price": 6700,
+   "discount_pct": 15,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5152560/b4cfe907d5fa9e665105be17f433183287caedb4/header.jpg?t=1796635621",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "reviews_all": 903,
+   "positive_all": 792,
    "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/5335510/"
+   "steam_url": "https://store.steampowered.com/app/5152560/"
+  },
+  {
+   "appid": 5472080,
+   "name": "SHRED A BILLION",
+   "release_at": "2026-11-24",
+   "sales_rank": 14,
+   "price": 6240,
+   "regular_price": 7800,
+   "discount_pct": 20,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472080/4584864fda356b4d391b69cc2c0ea73bc286db3d/header.jpg?t=1796396945",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 5665,
+   "positive_all": 5494,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/5472080/"
   },
   {
    "appid": 5266240,
    "name": "Potato Please",
    "release_at": "2026-11-03",
-   "sales_rank": 20,
+   "sales_rank": 15,
    "price": 11000,
    "regular_price": 11000,
    "discount_pct": 0,
@@ -3640,62 +3455,62 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 5100,
-   "positive_all": 4697,
+   "reviews_all": 5117,
+   "positive_all": 4710,
    "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/5266240/"
   },
   {
-   "appid": 3161310,
-   "name": "Hela: of Mice & Magic",
-   "release_at": "2026-12-01",
-   "sales_rank": 21,
-   "price": 31870,
-   "regular_price": 37500,
-   "discount_pct": 15,
+   "appid": 5554860,
+   "name": "서울 좀비 시티",
+   "release_at": "2026-12-04",
+   "sales_rank": 16,
+   "price": 4410,
+   "regular_price": 4900,
+   "discount_pct": 10,
    "korean_support": "sub",
    "genres": [
     "어드벤처",
     "인디",
-    "무료 플레이"
+    "RPG"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796310992",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554860/8d7601c98314111457019a48b6f7b347c43577ea/header_koreana.jpg?t=1796374575",
+   "platforms": [
+    "windows",
+    "linux"
+   ],
+   "reviews_all": 20,
+   "positive_all": 20,
+   "review_desc": "Positive",
+   "steam_url": "https://store.steampowered.com/app/5554860/"
+  },
+  {
+   "appid": 2638080,
+   "name": "Annihilated",
+   "release_at": "2026-11-09",
+   "sales_rank": 17,
+   "price": 18000,
+   "regular_price": 18000,
+   "discount_pct": 0,
+   "korean_support": "none",
+   "genres": [
+    "인디",
+    "RPG"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638080/e44c696c243b2fc64b65eb2ef439ef3535ba1e40/header.jpg?t=1794308502",
    "platforms": [
     "windows"
    ],
-   "reviews_all": 469,
-   "positive_all": 339,
-   "review_desc": "Mostly Positive",
-   "steam_url": "https://store.steampowered.com/app/3161310/"
-  },
-  {
-   "appid": 5185890,
-   "name": "Zombies Aren't Real",
-   "release_at": "2026-11-13",
-   "sales_rank": 22,
-   "price": 11000,
-   "regular_price": 11000,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "전략",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185890/cd54755b9d15a2cad33471464fb630d6a5363ff0/header.jpg?t=1795454637",
-   "platforms": [
-    "windows",
-    "mac"
-   ],
-   "reviews_all": 4335,
-   "positive_all": 4159,
+   "reviews_all": 3102,
+   "positive_all": 2969,
    "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/5185890/"
+   "steam_url": "https://store.steampowered.com/app/2638080/"
   },
   {
    "appid": 3419080,
    "name": "The Regreening",
    "release_at": "2026-12-05",
-   "sales_rank": 23,
+   "sales_rank": 18,
    "price": 15750,
    "regular_price": 17500,
    "discount_pct": 10,
@@ -3709,10 +3524,127 @@
    "platforms": [
     "windows"
    ],
-   "reviews_all": 49,
-   "positive_all": 47,
-   "review_desc": "Positive",
+   "reviews_all": 65,
+   "positive_all": 63,
+   "review_desc": "Very Positive",
    "steam_url": "https://store.steampowered.com/app/3419080/"
+  },
+  {
+   "appid": 5458210,
+   "name": "How They Built the Pyramids",
+   "release_at": "2026-11-13",
+   "sales_rank": 19,
+   "price": 6700,
+   "regular_price": 6700,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458210/e8525d1cf30149534fbc6b2ee780a2dddc2f328b/header.jpg?t=1796401694",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 1895,
+   "positive_all": 1834,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/5458210/"
+  },
+  {
+   "appid": 2686570,
+   "name": "왈츠앤잼",
+   "release_at": "2026-12-02",
+   "sales_rank": 20,
+   "price": 22950,
+   "regular_price": 27000,
+   "discount_pct": 15,
+   "korean_support": "sub",
+   "genres": [
+    "액션",
+    "어드벤처",
+    "캐주얼"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2686570/b64566030dcd0842a3f0c8eb4ed21681b828ed85/header.jpg?t=1796465290",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 196,
+   "positive_all": 191,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/2686570/"
+  },
+  {
+   "appid": 4996610,
+   "name": "세븐 데이즈: 낯선 밀실 생활",
+   "release_at": "2026-12-02",
+   "sales_rank": 21,
+   "price": 8910,
+   "regular_price": 9900,
+   "discount_pct": 10,
+   "korean_support": "sub",
+   "genres": [
+    "RPG",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996610/a7a134662bb1f67c99c2f0b704fc6a78f17db097/header_koreana.jpg?t=1796271614",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 227,
+   "positive_all": 216,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/4996610/"
+  },
+  {
+   "appid": 3681610,
+   "name": "드래곤 퀘스트 몬스터즈 4 메마른 나라의 비앙카와 플로라",
+   "release_at": "2026-12-03",
+   "sales_rank": 22,
+   "price": 69800,
+   "regular_price": 69800,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "액션",
+    "어드벤처",
+    "RPG"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5efa9e62d38c12d3fbb0e3c52c6c89622d537bfc/header_koreana.jpg?t=1796383469",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 458,
+   "positive_all": 323,
+   "review_desc": "Mostly Positive",
+   "steam_url": "https://store.steampowered.com/app/3681610/"
+  },
+  {
+   "appid": 4262460,
+   "name": "ROB RUN",
+   "release_at": "2026-11-04",
+   "sales_rank": 23,
+   "price": 0,
+   "regular_price": null,
+   "discount_pct": 0,
+   "korean_support": "none",
+   "genres": [
+    "액션",
+    "대규모 멀티플레이어",
+    "RPG",
+    "시뮬레이션",
+    "무료 플레이",
+    "앞서 해보기"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 166645,
+   "positive_all": 83188,
+   "review_desc": "Mixed",
+   "steam_url": "https://store.steampowered.com/app/4262460/"
   },
   {
    "appid": 5454720,
@@ -3739,32 +3671,352 @@
    "steam_url": "https://store.steampowered.com/app/5454720/"
   },
   {
-   "appid": 4996610,
-   "name": "세븐 데이즈: 낯선 밀실 생활",
-   "release_at": "2026-12-02",
+   "appid": 5185890,
+   "name": "Zombies Aren't Real",
+   "release_at": "2026-11-13",
    "sales_rank": 25,
-   "price": 8910,
-   "regular_price": 9900,
-   "discount_pct": 10,
+   "price": 11000,
+   "regular_price": 11000,
+   "discount_pct": 0,
    "korean_support": "sub",
    "genres": [
-    "RPG",
-    "시뮬레이션"
+    "전략",
+    "앞서 해보기"
    ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4996610/a7a134662bb1f67c99c2f0b704fc6a78f17db097/header_koreana.jpg?t=1796271614",
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5185890/cd54755b9d15a2cad33471464fb630d6a5363ff0/header.jpg?t=1795454637",
+   "platforms": [
+    "windows",
+    "mac"
+   ],
+   "reviews_all": 4347,
+   "positive_all": 4171,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/5185890/"
+  },
+  {
+   "appid": 2272360,
+   "name": "Warhammer 40,000: Dawn of War 4",
+   "release_at": "2026-12-03",
+   "sales_rank": 26,
+   "price": 67700,
+   "regular_price": 67700,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "액션",
+    "전략"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796659705",
    "platforms": [
     "windows"
    ],
-   "reviews_all": 199,
-   "positive_all": 188,
+   "reviews_all": 12057,
+   "positive_all": 9606,
+   "review_desc": "Mostly Positive",
+   "steam_url": "https://store.steampowered.com/app/2272360/"
+  },
+  {
+   "appid": 3432860,
+   "name": "사이코 슬루스",
+   "release_at": "2026-11-04",
+   "sales_rank": 27,
+   "price": 23800,
+   "regular_price": 23800,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432860/b86b3a2adb5ad121484fd3af736f65caead07abd/header_koreana.jpg?t=1796618338",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 3948,
+   "positive_all": 3676,
    "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/4996610/"
+   "steam_url": "https://store.steampowered.com/app/3432860/"
+  },
+  {
+   "appid": 3375990,
+   "name": "PC방 시뮬레이터",
+   "release_at": "2026-10-27",
+   "sales_rank": 28,
+   "price": 16000,
+   "regular_price": 16000,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "전략",
+    "앞서 해보기"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375990/74aa9eda815c238bddf621a4c9959db69a29f9b5/header_koreana.jpg?t=1794880104",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 355,
+   "positive_all": 331,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/3375990/"
+  },
+  {
+   "appid": 3161310,
+   "name": "Hela: of Mice & Magic",
+   "release_at": "2026-12-01",
+   "sales_rank": 29,
+   "price": 31870,
+   "regular_price": 37500,
+   "discount_pct": 15,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796654875",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 484,
+   "positive_all": 348,
+   "review_desc": "Mostly Positive",
+   "steam_url": "https://store.steampowered.com/app/3161310/"
+  },
+  {
+   "appid": 3224600,
+   "name": "Am I Nima",
+   "release_at": "2026-11-27",
+   "sales_rank": 30,
+   "price": 18000,
+   "regular_price": 20000,
+   "discount_pct": 10,
+   "korean_support": "none",
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 3161,
+   "positive_all": 3117,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/3224600/"
+  },
+  {
+   "appid": 4253570,
+   "name": "Reshine",
+   "release_at": "2026-11-26",
+   "sales_rank": 31,
+   "price": 9900,
+   "regular_price": 9900,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 2164,
+   "positive_all": 2075,
+   "review_desc": "Overwhelmingly Positive",
+   "steam_url": "https://store.steampowered.com/app/4253570/"
+  },
+  {
+   "appid": 2715880,
+   "name": "Farmer's Diary",
+   "release_at": "2026-11-26",
+   "sales_rank": 32,
+   "price": 17000,
+   "regular_price": 17000,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2715880/ddfa831d3e0a5acaa0ba7f34c2d48a25ade7dd63/header.jpg?t=1796309258",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 271,
+   "positive_all": 231,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/2715880/"
+  },
+  {
+   "appid": 5478910,
+   "name": "UNKNOWN PASSENGER 47",
+   "release_at": "2026-12-07",
+   "sales_rank": 33,
+   "price": 3110,
+   "regular_price": 3890,
+   "discount_pct": 20,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478910/07716355d82b3c931da01742535e4780084ea5bb/header.jpg?t=1796655619",
+   "platforms": [
+    "windows",
+    "mac"
+   ],
+   "reviews_all": 2,
+   "positive_all": 0,
+   "review_desc": "2 user reviews",
+   "steam_url": "https://store.steampowered.com/app/5478910/"
+  },
+  {
+   "appid": 3600590,
+   "name": "The Last Squad",
+   "release_at": "2026-11-30",
+   "sales_rank": 34,
+   "price": 6930,
+   "regular_price": 9900,
+   "discount_pct": 30,
+   "korean_support": "sub",
+   "genres": [
+    "액션",
+    "앞서 해보기"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3600590/1e5190d451954b40c169b8f8c26f81efbde0659f/header.jpg?t=1796174579",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 27,
+   "positive_all": 23,
+   "review_desc": "Positive",
+   "steam_url": "https://store.steampowered.com/app/3600590/"
+  },
+  {
+   "appid": 4370210,
+   "name": "Split Brain Samsara",
+   "release_at": "2026-11-26",
+   "sales_rank": 35,
+   "price": 8950,
+   "regular_price": 8950,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "캐주얼",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/e50aa4e8bbe598a9f5b8d9c8890dbf4ddbb5e078/header.jpg?t=1795705312",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 237,
+   "positive_all": 214,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/4370210/"
+  },
+  {
+   "appid": 3024130,
+   "name": "동물 마을 레스토랑 이야기",
+   "release_at": "2026-10-26",
+   "sales_rank": 36,
+   "price": 17000,
+   "regular_price": 17000,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "인디",
+    "시뮬레이션",
+    "앞서 해보기"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/5146debe36dba08b8360af206434e698a45f5610/header_koreana.jpg?t=1795433810",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 1565,
+   "positive_all": 1448,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/3024130/"
+  },
+  {
+   "appid": 5138990,
+   "name": "Unharvest",
+   "release_at": "2026-12-07",
+   "sales_rank": 37,
+   "price": 6240,
+   "regular_price": 7800,
+   "discount_pct": 20,
+   "korean_support": "sub",
+   "genres": [
+    "캐주얼",
+    "시뮬레이션"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5138990/a2088347d4eebf4f7b0531c47b948f0343627ce0/header.jpg?t=1796659230",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 15,
+   "positive_all": 13,
+   "review_desc": "Positive",
+   "steam_url": "https://store.steampowered.com/app/5138990/"
+  },
+  {
+   "appid": 3891160,
+   "name": "크라임라이트/CRYMELIGHT",
+   "release_at": "2026-12-01",
+   "sales_rank": 38,
+   "price": 23680,
+   "regular_price": 29600,
+   "discount_pct": 20,
+   "korean_support": "sub",
+   "genres": [
+    "액션",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3891160/94a480b65a72e911aaff1914891be42832db28d9/header.jpg?t=1796193178",
+   "platforms": [
+    "windows"
+   ],
+   "reviews_all": 254,
+   "positive_all": 214,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/3891160/"
+  },
+  {
+   "appid": 3758950,
+   "name": "플레밍 저택의 죽음",
+   "release_at": "2026-11-03",
+   "sales_rank": 39,
+   "price": 18000,
+   "regular_price": 18000,
+   "discount_pct": 0,
+   "korean_support": "sub",
+   "genres": [
+    "어드벤처",
+    "인디"
+   ],
+   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3758950/2b73a40483117da5829b35a78a8ee7e7d3f7f46b/header_koreana.jpg?t=1796378494",
+   "platforms": [
+    "windows",
+    "mac"
+   ],
+   "reviews_all": 862,
+   "positive_all": 720,
+   "review_desc": "Very Positive",
+   "steam_url": "https://store.steampowered.com/app/3758950/"
   },
   {
    "appid": 4264000,
    "name": "오리온 블루",
    "release_at": "2026-11-29",
-   "sales_rank": 26,
+   "sales_rank": 40,
    "price": 16910,
    "regular_price": 19900,
    "discount_pct": 15,
@@ -3785,331 +4037,6 @@
    "positive_all": 166,
    "review_desc": "Mostly Positive",
    "steam_url": "https://store.steampowered.com/app/4264000/"
-  },
-  {
-   "appid": 3224600,
-   "name": "Am I Nima",
-   "release_at": "2026-11-27",
-   "sales_rank": 27,
-   "price": 18000,
-   "regular_price": 20000,
-   "discount_pct": 10,
-   "korean_support": "none",
-   "genres": [
-    "어드벤처",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1795801195",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 3080,
-   "positive_all": 3037,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/3224600/"
-  },
-  {
-   "appid": 5207980,
-   "name": "OUTLIER",
-   "release_at": "2026-12-01",
-   "sales_rank": 28,
-   "price": 5210,
-   "regular_price": 8400,
-   "discount_pct": 38,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "캐주얼",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1796539607",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 60,
-   "positive_all": 56,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/5207980/"
-  },
-  {
-   "appid": 4253570,
-   "name": "Reshine",
-   "release_at": "2026-11-26",
-   "sales_rank": 29,
-   "price": 9900,
-   "regular_price": 9900,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 2133,
-   "positive_all": 2045,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/4253570/"
-  },
-  {
-   "appid": 5546750,
-   "name": "차사 : 황혼의 인도자",
-   "release_at": "2026-11-25",
-   "sales_rank": 30,
-   "price": 11000,
-   "regular_price": 11000,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "인디",
-    "RPG",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546750/482788fafd616ff8c34c614f7a2a52b1c850bcad/header.jpg?t=1796281793",
-   "platforms": [
-    "windows",
-    "mac",
-    "linux"
-   ],
-   "reviews_all": 103,
-   "positive_all": 85,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/5546750/"
-  },
-  {
-   "appid": 2638080,
-   "name": "Annihilated",
-   "release_at": "2026-11-09",
-   "sales_rank": 31,
-   "price": 18000,
-   "regular_price": 18000,
-   "discount_pct": 0,
-   "korean_support": "none",
-   "genres": [
-    "인디",
-    "RPG"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638080/e44c696c243b2fc64b65eb2ef439ef3535ba1e40/header.jpg?t=1794308502",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 3091,
-   "positive_all": 2958,
-   "review_desc": "Overwhelmingly Positive",
-   "steam_url": "https://store.steampowered.com/app/2638080/"
-  },
-  {
-   "appid": 1211600,
-   "name": "ZED ZONE",
-   "release_at": "2026-11-05",
-   "sales_rank": 32,
-   "price": 13500,
-   "regular_price": 13500,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "액션",
-    "인디",
-    "RPG",
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211600/9f1a9bbc7ecdb8e8d1442933aecac950dc4d47a3/header.jpg?t=1795680693",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 5883,
-   "positive_all": 4917,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/1211600/"
-  },
-  {
-   "appid": 3024130,
-   "name": "동물 마을 레스토랑 이야기",
-   "release_at": "2026-10-26",
-   "sales_rank": 33,
-   "price": 17000,
-   "regular_price": 17000,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "어드벤처",
-    "인디",
-    "시뮬레이션",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3024130/5146debe36dba08b8360af206434e698a45f5610/header_koreana.jpg?t=1795433810",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 1563,
-   "positive_all": 1446,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/3024130/"
-  },
-  {
-   "appid": 3375990,
-   "name": "PC방 시뮬레이터",
-   "release_at": "2026-10-27",
-   "sales_rank": 34,
-   "price": 16000,
-   "regular_price": 16000,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼",
-    "인디",
-    "시뮬레이션",
-    "전략",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3375990/74aa9eda815c238bddf621a4c9959db69a29f9b5/header_koreana.jpg?t=1794880104",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 354,
-   "positive_all": 330,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/3375990/"
-  },
-  {
-   "appid": 3446770,
-   "name": "桜降る代に決闘を〜絢爛競演〜",
-   "release_at": "2026-11-29",
-   "sales_rank": 35,
-   "price": 22500,
-   "regular_price": 22500,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "전략",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3446770/0598ff938348206fa98b7bcd8c218cc36a7d0a25/header.jpg?t=1795967518",
-   "platforms": [
-    "windows",
-    "mac"
-   ],
-   "reviews_all": 158,
-   "positive_all": 131,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/3446770/"
-  },
-  {
-   "appid": 4018610,
-   "name": "어 게임 어바웃 디깅 어 홀: 투게더",
-   "release_at": "2026-12-04",
-   "sales_rank": 36,
-   "price": 6700,
-   "regular_price": 6700,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "시뮬레이션"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4018610/6d0cedafa8942457fcc5c424c3406593e969a705/header_koreana.jpg?t=1796392573",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 171,
-   "positive_all": 113,
-   "review_desc": "Mixed",
-   "steam_url": "https://store.steampowered.com/app/4018610/"
-  },
-  {
-   "appid": 4833220,
-   "name": "던전 파밍단",
-   "release_at": "2026-12-04",
-   "sales_rank": 37,
-   "price": 5320,
-   "regular_price": 7600,
-   "discount_pct": 30,
-   "korean_support": "sub",
-   "genres": [
-    "캐주얼"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833220/dc32eded4fbb125401ad89e8863ceb2f33caea8e/header_koreana.jpg?t=1796401066",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 84,
-   "positive_all": 63,
-   "review_desc": "Mostly Positive",
-   "steam_url": "https://store.steampowered.com/app/4833220/"
-  },
-  {
-   "appid": 4370210,
-   "name": "Split Brain Samsara",
-   "release_at": "2026-11-26",
-   "sales_rank": 38,
-   "price": 8950,
-   "regular_price": 8950,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "어드벤처",
-    "캐주얼",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4370210/e50aa4e8bbe598a9f5b8d9c8890dbf4ddbb5e078/header.jpg?t=1795705312",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 230,
-   "positive_all": 207,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/4370210/"
-  },
-  {
-   "appid": 4262460,
-   "name": "ROB RUN",
-   "release_at": "2026-11-04",
-   "sales_rank": 39,
-   "price": 0,
-   "regular_price": null,
-   "discount_pct": 0,
-   "korean_support": "none",
-   "genres": [
-    "액션",
-    "대규모 멀티플레이어",
-    "RPG",
-    "시뮬레이션",
-    "무료 플레이",
-    "앞서 해보기"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 165647,
-   "positive_all": 82707,
-   "review_desc": "Mixed",
-   "steam_url": "https://store.steampowered.com/app/4262460/"
-  },
-  {
-   "appid": 3432860,
-   "name": "사이코 슬루스",
-   "release_at": "2026-11-04",
-   "sales_rank": 40,
-   "price": 23800,
-   "regular_price": 23800,
-   "discount_pct": 0,
-   "korean_support": "sub",
-   "genres": [
-    "어드벤처",
-    "인디"
-   ],
-   "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3432860/b86b3a2adb5ad121484fd3af736f65caead07abd/header_koreana.jpg?t=1796618338",
-   "platforms": [
-    "windows"
-   ],
-   "reviews_all": 3914,
-   "positive_all": 3645,
-   "review_desc": "Very Positive",
-   "steam_url": "https://store.steampowered.com/app/3432860/"
   }
  ]
 }
