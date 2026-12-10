@@ -1,15 +1,6 @@
 [
  {
   "appid": 1091500,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 1011179,
-  "positive_all": 881821,
-  "reviews_ko": 26144,
-  "positive_ko": 20580,
-  "current_players": 52075
- },
- {
-  "appid": 1091500,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 1011419,
   "positive_all": 882049,
@@ -234,6 +225,15 @@
   "current_players": 47433
  },
  {
+  "appid": 1091500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1018492,
+  "positive_all": 888871,
+  "reviews_ko": 26318,
+  "positive_ko": 20747,
+  "current_players": 63188
+ },
+ {
   "appid": 108600,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 486523,
@@ -295,6 +295,15 @@
   "reviews_ko": 12771,
   "positive_ko": 11247,
   "current_players": 29489
+ },
+ {
+  "appid": 108600,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 506395,
+  "positive_all": 474920,
+  "reviews_ko": 12777,
+  "positive_ko": 11252,
+  "current_players": 39186
  },
  {
   "appid": 960170,
@@ -1027,15 +1036,6 @@
  },
  {
   "appid": 1623730,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 493089,
-  "positive_all": 466431,
-  "reviews_ko": 24730,
-  "positive_ko": 23537,
-  "current_players": 42024
- },
- {
-  "appid": 1623730,
   "at": "2026-10-17T17:32:55+00:00",
   "reviews_all": 493168,
   "positive_all": 466509,
@@ -1260,6 +1260,15 @@
   "current_players": 20923
  },
  {
+  "appid": 1623730,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 513792,
+  "positive_all": 486953,
+  "reviews_ko": 25199,
+  "positive_ko": 23996,
+  "current_players": 30716
+ },
+ {
   "appid": 4001890,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 78152,
@@ -1278,13 +1287,13 @@
   "current_players": 24534
  },
  {
-  "appid": 2246340,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 334449,
-  "positive_all": 166612,
-  "reviews_ko": 18330,
-  "positive_ko": 10375,
-  "current_players": 22923
+  "appid": 4001890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 116714,
+  "positive_all": 112099,
+  "reviews_ko": 1894,
+  "positive_ko": 1822,
+  "current_players": 3954
  },
  {
   "appid": 2246340,
@@ -1512,13 +1521,13 @@
   "current_players": 13758
  },
  {
-  "appid": 381210,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 942052,
-  "positive_all": 737118,
-  "reviews_ko": 24358,
-  "positive_ko": 17790,
-  "current_players": 57232
+  "appid": 2246340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 338066,
+  "positive_all": 170185,
+  "reviews_ko": 18475,
+  "positive_ko": 10545,
+  "current_players": 21681
  },
  {
   "appid": 381210,
@@ -1744,6 +1753,15 @@
   "reviews_ko": 24142,
   "positive_ko": 17677,
   "current_players": 39110
+ },
+ {
+  "appid": 381210,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 931652,
+  "positive_all": 729952,
+  "reviews_ko": 24141,
+  "positive_ko": 17676,
+  "current_players": 52036
  },
  {
   "appid": 2651280,
@@ -2683,15 +2701,6 @@
  },
  {
   "appid": 3240220,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 252412,
-  "positive_all": 212839,
-  "reviews_ko": 4482,
-  "positive_ko": 3770,
-  "current_players": 60210
- },
- {
-  "appid": 3240220,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 253345,
   "positive_all": 213751,
@@ -2914,6 +2923,15 @@
   "reviews_ko": 4599,
   "positive_ko": 3883,
   "current_players": 44981
+ },
+ {
+  "appid": 3240220,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 260802,
+  "positive_all": 220846,
+  "reviews_ko": 4600,
+  "positive_ko": 3885,
+  "current_players": 85570
  },
  {
   "appid": 1478500,
@@ -3796,6 +3814,15 @@
   "reviews_ko": 6349,
   "positive_ko": 5624,
   "current_players": 4337
+ },
+ {
+  "appid": 1446780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 129594,
+  "positive_all": 108427,
+  "reviews_ko": 6350,
+  "positive_ko": 5625,
+  "current_players": 7019
  },
  {
   "appid": 648800,
@@ -5347,15 +5374,6 @@
  },
  {
   "appid": 292030,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 920820,
-  "positive_all": 887799,
-  "reviews_ko": 17338,
-  "positive_ko": 16317,
-  "current_players": 11068
- },
- {
-  "appid": 292030,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 921570,
   "positive_all": 888548,
@@ -5580,13 +5598,13 @@
   "current_players": 9809
  },
  {
-  "appid": 3764200,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 188519,
-  "positive_all": 180842,
-  "reviews_ko": 3062,
-  "positive_ko": 2964,
-  "current_players": 4084
+  "appid": 292030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 926928,
+  "positive_all": 893814,
+  "reviews_ko": 17384,
+  "positive_ko": 16364,
+  "current_players": 21048
  },
  {
   "appid": 3764200,
@@ -5814,6 +5832,15 @@
   "current_players": 3538
  },
  {
+  "appid": 3764200,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 208359,
+  "positive_all": 200436,
+  "reviews_ko": 3216,
+  "positive_ko": 3116,
+  "current_players": 4806
+ },
+ {
   "appid": 1304930,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 115832,
@@ -5976,6 +6003,15 @@
   "current_players": 12940
  },
  {
+  "appid": 1304930,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 132274,
+  "positive_all": 122195,
+  "reviews_ko": 926,
+  "positive_ko": 825,
+  "current_players": 13036
+ },
+ {
   "appid": 261550,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 298820,
@@ -6010,15 +6046,6 @@
   "reviews_ko": 3028,
   "positive_ko": 2274,
   "current_players": 19164
- },
- {
-  "appid": 1621690,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 69158,
-  "positive_all": 64298,
-  "reviews_ko": 5704,
-  "positive_ko": 5453,
-  "current_players": 2518
  },
  {
   "appid": 1621690,
@@ -6246,13 +6273,13 @@
   "current_players": 3674
  },
  {
-  "appid": 3357650,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 55175,
-  "positive_all": 53234,
-  "reviews_ko": 3051,
-  "positive_ko": 2951,
-  "current_players": 905
+  "appid": 1621690,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 69618,
+  "positive_all": 64732,
+  "reviews_ko": 5760,
+  "positive_ko": 5508,
+  "current_players": 5098
  },
  {
   "appid": 3357650,
@@ -6478,6 +6505,15 @@
   "reviews_ko": 3228,
   "positive_ko": 3121,
   "current_players": 1134
+ },
+ {
+  "appid": 3357650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 61340,
+  "positive_all": 59308,
+  "reviews_ko": 3231,
+  "positive_ko": 3123,
+  "current_players": 1319
  },
  {
   "appid": 262060,
@@ -8029,15 +8065,6 @@
  },
  {
   "appid": 4108000,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 5888,
-  "positive_all": 5098,
-  "reviews_ko": 193,
-  "positive_ko": 175,
-  "current_players": 1365
- },
- {
-  "appid": 4108000,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 5896,
   "positive_all": 5105,
@@ -8260,6 +8287,15 @@
   "reviews_ko": 234,
   "positive_ko": 215,
   "current_players": 295
+ },
+ {
+  "appid": 4108000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8802,
+  "positive_all": 7909,
+  "reviews_ko": 234,
+  "positive_ko": 215,
+  "current_players": 811
  },
  {
   "appid": 2161700,
@@ -9145,15 +9181,6 @@
  },
  {
   "appid": 3768760,
-  "at": "2026-11-25T05:44:12+00:00",
-  "reviews_all": 53747,
-  "positive_all": 49064,
-  "reviews_ko": 686,
-  "positive_ko": 582,
-  "current_players": 2861
- },
- {
-  "appid": 3768760,
   "at": "2026-11-25T17:42:38+00:00",
   "reviews_all": 54114,
   "positive_all": 49420,
@@ -9376,6 +9403,15 @@
   "reviews_ko": 737,
   "positive_ko": 620,
   "current_players": 2272
+ },
+ {
+  "appid": 3768760,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 58571,
+  "positive_all": 53424,
+  "reviews_ko": 740,
+  "positive_ko": 622,
+  "current_players": 3258
  },
  {
   "appid": 1778820,
@@ -11539,15 +11575,6 @@
  },
  {
   "appid": 2050650,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 285522,
-  "positive_all": 278034,
-  "reviews_ko": 5088,
-  "positive_ko": 4985,
-  "current_players": 12406
- },
- {
-  "appid": 2050650,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 285618,
   "positive_all": 278123,
@@ -11770,6 +11797,15 @@
   "reviews_ko": 5167,
   "positive_ko": 5060,
   "current_players": 6713
+ },
+ {
+  "appid": 2050650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 292186,
+  "positive_all": 284559,
+  "reviews_ko": 5167,
+  "positive_ko": 5060,
+  "current_players": 9479
  },
  {
   "appid": 3595270,
@@ -12484,15 +12520,6 @@
  },
  {
   "appid": 2399830,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 120120,
-  "positive_all": 71993,
-  "reviews_ko": 1024,
-  "positive_ko": 533,
-  "current_players": 21546
- },
- {
-  "appid": 2399830,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 120161,
   "positive_all": 72018,
@@ -12717,6 +12744,15 @@
   "current_players": 13716
  },
  {
+  "appid": 2399830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 123277,
+  "positive_all": 73990,
+  "reviews_ko": 1050,
+  "positive_ko": 548,
+  "current_players": 18468
+ },
+ {
   "appid": 949230,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 92305,
@@ -12859,15 +12895,6 @@
   "reviews_ko": 2017,
   "positive_ko": 1157,
   "current_players": 10209
- },
- {
-  "appid": 1903340,
-  "at": "2026-11-06T17:10:53+00:00",
-  "reviews_all": 282406,
-  "positive_all": 268849,
-  "reviews_ko": 6101,
-  "positive_ko": 5793,
-  "current_players": 4671
  },
  {
   "appid": 1903340,
@@ -13093,6 +13120,15 @@
   "reviews_ko": 6149,
   "positive_ko": 5836,
   "current_players": 2882
+ },
+ {
+  "appid": 1903340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 286103,
+  "positive_all": 272340,
+  "reviews_ko": 6149,
+  "positive_ko": 5836,
+  "current_players": 3673
  },
  {
   "appid": 1888930,
@@ -14166,6 +14202,15 @@
   "current_players": 8315
  },
  {
+  "appid": 582010,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 522040,
+  "positive_all": 463713,
+  "reviews_ko": 34527,
+  "positive_ko": 30252,
+  "current_players": 14363
+ },
+ {
   "appid": 1426210,
   "at": "2026-11-20T17:27:36+00:00",
   "reviews_all": 273838,
@@ -14401,15 +14446,6 @@
  },
  {
   "appid": 1364780,
-  "at": "2026-10-15T17:24:34+00:00",
-  "reviews_all": 81114,
-  "positive_all": 66306,
-  "reviews_ko": 2116,
-  "positive_ko": 1728,
-  "current_players": 27687
- },
- {
-  "appid": 1364780,
   "at": "2026-10-16T05:24:42+00:00",
   "reviews_all": 81158,
   "positive_all": 66320,
@@ -14632,6 +14668,15 @@
   "reviews_ko": 2166,
   "positive_ko": 1743,
   "current_players": 9527
+ },
+ {
+  "appid": 1364780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 84129,
+  "positive_all": 68345,
+  "reviews_ko": 2167,
+  "positive_ko": 1744,
+  "current_players": 19381
  },
  {
   "appid": 2444750,
@@ -15238,15 +15283,6 @@
  },
  {
   "appid": 2399420,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 21476,
-  "positive_all": 16881,
-  "reviews_ko": 283,
-  "positive_ko": 240,
-  "current_players": 1034
- },
- {
-  "appid": 2399420,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 21491,
   "positive_all": 16891,
@@ -15469,6 +15505,15 @@
   "reviews_ko": 293,
   "positive_ko": 245,
   "current_players": 1679
+ },
+ {
+  "appid": 2399420,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 21856,
+  "positive_all": 17225,
+  "reviews_ko": 293,
+  "positive_ko": 245,
+  "current_players": 4689
  },
  {
   "appid": 252490,
@@ -16273,15 +16318,6 @@
  },
  {
   "appid": 594650,
-  "at": "2026-11-02T05:53:50+00:00",
-  "reviews_all": 280950,
-  "positive_all": 206754,
-  "reviews_ko": 2049,
-  "positive_ko": 1539,
-  "current_players": 8231
- },
- {
-  "appid": 594650,
   "at": "2026-11-02T17:37:47+00:00",
   "reviews_all": 280971,
   "positive_all": 206763,
@@ -16506,6 +16542,15 @@
   "current_players": 8667
  },
  {
+  "appid": 594650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 284639,
+  "positive_all": 209796,
+  "reviews_ko": 2067,
+  "positive_ko": 1556,
+  "current_players": 19496
+ },
+ {
   "appid": 3159330,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 40402,
@@ -16684,15 +16729,6 @@
   "reviews_ko": 1365,
   "positive_ko": 1023,
   "current_players": 2583
- },
- {
-  "appid": 3008130,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 73753,
-  "positive_all": 63560,
-  "reviews_ko": 1030,
-  "positive_ko": 792,
-  "current_players": 2802
  },
  {
   "appid": 3008130,
@@ -16918,6 +16954,15 @@
   "reviews_ko": 1046,
   "positive_ko": 806,
   "current_players": 1008
+ },
+ {
+  "appid": 3008130,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 75451,
+  "positive_all": 64924,
+  "reviews_ko": 1046,
+  "positive_ko": 806,
+  "current_players": 1848
  },
  {
   "appid": 728880,
@@ -17908,6 +17953,15 @@
   "reviews_ko": 3898,
   "positive_ko": 3363,
   "current_players": 13579
+ },
+ {
+  "appid": 251570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 405741,
+  "positive_all": 352686,
+  "reviews_ko": 3898,
+  "positive_ko": 3363,
+  "current_players": 20628
  },
  {
   "appid": 1046480,
@@ -19090,15 +19144,6 @@
  },
  {
   "appid": 1659040,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 72445,
-  "positive_all": 63383,
-  "reviews_ko": 686,
-  "positive_ko": 607,
-  "current_players": 2343
- },
- {
-  "appid": 1659040,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 72492,
   "positive_all": 63432,
@@ -19321,6 +19366,15 @@
   "reviews_ko": 688,
   "positive_ko": 607,
   "current_players": 2184
+ },
+ {
+  "appid": 1659040,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 73122,
+  "positive_all": 64013,
+  "reviews_ko": 688,
+  "positive_ko": 607,
+  "current_players": 3444
  },
  {
   "appid": 1295660,
@@ -20106,6 +20160,15 @@
   "current_players": 11006
  },
  {
+  "appid": 526870,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 286403,
+  "positive_all": 278622,
+  "reviews_ko": 4085,
+  "positive_ko": 3957,
+  "current_players": 15210
+ },
+ {
   "appid": 2221490,
   "at": "2026-10-07T14:56:12+00:00",
   "reviews_all": 36935,
@@ -20386,15 +20449,6 @@
  },
  {
   "appid": 3844970,
-  "at": "2026-10-18T05:24:13+00:00",
-  "reviews_all": 5990,
-  "positive_all": 5002,
-  "reviews_ko": 97,
-  "positive_ko": 75,
-  "current_players": 756
- },
- {
-  "appid": 3844970,
   "at": "2026-10-18T17:19:35+00:00",
   "reviews_all": 5999,
   "positive_all": 5007,
@@ -20617,6 +20671,15 @@
   "reviews_ko": 117,
   "positive_ko": 91,
   "current_players": 376
+ },
+ {
+  "appid": 3844970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7558,
+  "positive_all": 6334,
+  "reviews_ko": 117,
+  "positive_ko": 91,
+  "current_players": 360
  },
  {
   "appid": 2161440,
@@ -22141,15 +22204,6 @@
  },
  {
   "appid": 625960,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 36274,
-  "positive_all": 27136,
-  "reviews_ko": 1160,
-  "positive_ko": 880,
-  "current_players": 718
- },
- {
-  "appid": 625960,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 36283,
   "positive_all": 27144,
@@ -22372,6 +22426,15 @@
   "reviews_ko": 1169,
   "positive_ko": 887,
   "current_players": 851
+ },
+ {
+  "appid": 625960,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 36439,
+  "positive_all": 27271,
+  "reviews_ko": 1170,
+  "positive_ko": 888,
+  "current_players": 1202
  },
  {
   "appid": 2129530,
@@ -23337,6 +23400,15 @@
   "current_players": 253
  },
  {
+  "appid": 2288150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4006,
+  "positive_all": 2007,
+  "reviews_ko": 1283,
+  "positive_ko": 705,
+  "current_players": 342
+ },
+ {
   "appid": 1145350,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 123985,
@@ -23461,15 +23533,6 @@
   "reviews_ko": 2122,
   "positive_ko": 2027,
   "current_players": 4250
- },
- {
-  "appid": 1859910,
-  "at": "2026-10-24T17:06:41+00:00",
-  "reviews_all": 38539,
-  "positive_all": 29744,
-  "reviews_ko": 3964,
-  "positive_ko": 3766,
-  "current_players": 8981
  },
  {
   "appid": 1859910,
@@ -23695,6 +23758,15 @@
   "reviews_ko": 4141,
   "positive_ko": 3944,
   "current_players": 544
+ },
+ {
+  "appid": 1859910,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 39526,
+  "positive_all": 30765,
+  "reviews_ko": 4142,
+  "positive_ko": 3945,
+  "current_players": 1216
  },
  {
   "appid": 1222140,
@@ -24049,15 +24121,6 @@
  },
  {
   "appid": 3464370,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 1232,
-  "positive_all": 1218,
-  "reviews_ko": 618,
-  "positive_ko": 612,
-  "current_players": 27
- },
- {
-  "appid": 3464370,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 1233,
   "positive_all": 1219,
@@ -24280,6 +24343,15 @@
   "reviews_ko": 665,
   "positive_ko": 659,
   "current_players": 15
+ },
+ {
+  "appid": 3464370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1298,
+  "positive_all": 1283,
+  "reviews_ko": 665,
+  "positive_ko": 659,
+  "current_players": 19
  },
  {
   "appid": 2369390,
@@ -25120,15 +25192,6 @@
  },
  {
   "appid": 1943950,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 169186,
-  "positive_all": 151654,
-  "reviews_ko": 3006,
-  "positive_ko": 2574,
-  "current_players": 4713
- },
- {
-  "appid": 1943950,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 169211,
   "positive_all": 151674,
@@ -25351,6 +25414,15 @@
   "reviews_ko": 3040,
   "positive_ko": 2600,
   "current_players": 1560
+ },
+ {
+  "appid": 1943950,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 172801,
+  "positive_all": 154750,
+  "reviews_ko": 3041,
+  "positive_ko": 2600,
+  "current_players": 3776
  },
  {
   "appid": 529340,
@@ -27037,15 +27109,6 @@
  },
  {
   "appid": 1190970,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 20298,
-  "positive_all": 17738,
-  "reviews_ko": 363,
-  "positive_ko": 313,
-  "current_players": 2203
- },
- {
-  "appid": 1190970,
   "at": "2026-10-17T17:32:55+00:00",
   "reviews_all": 20300,
   "positive_all": 17740,
@@ -27268,6 +27331,15 @@
   "reviews_ko": 379,
   "positive_ko": 328,
   "current_players": 1995
+ },
+ {
+  "appid": 1190970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 20975,
+  "positive_all": 18368,
+  "reviews_ko": 379,
+  "positive_ko": 328,
+  "current_players": 2501
  },
  {
   "appid": 3105440,
@@ -28242,6 +28314,15 @@
   "current_players": 111
  },
  {
+  "appid": 894020,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 24019,
+  "positive_all": 22304,
+  "reviews_ko": 830,
+  "positive_ko": 769,
+  "current_players": 197
+ },
+ {
   "appid": 477160,
   "at": "2026-10-31T05:30:19+00:00",
   "reviews_all": 227832,
@@ -28477,15 +28558,6 @@
  },
  {
   "appid": 883710,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 227598,
-  "positive_all": 220845,
-  "reviews_ko": 4692,
-  "positive_ko": 4512,
-  "current_players": 4708
- },
- {
-  "appid": 883710,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 227664,
   "positive_all": 220909,
@@ -28708,6 +28780,15 @@
   "reviews_ko": 4735,
   "positive_ko": 4555,
   "current_players": 2409
+ },
+ {
+  "appid": 883710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 231077,
+  "positive_all": 224191,
+  "reviews_ko": 4737,
+  "positive_ko": 4557,
+  "current_players": 3132
  },
  {
   "appid": 255710,
@@ -29647,15 +29728,6 @@
  },
  {
   "appid": 2592160,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 186168,
-  "positive_all": 181480,
-  "reviews_ko": 1297,
-  "positive_ko": 1241,
-  "current_players": 997
- },
- {
-  "appid": 2592160,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 186201,
   "positive_all": 181509,
@@ -29878,6 +29950,15 @@
   "reviews_ko": 1319,
   "positive_ko": 1261,
   "current_players": 1247
+ },
+ {
+  "appid": 2592160,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 188551,
+  "positive_all": 183763,
+  "reviews_ko": 1319,
+  "positive_ko": 1261,
+  "current_players": 1164
  },
  {
   "appid": 2142790,
@@ -31707,6 +31788,15 @@
   "current_players": 1626
  },
  {
+  "appid": 2968420,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12395,
+  "positive_all": 11333,
+  "reviews_ko": 379,
+  "positive_ko": 349,
+  "current_players": 1494
+ },
+ {
   "appid": 594570,
   "at": "2026-11-17T05:00:47+00:00",
   "reviews_all": 121530,
@@ -32734,15 +32824,6 @@
  },
  {
   "appid": 787480,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 45619,
-  "positive_all": 44493,
-  "reviews_ko": 3258,
-  "positive_ko": 3158,
-  "current_players": 1069
- },
- {
-  "appid": 787480,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 45622,
   "positive_all": 44496,
@@ -32965,6 +33046,15 @@
   "reviews_ko": 3272,
   "positive_ko": 3173,
   "current_players": 950
+ },
+ {
+  "appid": 787480,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 46088,
+  "positive_all": 44940,
+  "reviews_ko": 3274,
+  "positive_ko": 3175,
+  "current_players": 1333
  },
  {
   "appid": 3937550,
@@ -34372,15 +34462,6 @@
  },
  {
   "appid": 1643320,
-  "at": "2026-11-26T17:45:02+00:00",
-  "reviews_all": 145211,
-  "positive_all": 116597,
-  "reviews_ko": 1957,
-  "positive_ko": 1217,
-  "current_players": 7062
- },
- {
-  "appid": 1643320,
   "at": "2026-11-27T05:44:16+00:00",
   "reviews_all": 145314,
   "positive_all": 116701,
@@ -34603,6 +34684,15 @@
   "reviews_ko": 1962,
   "positive_ko": 1224,
   "current_players": 2604
+ },
+ {
+  "appid": 1643320,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 146330,
+  "positive_all": 117607,
+  "reviews_ko": 1962,
+  "positive_ko": 1224,
+  "current_players": 6721
  },
  {
   "appid": 2072450,
@@ -34957,15 +35047,6 @@
  },
  {
   "appid": 2401970,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 4956,
-  "positive_all": 4795,
-  "reviews_ko": 470,
-  "positive_ko": 455,
-  "current_players": 197
- },
- {
-  "appid": 2401970,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 4956,
   "positive_all": 4795,
@@ -35190,13 +35271,13 @@
   "current_players": 133
  },
  {
-  "appid": 1371980,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 82592,
-  "positive_all": 65474,
-  "reviews_ko": 2213,
-  "positive_ko": 1696,
-  "current_players": 1429
+  "appid": 2401970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5052,
+  "positive_all": 4884,
+  "reviews_ko": 477,
+  "positive_ko": 459,
+  "current_players": 202
  },
  {
   "appid": 1371980,
@@ -35422,6 +35503,15 @@
   "reviews_ko": 2238,
   "positive_ko": 1709,
   "current_players": 934
+ },
+ {
+  "appid": 1371980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 84303,
+  "positive_all": 67007,
+  "reviews_ko": 2238,
+  "positive_ko": 1709,
+  "current_players": 1605
  },
  {
   "appid": 364360,
@@ -36406,15 +36496,6 @@
  },
  {
   "appid": 275850,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 423876,
-  "positive_all": 361649,
-  "reviews_ko": 3149,
-  "positive_ko": 2409,
-  "current_players": 12790
- },
- {
-  "appid": 275850,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 423994,
   "positive_all": 361759,
@@ -36637,6 +36718,15 @@
   "reviews_ko": 3179,
   "positive_ko": 2436,
   "current_players": 6157
+ },
+ {
+  "appid": 275850,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 432313,
+  "positive_all": 370033,
+  "reviews_ko": 3178,
+  "positive_ko": 2435,
+  "current_players": 7370
  },
  {
   "appid": 2561580,
@@ -38260,15 +38350,6 @@
  },
  {
   "appid": 739630,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 842266,
-  "positive_all": 794660,
-  "reviews_ko": 5867,
-  "positive_ko": 5400,
-  "current_players": 10622
- },
- {
-  "appid": 739630,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 842300,
   "positive_all": 794692,
@@ -38491,6 +38572,15 @@
   "reviews_ko": 5888,
   "positive_ko": 5421,
   "current_players": 11888
+ },
+ {
+  "appid": 739630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 846463,
+  "positive_all": 798512,
+  "reviews_ko": 5888,
+  "positive_ko": 5421,
+  "current_players": 11225
  },
  {
   "appid": 1237970,
@@ -38728,15 +38818,6 @@
  },
  {
   "appid": 1361210,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 141712,
-  "positive_all": 101810,
-  "reviews_ko": 1884,
-  "positive_ko": 1347,
-  "current_players": 4914
- },
- {
-  "appid": 1361210,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 141748,
   "positive_all": 101848,
@@ -38959,6 +39040,15 @@
   "reviews_ko": 1888,
   "positive_ko": 1349,
   "current_players": 21441
+ },
+ {
+  "appid": 1361210,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 142779,
+  "positive_all": 102713,
+  "reviews_ko": 1888,
+  "positive_ko": 1349,
+  "current_players": 19534
  },
  {
   "appid": 412020,
@@ -39205,15 +39295,6 @@
  },
  {
   "appid": 1284190,
-  "at": "2026-10-21T17:24:18+00:00",
-  "reviews_all": 74822,
-  "positive_all": 71855,
-  "reviews_ko": 1345,
-  "positive_ko": 1270,
-  "current_players": 3556
- },
- {
-  "appid": 1284190,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 74836,
   "positive_all": 71869,
@@ -39436,6 +39517,15 @@
   "reviews_ko": 1381,
   "positive_ko": 1306,
   "current_players": 4671
+ },
+ {
+  "appid": 1284190,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 76321,
+  "positive_all": 73316,
+  "reviews_ko": 1383,
+  "positive_ko": 1308,
+  "current_players": 6434
  },
  {
   "appid": 3855540,
@@ -40042,15 +40132,6 @@
  },
  {
   "appid": 2187220,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 4559,
-  "positive_all": 4003,
-  "reviews_ko": 726,
-  "positive_ko": 657,
-  "current_players": 265
- },
- {
-  "appid": 2187220,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 4559,
   "positive_all": 4003,
@@ -40275,6 +40356,15 @@
   "current_players": 202
  },
  {
+  "appid": 2187220,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4621,
+  "positive_all": 4060,
+  "reviews_ko": 735,
+  "positive_ko": 667,
+  "current_players": 222
+ },
+ {
   "appid": 2552430,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 12973,
@@ -40311,13 +40401,13 @@
   "current_players": 1334
  },
  {
-  "appid": 2958130,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 14463,
-  "positive_all": 13490,
-  "reviews_ko": 173,
-  "positive_ko": 151,
-  "current_players": 687
+  "appid": 2552430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13754,
+  "positive_all": 12008,
+  "reviews_ko": 28,
+  "positive_ko": 25,
+  "current_players": 1073
  },
  {
   "appid": 2958130,
@@ -40543,6 +40633,15 @@
   "reviews_ko": 176,
   "positive_ko": 154,
   "current_players": 2304
+ },
+ {
+  "appid": 2958130,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 14724,
+  "positive_all": 13728,
+  "reviews_ko": 176,
+  "positive_ko": 154,
+  "current_players": 2829
  },
  {
   "appid": 2285550,
@@ -40915,15 +41014,6 @@
  },
  {
   "appid": 493520,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 67104,
-  "positive_all": 56252,
-  "reviews_ko": 2897,
-  "positive_ko": 2547,
-  "current_players": 821
- },
- {
-  "appid": 493520,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 67112,
   "positive_all": 56261,
@@ -41146,6 +41236,15 @@
   "reviews_ko": 2905,
   "positive_ko": 2556,
   "current_players": 514
+ },
+ {
+  "appid": 493520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 67370,
+  "positive_all": 56453,
+  "reviews_ko": 2905,
+  "positive_ko": 2556,
+  "current_players": 686
  },
  {
   "appid": 924970,
@@ -42220,15 +42319,6 @@
  },
  {
   "appid": 534380,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 221184,
-  "positive_all": 174050,
-  "reviews_ko": 3381,
-  "positive_ko": 2397,
-  "current_players": 5026
- },
- {
-  "appid": 534380,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 221212,
   "positive_all": 174062,
@@ -42451,6 +42541,15 @@
   "reviews_ko": 3398,
   "positive_ko": 2411,
   "current_players": 2195
+ },
+ {
+  "appid": 534380,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 223456,
+  "positive_all": 175933,
+  "reviews_ko": 3397,
+  "positive_ko": 2411,
+  "current_players": 6761
  },
  {
   "appid": 3949040,
@@ -42949,15 +43048,6 @@
  },
  {
   "appid": 418370,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 129090,
-  "positive_all": 123032,
-  "reviews_ko": 2160,
-  "positive_ko": 2045,
-  "current_players": 2016
- },
- {
-  "appid": 418370,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 129125,
   "positive_all": 123066,
@@ -43180,6 +43270,15 @@
   "reviews_ko": 2173,
   "positive_ko": 2056,
   "current_players": 1055
+ },
+ {
+  "appid": 418370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 130754,
+  "positive_all": 124607,
+  "reviews_ko": 2174,
+  "positive_ko": 2057,
+  "current_players": 1390
  },
  {
   "appid": 1368140,
@@ -43417,15 +43516,6 @@
  },
  {
   "appid": 3124540,
-  "at": "2026-10-25T17:03:33+00:00",
-  "reviews_all": 39308,
-  "positive_all": 37497,
-  "reviews_ko": 337,
-  "positive_ko": 292,
-  "current_players": 7065
- },
- {
-  "appid": 3124540,
   "at": "2026-10-26T05:07:09+00:00",
   "reviews_all": 39377,
   "positive_all": 37564,
@@ -43648,6 +43738,15 @@
   "reviews_ko": 345,
   "positive_ko": 302,
   "current_players": 2639
+ },
+ {
+  "appid": 3124540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 46042,
+  "positive_all": 44131,
+  "reviews_ko": 345,
+  "positive_ko": 302,
+  "current_players": 2566
  },
  {
   "appid": 3751950,
@@ -44866,15 +44965,6 @@
  },
  {
   "appid": 1931770,
-  "at": "2026-10-24T09:44:21+00:00",
-  "reviews_all": 35813,
-  "positive_all": 35173,
-  "reviews_ko": 1199,
-  "positive_ko": 1174,
-  "current_players": 604
- },
- {
-  "appid": 1931770,
   "at": "2026-10-24T17:06:41+00:00",
   "reviews_all": 35828,
   "positive_all": 35187,
@@ -45099,6 +45189,15 @@
   "current_players": 247
  },
  {
+  "appid": 1931770,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 36962,
+  "positive_all": 36299,
+  "reviews_ko": 1244,
+  "positive_ko": 1219,
+  "current_players": 475
+ },
+ {
   "appid": 3641000,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 4561,
@@ -45232,15 +45331,6 @@
   "reviews_ko": 91,
   "positive_ko": 89,
   "current_players": 153
- },
- {
-  "appid": 4244510,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 3643,
-  "positive_all": 3273,
-  "reviews_ko": 291,
-  "positive_ko": 267,
-  "current_players": 763
  },
  {
   "appid": 4244510,
@@ -45466,6 +45556,15 @@
   "reviews_ko": 316,
   "positive_ko": 291,
   "current_players": 236
+ },
+ {
+  "appid": 4244510,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4670,
+  "positive_all": 4257,
+  "reviews_ko": 316,
+  "positive_ko": 291,
+  "current_players": 431
  },
  {
   "appid": 1172620,
@@ -46168,6 +46267,15 @@
   "reviews_ko": 241,
   "positive_ko": 208,
   "current_players": 8293
+ },
+ {
+  "appid": 2186680,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 50905,
+  "positive_all": 44882,
+  "reviews_ko": 241,
+  "positive_ko": 208,
+  "current_players": 12837
  },
  {
   "appid": 673750,
@@ -47107,15 +47215,6 @@
  },
  {
   "appid": 2668510,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 22451,
-  "positive_all": 20770,
-  "reviews_ko": 319,
-  "positive_ko": 272,
-  "current_players": 676
- },
- {
-  "appid": 2668510,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 22463,
   "positive_all": 20780,
@@ -47338,6 +47437,15 @@
   "reviews_ko": 327,
   "positive_ko": 279,
   "current_players": 1536
+ },
+ {
+  "appid": 2668510,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 23256,
+  "positive_all": 21515,
+  "reviews_ko": 328,
+  "positive_ko": 280,
+  "current_players": 1721
  },
  {
   "appid": 2379780,
@@ -48339,6 +48447,15 @@
   "current_players": 1344
  },
  {
+  "appid": 1384160,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 67814,
+  "positive_all": 59641,
+  "reviews_ko": 2774,
+  "positive_ko": 2248,
+  "current_players": 1341
+ },
+ {
   "appid": 2407270,
   "at": "2026-11-26T17:45:02+00:00",
   "reviews_all": 37685,
@@ -48583,15 +48700,6 @@
  },
  {
   "appid": 4421010,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 13244,
-  "positive_all": 12812,
-  "reviews_ko": 360,
-  "positive_ko": 340,
-  "current_players": 866
- },
- {
-  "appid": 4421010,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 13280,
   "positive_all": 12846,
@@ -48814,6 +48922,15 @@
   "reviews_ko": 427,
   "positive_ko": 404,
   "current_players": 487
+ },
+ {
+  "appid": 4421010,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 16133,
+  "positive_all": 15615,
+  "reviews_ko": 427,
+  "positive_ko": 404,
+  "current_players": 498
  },
  {
   "appid": 2185060,
@@ -49192,6 +49309,15 @@
   "reviews_ko": 293,
   "positive_ko": 189,
   "current_players": 2540
+ },
+ {
+  "appid": 3058630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 22485,
+  "positive_all": 13359,
+  "reviews_ko": 297,
+  "positive_ko": 192,
+  "current_players": 6913
  },
  {
   "appid": 3314790,
@@ -49699,15 +49825,6 @@
  },
  {
   "appid": 548430,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 381346,
-  "positive_all": 370286,
-  "reviews_ko": 3485,
-  "positive_ko": 3339,
-  "current_players": 7013
- },
- {
-  "appid": 548430,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 381361,
   "positive_all": 370303,
@@ -49930,6 +50047,15 @@
   "reviews_ko": 3501,
   "positive_ko": 3354,
   "current_players": 8195
+ },
+ {
+  "appid": 548430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 385955,
+  "positive_all": 374799,
+  "reviews_ko": 3500,
+  "positive_ko": 3353,
+  "current_players": 12294
  },
  {
   "appid": 379430,
@@ -50176,15 +50302,6 @@
  },
  {
   "appid": 1169040,
-  "at": "2026-10-29T05:37:54+00:00",
-  "reviews_all": 29368,
-  "positive_all": 27208,
-  "reviews_ko": 650,
-  "positive_ko": 557,
-  "current_players": 536
- },
- {
-  "appid": 1169040,
   "at": "2026-10-29T17:31:06+00:00",
   "reviews_all": 29371,
   "positive_all": 27210,
@@ -50407,6 +50524,15 @@
   "reviews_ko": 662,
   "positive_ko": 568,
   "current_players": 903
+ },
+ {
+  "appid": 1169040,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 29812,
+  "positive_all": 27623,
+  "reviews_ko": 663,
+  "positive_ko": 569,
+  "current_players": 1067
  },
  {
   "appid": 1940340,
@@ -51580,15 +51706,6 @@
  },
  {
   "appid": 2567870,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 64765,
-  "positive_all": 58026,
-  "reviews_ko": 2611,
-  "positive_ko": 2296,
-  "current_players": 5526
- },
- {
-  "appid": 2567870,
   "at": "2026-10-17T05:24:08+00:00",
   "reviews_all": 64778,
   "positive_all": 58040,
@@ -51813,13 +51930,13 @@
   "current_players": 805
  },
  {
-  "appid": 2688950,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 15375,
-  "positive_all": 11514,
-  "reviews_ko": 239,
-  "positive_ko": 157,
-  "current_players": 690
+  "appid": 2567870,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 65868,
+  "positive_all": 58967,
+  "reviews_ko": 2632,
+  "positive_ko": 2319,
+  "current_players": 2751
  },
  {
   "appid": 2688950,
@@ -52045,6 +52162,15 @@
   "reviews_ko": 240,
   "positive_ko": 158,
   "current_players": 936
+ },
+ {
+  "appid": 2688950,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15473,
+  "positive_all": 11586,
+  "reviews_ko": 240,
+  "positive_ko": 158,
+  "current_players": 1463
  },
  {
   "appid": 1488490,
@@ -52570,15 +52696,6 @@
  },
  {
   "appid": 1196590,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 156281,
-  "positive_all": 149457,
-  "reviews_ko": 2577,
-  "positive_ko": 2478,
-  "current_players": 2688
- },
- {
-  "appid": 1196590,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 156315,
   "positive_all": 149490,
@@ -52801,6 +52918,15 @@
   "reviews_ko": 2595,
   "positive_ko": 2496,
   "current_players": 1344
+ },
+ {
+  "appid": 1196590,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 159689,
+  "positive_all": 152773,
+  "reviews_ko": 2595,
+  "positive_ko": 2496,
+  "current_players": 2084
  },
  {
   "appid": 2950790,
@@ -53272,15 +53398,6 @@
  },
  {
   "appid": 312520,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 58370,
-  "positive_all": 54684,
-  "reviews_ko": 1273,
-  "positive_ko": 1149,
-  "current_players": 1210
- },
- {
-  "appid": 312520,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 58375,
   "positive_all": 54689,
@@ -53503,6 +53620,15 @@
   "reviews_ko": 1297,
   "positive_ko": 1171,
   "current_players": 836
+ },
+ {
+  "appid": 312520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 59395,
+  "positive_all": 55551,
+  "reviews_ko": 1300,
+  "positive_ko": 1173,
+  "current_players": 982
  },
  {
   "appid": 2057760,
@@ -54045,6 +54171,15 @@
   "current_players": 922
  },
  {
+  "appid": 2239710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10541,
+  "positive_all": 9444,
+  "reviews_ko": 747,
+  "positive_ko": 669,
+  "current_players": 1252
+ },
+ {
   "appid": 774181,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 27110,
@@ -54349,6 +54484,15 @@
   "reviews_ko": 85,
   "positive_ko": 73,
   "current_players": 79
+ },
+ {
+  "appid": 2825530,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5783,
+  "positive_all": 5284,
+  "reviews_ko": 85,
+  "positive_ko": 73,
+  "current_players": 164
  },
  {
   "appid": 2288630,
@@ -55045,15 +55189,6 @@
  },
  {
   "appid": 952060,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 128322,
-  "positive_all": 107170,
-  "reviews_ko": 2390,
-  "positive_ko": 1938,
-  "current_players": 881
- },
- {
-  "appid": 952060,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 128334,
   "positive_all": 107176,
@@ -55278,6 +55413,15 @@
   "current_players": 617
  },
  {
+  "appid": 952060,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 130053,
+  "positive_all": 108667,
+  "reviews_ko": 2412,
+  "positive_ko": 1961,
+  "current_players": 913
+ },
+ {
   "appid": 460950,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 76285,
@@ -55411,15 +55555,6 @@
   "reviews_ko": 3556,
   "positive_ko": 3436,
   "current_players": 177
- },
- {
-  "appid": 391540,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 346338,
-  "positive_all": 334257,
-  "reviews_ko": 10778,
-  "positive_ko": 10414,
-  "current_players": 1131
  },
  {
   "appid": 391540,
@@ -55647,6 +55782,15 @@
   "current_players": 1107
  },
  {
+  "appid": 391540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 350184,
+  "positive_all": 337972,
+  "reviews_ko": 10930,
+  "positive_ko": 10571,
+  "current_players": 1696
+ },
+ {
   "appid": 3834090,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 10179,
@@ -55807,6 +55951,15 @@
   "reviews_ko": 405,
   "positive_ko": 352,
   "current_players": 247
+ },
+ {
+  "appid": 3834090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11880,
+  "positive_all": 9953,
+  "reviews_ko": 405,
+  "positive_ko": 352,
+  "current_players": 270
  },
  {
   "appid": 4210580,
@@ -56169,6 +56322,15 @@
   "current_players": 323
  },
  {
+  "appid": 363150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7649,
+  "positive_all": 4447,
+  "reviews_ko": 1663,
+  "positive_ko": 1126,
+  "current_players": 361
+ },
+ {
   "appid": 2300320,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 59371,
@@ -56503,15 +56665,6 @@
  },
  {
   "appid": 1243830,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 8527,
-  "positive_all": 6214,
-  "reviews_ko": 211,
-  "positive_ko": 146,
-  "current_players": 341
- },
- {
-  "appid": 1243830,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 8531,
   "positive_all": 6216,
@@ -56734,6 +56887,15 @@
   "reviews_ko": 212,
   "positive_ko": 147,
   "current_players": 456
+ },
+ {
+  "appid": 1243830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8606,
+  "positive_all": 6273,
+  "reviews_ko": 212,
+  "positive_ko": 147,
+  "current_players": 1028
  },
  {
   "appid": 1693980,
@@ -57751,6 +57913,15 @@
   "reviews_ko": 521,
   "positive_ko": 464,
   "current_players": 227
+ },
+ {
+  "appid": 2914150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5664,
+  "positive_all": 5283,
+  "reviews_ko": 522,
+  "positive_ko": 465,
+  "current_players": 389
  },
  {
   "appid": 12210,
@@ -59968,15 +60139,6 @@
  },
  {
   "appid": 646570,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 219820,
-  "positive_all": 214213,
-  "reviews_ko": 10304,
-  "positive_ko": 10111,
-  "current_players": 7378
- },
- {
-  "appid": 646570,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 219830,
   "positive_all": 214223,
@@ -60199,6 +60361,15 @@
   "reviews_ko": 10335,
   "positive_ko": 10138,
   "current_players": 5729
+ },
+ {
+  "appid": 646570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 221039,
+  "positive_all": 215386,
+  "reviews_ko": 10335,
+  "positive_ko": 10138,
+  "current_players": 6589
  },
  {
   "appid": 3213850,
@@ -60571,15 +60742,6 @@
  },
  {
   "appid": 1151340,
-  "at": "2026-11-24T17:45:03+00:00",
-  "reviews_all": 141951,
-  "positive_all": 102085,
-  "reviews_ko": 1841,
-  "positive_ko": 1261,
-  "current_players": 5530
- },
- {
-  "appid": 1151340,
   "at": "2026-11-25T05:44:12+00:00",
   "reviews_all": 142002,
   "positive_all": 102130,
@@ -60802,6 +60964,15 @@
   "reviews_ko": 1847,
   "positive_ko": 1266,
   "current_players": 7479
+ },
+ {
+  "appid": 1151340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 142927,
+  "positive_all": 102716,
+  "reviews_ko": 1847,
+  "positive_ko": 1266,
+  "current_players": 1014
  },
  {
   "appid": 1790600,
@@ -61354,15 +61525,6 @@
  },
  {
   "appid": 1941540,
-  "at": "2026-10-22T17:23:53+00:00",
-  "reviews_all": 31027,
-  "positive_all": 22662,
-  "reviews_ko": 295,
-  "positive_ko": 162,
-  "current_players": 510
- },
- {
-  "appid": 1941540,
   "at": "2026-11-24T05:44:21+00:00",
   "reviews_all": 31846,
   "positive_all": 23246,
@@ -61585,6 +61747,15 @@
   "reviews_ko": 306,
   "positive_ko": 166,
   "current_players": 548
+ },
+ {
+  "appid": 1941540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 32444,
+  "positive_all": 23635,
+  "reviews_ko": 306,
+  "positive_ko": 166,
+  "current_players": 574
  },
  {
   "appid": 898750,
@@ -63423,6 +63594,15 @@
   "current_players": 3512
  },
  {
+  "appid": 1217060,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 104239,
+  "positive_all": 96950,
+  "reviews_ko": 4896,
+  "positive_ko": 4613,
+  "current_players": 4404
+ },
+ {
   "appid": 1149460,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 69037,
@@ -63766,15 +63946,6 @@
  },
  {
   "appid": 588650,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 184688,
-  "positive_all": 179157,
-  "reviews_ko": 2859,
-  "positive_ko": 2707,
-  "current_players": 2639
- },
- {
-  "appid": 588650,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 184694,
   "positive_all": 179163,
@@ -63997,6 +64168,15 @@
   "reviews_ko": 2867,
   "positive_ko": 2715,
   "current_players": 1929
+ },
+ {
+  "appid": 588650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 185711,
+  "positive_all": 180141,
+  "reviews_ko": 2867,
+  "positive_ko": 2715,
+  "current_players": 2374
  },
  {
   "appid": 2904000,
@@ -64593,13 +64773,13 @@
   "current_players": 4217
  },
  {
-  "appid": 239140,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 498126,
-  "positive_all": 474358,
-  "reviews_ko": 7181,
-  "positive_ko": 6565,
-  "current_players": 7301
+  "appid": 686060,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 72825,
+  "positive_all": 67194,
+  "reviews_ko": 402,
+  "positive_ko": 353,
+  "current_players": 5031
  },
  {
   "appid": 239140,
@@ -64825,6 +65005,15 @@
   "reviews_ko": 7192,
   "positive_ko": 6574,
   "current_players": 2554
+ },
+ {
+  "appid": 239140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 501753,
+  "positive_all": 477733,
+  "reviews_ko": 7195,
+  "positive_ko": 6575,
+  "current_players": 5260
  },
  {
   "appid": 3156770,
@@ -65194,6 +65383,15 @@
   "reviews_ko": 1909,
   "positive_ko": 1714,
   "current_players": 1622
+ },
+ {
+  "appid": 1527950,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 36686,
+  "positive_all": 31151,
+  "reviews_ko": 1909,
+  "positive_ko": 1714,
+  "current_players": 2982
  },
  {
   "appid": 582160,
@@ -66097,15 +66295,6 @@
  },
  {
   "appid": 1341290,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 19129,
-  "positive_all": 17291,
-  "reviews_ko": 1176,
-  "positive_ko": 1035,
-  "current_players": 200
- },
- {
-  "appid": 1341290,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 19129,
   "positive_all": 17291,
@@ -66328,6 +66517,15 @@
   "reviews_ko": 1181,
   "positive_ko": 1039,
   "current_players": 119
+ },
+ {
+  "appid": 1341290,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 19301,
+  "positive_all": 17432,
+  "reviews_ko": 1181,
+  "positive_ko": 1039,
+  "current_players": 233
  },
  {
   "appid": 2062430,
@@ -66654,6 +66852,15 @@
   "current_players": 306
  },
  {
+  "appid": 4450620,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3040,
+  "positive_all": 2714,
+  "reviews_ko": 41,
+  "positive_ko": 38,
+  "current_players": 198
+ },
+ {
   "appid": 1096530,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 22667,
@@ -66751,6 +66958,15 @@
   "reviews_ko": 149,
   "positive_ko": 120,
   "current_players": 332
+ },
+ {
+  "appid": 1096530,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 22980,
+  "positive_all": 19869,
+  "reviews_ko": 149,
+  "positive_ko": 120,
+  "current_players": 473
  },
  {
   "appid": 1845250,
@@ -68374,15 +68590,6 @@
  },
  {
   "appid": 513710,
-  "at": "2026-10-14T20:33:12+00:00",
-  "reviews_all": 127511,
-  "positive_all": 94317,
-  "reviews_ko": 919,
-  "positive_ko": 475,
-  "current_players": 7791
- },
- {
-  "appid": 513710,
   "at": "2026-10-15T05:48:00+00:00",
   "reviews_all": 127517,
   "positive_all": 94319,
@@ -68605,6 +68812,15 @@
   "reviews_ko": 919,
   "positive_ko": 475,
   "current_players": 4858
+ },
+ {
+  "appid": 513710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 128526,
+  "positive_all": 95079,
+  "reviews_ko": 919,
+  "positive_ko": 475,
+  "current_players": 8124
  },
  {
   "appid": 921570,
@@ -71712,6 +71928,15 @@
   "current_players": 244
  },
  {
+  "appid": 1584090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 33360,
+  "positive_all": 32876,
+  "reviews_ko": 1519,
+  "positive_ko": 1500,
+  "current_players": 434
+ },
+ {
   "appid": 1222700,
   "at": "2026-11-20T17:27:36+00:00",
   "reviews_all": 103873,
@@ -71947,15 +72172,6 @@
  },
  {
   "appid": 1139980,
-  "at": "2026-10-19T05:22:45+00:00",
-  "reviews_all": 18349,
-  "positive_all": 16131,
-  "reviews_ko": 847,
-  "positive_ko": 712,
-  "current_players": 627
- },
- {
-  "appid": 1139980,
   "at": "2026-10-19T17:23:54+00:00",
   "reviews_all": 18351,
   "positive_all": 16133,
@@ -72180,13 +72396,13 @@
   "current_players": 384
  },
  {
-  "appid": 1129580,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 52671,
-  "positive_all": 47568,
-  "reviews_ko": 720,
-  "positive_ko": 595,
-  "current_players": 3776
+  "appid": 1139980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 18697,
+  "positive_all": 16430,
+  "reviews_ko": 865,
+  "positive_ko": 724,
+  "current_players": 529
  },
  {
   "appid": 1129580,
@@ -72414,6 +72630,15 @@
   "current_players": 1095
  },
  {
+  "appid": 1129580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 53359,
+  "positive_all": 48191,
+  "reviews_ko": 725,
+  "positive_ko": 600,
+  "current_players": 2264
+ },
+ {
   "appid": 3404260,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 14693,
@@ -72637,6 +72862,15 @@
   "reviews_ko": 284,
   "positive_ko": 274,
   "current_players": 450
+ },
+ {
+  "appid": 3404260,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 18792,
+  "positive_all": 18309,
+  "reviews_ko": 284,
+  "positive_ko": 274,
+  "current_players": 452
  },
  {
   "appid": 2208920,
@@ -73117,15 +73351,6 @@
  },
  {
   "appid": 3065800,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 64757,
-  "positive_all": 49545,
-  "reviews_ko": 539,
-  "positive_ko": 287,
-  "current_players": 2304
- },
- {
-  "appid": 3065800,
   "at": "2026-11-18T05:12:50+00:00",
   "reviews_all": 65239,
   "positive_all": 49945,
@@ -73348,6 +73573,15 @@
   "reviews_ko": 585,
   "positive_ko": 303,
   "current_players": 38068
+ },
+ {
+  "appid": 3065800,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 68688,
+  "positive_all": 52811,
+  "reviews_ko": 599,
+  "positive_ko": 308,
+  "current_players": 21955
  },
  {
   "appid": 1913120,
@@ -74233,15 +74467,6 @@
  },
  {
   "appid": 1629520,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 19459,
-  "positive_all": 17811,
-  "reviews_ko": 559,
-  "positive_ko": 501,
-  "current_players": 425
- },
- {
-  "appid": 1629520,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 19468,
   "positive_all": 17817,
@@ -74466,13 +74691,13 @@
   "current_players": 298
  },
  {
-  "appid": 2190220,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 2520,
-  "positive_all": 2075,
-  "reviews_ko": 213,
-  "positive_ko": 166,
-  "current_players": 61
+  "appid": 1629520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 19920,
+  "positive_all": 18249,
+  "reviews_ko": 573,
+  "positive_ko": 515,
+  "current_players": 403
  },
  {
   "appid": 2190220,
@@ -74698,6 +74923,15 @@
   "reviews_ko": 213,
   "positive_ko": 166,
   "current_players": 98
+ },
+ {
+  "appid": 2190220,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2555,
+  "positive_all": 2104,
+  "reviews_ko": 213,
+  "positive_ko": 166,
+  "current_players": 140
  },
  {
   "appid": 1062090,
@@ -74935,15 +75169,6 @@
  },
  {
   "appid": 1432860,
-  "at": "2026-10-07T22:08:57+00:00",
-  "reviews_all": 25627,
-  "positive_all": 20621,
-  "reviews_ko": 1423,
-  "positive_ko": 936,
-  "current_players": 666
- },
- {
-  "appid": 1432860,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 25687,
   "positive_all": 20663,
@@ -75168,13 +75393,13 @@
   "current_players": 545
  },
  {
-  "appid": 1084600,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 29219,
-  "positive_all": 25751,
-  "reviews_ko": 668,
-  "positive_ko": 603,
-  "current_players": 1158
+  "appid": 1432860,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 25901,
+  "positive_all": 20844,
+  "reviews_ko": 1438,
+  "positive_ko": 948,
+  "current_players": 563
  },
  {
   "appid": 1084600,
@@ -75400,6 +75625,15 @@
   "reviews_ko": 676,
   "positive_ko": 609,
   "current_players": 717
+ },
+ {
+  "appid": 1084600,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 29377,
+  "positive_all": 25884,
+  "reviews_ko": 676,
+  "positive_ko": 609,
+  "current_players": 857
  },
  {
   "appid": 2679100,
@@ -76492,15 +76726,6 @@
  },
  {
   "appid": 3511030,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 3923,
-  "positive_all": 3801,
-  "reviews_ko": 1078,
-  "positive_ko": 1058,
-  "current_players": 3103
- },
- {
-  "appid": 3511030,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 3924,
   "positive_all": 3802,
@@ -76725,6 +76950,15 @@
   "current_players": 2796
  },
  {
+  "appid": 3511030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4264,
+  "positive_all": 4133,
+  "reviews_ko": 1143,
+  "positive_ko": 1122,
+  "current_players": 3494
+ },
+ {
   "appid": 780310,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 25033,
@@ -76939,6 +77173,15 @@
   "reviews_ko": 739,
   "positive_ko": 662,
   "current_players": 345
+ },
+ {
+  "appid": 780310,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 25397,
+  "positive_all": 22956,
+  "reviews_ko": 739,
+  "positive_ko": 662,
+  "current_players": 568
  },
  {
   "appid": 5064340,
@@ -77410,15 +77653,6 @@
  },
  {
   "appid": 1217390,
-  "at": "2026-10-23T17:14:09+00:00",
-  "reviews_all": 3095,
-  "positive_all": 2967,
-  "reviews_ko": 2799,
-  "positive_ko": 2687,
-  "current_players": 5
- },
- {
-  "appid": 1217390,
   "at": "2026-10-24T09:44:21+00:00",
   "reviews_all": 3095,
   "positive_all": 2967,
@@ -77641,6 +77875,15 @@
   "reviews_ko": 2806,
   "positive_ko": 2691,
   "current_players": 1
+ },
+ {
+  "appid": 1217390,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3103,
+  "positive_all": 2972,
+  "reviews_ko": 2805,
+  "positive_ko": 2690,
+  "current_players": 4
  },
  {
   "appid": 782330,
@@ -78202,15 +78445,6 @@
  },
  {
   "appid": 1172710,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 81921,
-  "positive_all": 58882,
-  "reviews_ko": 435,
-  "positive_ko": 273,
-  "current_players": 3746
- },
- {
-  "appid": 1172710,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 81938,
   "positive_all": 58902,
@@ -78433,6 +78667,15 @@
   "reviews_ko": 437,
   "positive_ko": 275,
   "current_players": 7886
+ },
+ {
+  "appid": 1172710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 82515,
+  "positive_all": 59388,
+  "reviews_ko": 437,
+  "positive_ko": 275,
+  "current_players": 9560
  },
  {
   "appid": 3717340,
@@ -79597,15 +79840,6 @@
  },
  {
   "appid": 1594320,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 11777,
-  "positive_all": 10644,
-  "reviews_ko": 154,
-  "positive_ko": 141,
-  "current_players": 1192
- },
- {
-  "appid": 1594320,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 11782,
   "positive_all": 10649,
@@ -79828,6 +80062,15 @@
   "reviews_ko": 162,
   "positive_ko": 149,
   "current_players": 1361
+ },
+ {
+  "appid": 1594320,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12060,
+  "positive_all": 10914,
+  "reviews_ko": 162,
+  "positive_ko": 149,
+  "current_players": 2288
  },
  {
   "appid": 2840770,
@@ -80578,15 +80821,6 @@
  },
  {
   "appid": 3419520,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 14005,
-  "positive_all": 11415,
-  "reviews_ko": 229,
-  "positive_ko": 165,
-  "current_players": 1433
- },
- {
-  "appid": 3419520,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 14037,
   "positive_all": 11440,
@@ -80809,6 +81043,15 @@
   "reviews_ko": 239,
   "positive_ko": 175,
   "current_players": 318
+ },
+ {
+  "appid": 3419520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15596,
+  "positive_all": 12889,
+  "reviews_ko": 239,
+  "positive_ko": 175,
+  "current_players": 475
  },
  {
   "appid": 3478050,
@@ -81757,15 +82000,6 @@
  },
  {
   "appid": 1092790,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 149626,
-  "positive_all": 144864,
-  "reviews_ko": 3696,
-  "positive_ko": 3490,
-  "current_players": 1467
- },
- {
-  "appid": 1092790,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 149644,
   "positive_all": 144882,
@@ -81988,6 +82222,15 @@
   "reviews_ko": 3715,
   "positive_ko": 3511,
   "current_players": 1389
+ },
+ {
+  "appid": 1092790,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 150936,
+  "positive_all": 146118,
+  "reviews_ko": 3715,
+  "positive_ko": 3511,
+  "current_players": 2216
  },
  {
   "appid": 304390,
@@ -85204,15 +85447,6 @@
  },
  {
   "appid": 1466060,
-  "at": "2026-10-24T17:06:41+00:00",
-  "reviews_all": 36356,
-  "positive_all": 31870,
-  "reviews_ko": 113,
-  "positive_ko": 84,
-  "current_players": 1988
- },
- {
-  "appid": 1466060,
   "at": "2026-10-25T05:07:23+00:00",
   "reviews_all": 36371,
   "positive_all": 31881,
@@ -85437,6 +85671,15 @@
   "current_players": 832
  },
  {
+  "appid": 1466060,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 37432,
+  "positive_all": 32858,
+  "reviews_ko": 117,
+  "positive_ko": 86,
+  "current_players": 1251
+ },
+ {
   "appid": 2530470,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 2192,
@@ -85608,6 +85851,15 @@
   "current_players": 36
  },
  {
+  "appid": 2530470,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2439,
+  "positive_all": 2269,
+  "reviews_ko": 547,
+  "positive_ko": 514,
+  "current_players": 69
+ },
+ {
   "appid": 1377380,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 11898,
@@ -85750,15 +86002,6 @@
   "reviews_ko": 4073,
   "positive_ko": 3818,
   "current_players": 52
- },
- {
-  "appid": 2162800,
-  "at": "2026-11-09T05:15:22+00:00",
-  "reviews_all": 15593,
-  "positive_all": 15112,
-  "reviews_ko": 276,
-  "positive_ko": 264,
-  "current_players": 488
  },
  {
   "appid": 2162800,
@@ -85984,6 +86227,15 @@
   "reviews_ko": 287,
   "positive_ko": 275,
   "current_players": 494
+ },
+ {
+  "appid": 2162800,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 16757,
+  "positive_all": 16266,
+  "reviews_ko": 288,
+  "positive_ko": 276,
+  "current_players": 652
  },
  {
   "appid": 2670630,
@@ -86788,15 +87040,6 @@
  },
  {
   "appid": 1451940,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 58861,
-  "positive_all": 55504,
-  "reviews_ko": 2567,
-  "positive_ko": 2414,
-  "current_players": 255
- },
- {
-  "appid": 1451940,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 58864,
   "positive_all": 55506,
@@ -87019,6 +87262,15 @@
   "reviews_ko": 2588,
   "positive_ko": 2433,
   "current_players": 284
+ },
+ {
+  "appid": 1451940,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 59608,
+  "positive_all": 56206,
+  "reviews_ko": 2588,
+  "positive_ko": 2433,
+  "current_players": 418
  },
  {
   "appid": 1182900,
@@ -89578,15 +89830,6 @@
  },
  {
   "appid": 870780,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 66185,
-  "positive_all": 56977,
-  "reviews_ko": 731,
-  "positive_ko": 530,
-  "current_players": 2181
- },
- {
-  "appid": 870780,
   "at": "2026-10-17T05:24:08+00:00",
   "reviews_all": 66213,
   "positive_all": 57003,
@@ -89809,6 +90052,15 @@
   "reviews_ko": 738,
   "positive_ko": 536,
   "current_players": 564
+ },
+ {
+  "appid": 870780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 67800,
+  "positive_all": 58400,
+  "reviews_ko": 738,
+  "positive_ko": 536,
+  "current_players": 783
  },
  {
   "appid": 1677280,
@@ -90856,15 +91108,6 @@
  },
  {
   "appid": 2665680,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 6495,
-  "positive_all": 4478,
-  "reviews_ko": 1405,
-  "positive_ko": 1058,
-  "current_players": 158
- },
- {
-  "appid": 2665680,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 6495,
   "positive_all": 4478,
@@ -91087,6 +91330,15 @@
   "reviews_ko": 1417,
   "positive_ko": 1068,
   "current_players": 80
+ },
+ {
+  "appid": 2665680,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6589,
+  "positive_all": 4562,
+  "reviews_ko": 1419,
+  "positive_ko": 1070,
+  "current_players": 100
  },
  {
   "appid": 2863680,
@@ -91314,6 +91566,15 @@
   "current_players": 129
  },
  {
+  "appid": 2863680,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4074,
+  "positive_all": 3475,
+  "reviews_ko": 12,
+  "positive_ko": 10,
+  "current_players": 164
+ },
+ {
   "appid": 287390,
   "at": "2026-10-07T22:08:57+00:00",
   "reviews_all": 82288,
@@ -91528,15 +91789,6 @@
   "reviews_ko": 1031,
   "positive_ko": 907,
   "current_players": 1387
- },
- {
-  "appid": 2527500,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 143737,
-  "positive_all": 140474,
-  "reviews_ko": 1691,
-  "positive_ko": 1648,
-  "current_players": 462
  },
  {
   "appid": 2527500,
@@ -91764,13 +92016,13 @@
   "current_players": 359
  },
  {
-  "appid": 2835570,
-  "at": "2026-10-24T17:06:41+00:00",
-  "reviews_all": 127880,
-  "positive_all": 121579,
-  "reviews_ko": 2236,
-  "positive_ko": 2107,
-  "current_players": 2581
+  "appid": 2527500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 145276,
+  "positive_all": 141918,
+  "reviews_ko": 1713,
+  "positive_ko": 1670,
+  "current_players": 553
  },
  {
   "appid": 2835570,
@@ -91996,6 +92248,15 @@
   "reviews_ko": 2287,
   "positive_ko": 2159,
   "current_players": 2010
+ },
+ {
+  "appid": 2835570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 130502,
+  "positive_all": 124009,
+  "reviews_ko": 2288,
+  "positive_ko": 2160,
+  "current_players": 3984
  },
  {
   "appid": 546560,
@@ -92350,15 +92611,6 @@
  },
  {
   "appid": 2114740,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 22634,
-  "positive_all": 20529,
-  "reviews_ko": 394,
-  "positive_ko": 357,
-  "current_players": 335
- },
- {
-  "appid": 2114740,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 22639,
   "positive_all": 20534,
@@ -92581,6 +92833,15 @@
   "reviews_ko": 395,
   "positive_ko": 358,
   "current_players": 527
+ },
+ {
+  "appid": 2114740,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 22821,
+  "positive_all": 20695,
+  "reviews_ko": 396,
+  "positive_ko": 359,
+  "current_players": 577
  },
  {
   "appid": 460930,
@@ -92818,15 +93079,6 @@
  },
  {
   "appid": 1562430,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 58382,
-  "positive_all": 55964,
-  "reviews_ko": 1109,
-  "positive_ko": 1045,
-  "current_players": 509
- },
- {
-  "appid": 1562430,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 58391,
   "positive_all": 55973,
@@ -93049,6 +93301,15 @@
   "reviews_ko": 1116,
   "positive_ko": 1052,
   "current_players": 604
+ },
+ {
+  "appid": 1562430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 58648,
+  "positive_all": 56215,
+  "reviews_ko": 1117,
+  "positive_ko": 1053,
+  "current_players": 662
  },
  {
   "appid": 1948280,
@@ -94140,6 +94401,15 @@
   "current_players": 1027
  },
  {
+  "appid": 3041230,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 56195,
+  "positive_all": 48840,
+  "reviews_ko": 432,
+  "positive_ko": 320,
+  "current_players": 1605
+ },
+ {
   "appid": 305620,
   "at": "2026-10-08T21:51:23+00:00",
   "reviews_all": 124051,
@@ -94318,6 +94588,15 @@
   "reviews_ko": 3971,
   "positive_ko": 3461,
   "current_players": 2295
+ },
+ {
+  "appid": 305620,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 126216,
+  "positive_all": 112104,
+  "reviews_ko": 3970,
+  "positive_ko": 3460,
+  "current_players": 3715
  },
  {
   "appid": 2383200,
@@ -94939,6 +95218,15 @@
   "reviews_ko": 54,
   "positive_ko": 42,
   "current_players": 504
+ },
+ {
+  "appid": 1805110,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5440,
+  "positive_all": 4488,
+  "reviews_ko": 58,
+  "positive_ko": 44,
+  "current_players": 341
  },
  {
   "appid": 2513280,
@@ -96697,15 +96985,6 @@
  },
  {
   "appid": 2059170,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 9689,
-  "positive_all": 8161,
-  "reviews_ko": 173,
-  "positive_ko": 120,
-  "current_players": 411
- },
- {
-  "appid": 2059170,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 9722,
   "positive_all": 8194,
@@ -96928,6 +97207,15 @@
   "reviews_ko": 176,
   "positive_ko": 123,
   "current_players": 411
+ },
+ {
+  "appid": 2059170,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10045,
+  "positive_all": 8506,
+  "reviews_ko": 176,
+  "positive_ko": 123,
+  "current_players": 539
  },
  {
   "appid": 597180,
@@ -97720,6 +98008,15 @@
   "reviews_ko": 38,
   "positive_ko": 33,
   "current_players": 550
+ },
+ {
+  "appid": 2133760,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8275,
+  "positive_all": 7967,
+  "reviews_ko": 38,
+  "positive_ko": 33,
+  "current_players": 579
  },
  {
   "appid": 2239150,
@@ -98866,15 +99163,6 @@
  },
  {
   "appid": 1286580,
-  "at": "2026-11-18T05:12:50+00:00",
-  "reviews_all": 6365,
-  "positive_all": 5211,
-  "reviews_ko": 442,
-  "positive_ko": 379,
-  "current_players": 78
- },
- {
-  "appid": 1286580,
   "at": "2026-11-19T17:19:57+00:00",
   "reviews_all": 6367,
   "positive_all": 5213,
@@ -99097,6 +99385,15 @@
   "reviews_ko": 445,
   "positive_ko": 382,
   "current_players": 78
+ },
+ {
+  "appid": 1286580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6392,
+  "positive_all": 5232,
+  "reviews_ko": 445,
+  "positive_ko": 382,
+  "current_players": 99
  },
  {
   "appid": 1805480,
@@ -99936,6 +100233,15 @@
   "current_players": 1439
  },
  {
+  "appid": 333640,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13004,
+  "positive_all": 12357,
+  "reviews_ko": 94,
+  "positive_ko": 89,
+  "current_players": 965
+ },
+ {
   "appid": 3940610,
   "at": "2026-10-13T20:10:29+00:00",
   "reviews_all": 1247,
@@ -100260,13 +100566,13 @@
   "current_players": 64
  },
  {
-  "appid": 2071280,
-  "at": "2026-11-26T05:44:08+00:00",
-  "reviews_all": 23493,
-  "positive_all": 18730,
-  "reviews_ko": 378,
-  "positive_ko": 282,
-  "current_players": 976
+  "appid": 2524850,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4762,
+  "positive_all": 4688,
+  "reviews_ko": 23,
+  "positive_ko": 23,
+  "current_players": 72
  },
  {
   "appid": 2071280,
@@ -100494,6 +100800,15 @@
   "current_players": 753
  },
  {
+  "appid": 2071280,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 23687,
+  "positive_all": 18896,
+  "reviews_ko": 378,
+  "positive_ko": 282,
+  "current_players": 922
+ },
+ {
   "appid": 3672400,
   "at": "2026-10-08T21:51:23+00:00",
   "reviews_all": 9604,
@@ -100620,13 +100935,13 @@
   "current_players": 477
  },
  {
-  "appid": 2235200,
-  "at": "2026-10-16T05:24:42+00:00",
-  "reviews_all": 2536,
-  "positive_all": 1790,
-  "reviews_ko": 50,
-  "positive_ko": 38,
-  "current_players": 817
+  "appid": 3672400,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9920,
+  "positive_all": 7515,
+  "reviews_ko": 99,
+  "positive_ko": 66,
+  "current_players": 560
  },
  {
   "appid": 2235200,
@@ -100852,6 +101167,15 @@
   "reviews_ko": 49,
   "positive_ko": 37,
   "current_players": 210
+ },
+ {
+  "appid": 2235200,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2895,
+  "positive_all": 2106,
+  "reviews_ko": 49,
+  "positive_ko": 37,
+  "current_players": 177
  },
  {
   "appid": 658620,
@@ -101143,15 +101467,6 @@
  },
  {
   "appid": 1763250,
-  "at": "2026-11-12T05:02:55+00:00",
-  "reviews_all": 5288,
-  "positive_all": 4215,
-  "reviews_ko": 58,
-  "positive_ko": 42,
-  "current_players": 134
- },
- {
-  "appid": 1763250,
   "at": "2026-11-13T16:56:27+00:00",
   "reviews_all": 5291,
   "positive_all": 4216,
@@ -101374,6 +101689,15 @@
   "reviews_ko": 58,
   "positive_ko": 42,
   "current_players": 168
+ },
+ {
+  "appid": 1763250,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5347,
+  "positive_all": 4258,
+  "reviews_ko": 58,
+  "positive_ko": 42,
+  "current_players": 205
  },
  {
   "appid": 508440,
@@ -103402,15 +103726,6 @@
  },
  {
   "appid": 2124120,
-  "at": "2026-10-21T05:27:37+00:00",
-  "reviews_all": 10920,
-  "positive_all": 9565,
-  "reviews_ko": 181,
-  "positive_ko": 155,
-  "current_players": 1463
- },
- {
-  "appid": 2124120,
   "at": "2026-10-21T17:24:18+00:00",
   "reviews_all": 10938,
   "positive_all": 9580,
@@ -103633,6 +103948,15 @@
   "reviews_ko": 229,
   "positive_ko": 181,
   "current_players": 1425
+ },
+ {
+  "appid": 2124120,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 14579,
+  "positive_all": 12885,
+  "reviews_ko": 229,
+  "positive_ko": 181,
+  "current_players": 1530
  },
  {
   "appid": 3180070,
@@ -104212,15 +104536,6 @@
  },
  {
   "appid": 619820,
-  "at": "2026-11-25T05:44:12+00:00",
-  "reviews_all": 6675,
-  "positive_all": 5463,
-  "reviews_ko": 206,
-  "positive_ko": 155,
-  "current_players": 166
- },
- {
-  "appid": 619820,
   "at": "2026-11-25T17:42:38+00:00",
   "reviews_all": 6676,
   "positive_all": 5463,
@@ -104443,6 +104758,15 @@
   "reviews_ko": 209,
   "positive_ko": 156,
   "current_players": 234
+ },
+ {
+  "appid": 619820,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6726,
+  "positive_all": 5497,
+  "reviews_ko": 209,
+  "positive_ko": 156,
+  "current_players": 250
  },
  {
   "appid": 4075620,
@@ -104947,6 +105271,15 @@
   "reviews_ko": 54,
   "positive_ko": 50,
   "current_players": 237
+ },
+ {
+  "appid": 1574820,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 20398,
+  "positive_all": 19694,
+  "reviews_ko": 54,
+  "positive_ko": 50,
+  "current_players": 262
  },
  {
   "appid": 1569580,
@@ -105886,15 +106219,6 @@
  },
  {
   "appid": 774361,
-  "at": "2026-10-21T05:27:37+00:00",
-  "reviews_all": 68015,
-  "positive_all": 61106,
-  "reviews_ko": 1319,
-  "positive_ko": 1120,
-  "current_players": 508
- },
- {
-  "appid": 774361,
   "at": "2026-10-21T17:24:18+00:00",
   "reviews_all": 68023,
   "positive_all": 61113,
@@ -106117,6 +106441,15 @@
   "reviews_ko": 1335,
   "positive_ko": 1135,
   "current_players": 866
+ },
+ {
+  "appid": 774361,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 68990,
+  "positive_all": 61976,
+  "reviews_ko": 1335,
+  "positive_ko": 1135,
+  "current_players": 1063
  },
  {
   "appid": 2446600,
@@ -106786,15 +107119,6 @@
  },
  {
   "appid": 1335790,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 9007,
-  "positive_all": 7776,
-  "reviews_ko": 394,
-  "positive_ko": 328,
-  "current_players": 28
- },
- {
-  "appid": 1335790,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 9009,
   "positive_all": 7777,
@@ -107017,6 +107341,15 @@
   "reviews_ko": 394,
   "positive_ko": 327,
   "current_players": 24
+ },
+ {
+  "appid": 1335790,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9031,
+  "positive_all": 7796,
+  "reviews_ko": 394,
+  "positive_ko": 327,
+  "current_players": 67
  },
  {
   "appid": 2420660,
@@ -109339,6 +109672,15 @@
   "reviews_ko": 87,
   "positive_ko": 74,
   "current_players": 78
+ },
+ {
+  "appid": 2885870,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3727,
+  "positive_all": 3543,
+  "reviews_ko": 87,
+  "positive_ko": 74,
+  "current_players": 113
  },
  {
   "appid": 2097570,
@@ -114048,6 +114390,15 @@
   "current_players": 68
  },
  {
+  "appid": 520440,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11180,
+  "positive_all": 10549,
+  "reviews_ko": 403,
+  "positive_ko": 357,
+  "current_players": 58
+ },
+ {
   "appid": 1947910,
   "at": "2026-10-13T20:10:29+00:00",
   "reviews_all": 1256,
@@ -117505,15 +117856,6 @@
  },
  {
   "appid": 1681430,
-  "at": "2026-11-05T05:19:42+00:00",
-  "reviews_all": 38265,
-  "positive_all": 33266,
-  "reviews_ko": 406,
-  "positive_ko": 312,
-  "current_players": 212
- },
- {
-  "appid": 1681430,
   "at": "2026-11-05T17:17:56+00:00",
   "reviews_all": 38271,
   "positive_all": 33271,
@@ -117736,6 +118078,15 @@
   "reviews_ko": 414,
   "positive_ko": 318,
   "current_players": 208
+ },
+ {
+  "appid": 1681430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 38900,
+  "positive_all": 33797,
+  "reviews_ko": 414,
+  "positive_ko": 318,
+  "current_players": 321
  },
  {
   "appid": 1812090,
@@ -118438,6 +118789,15 @@
   "reviews_ko": 195,
   "positive_ko": 177,
   "current_players": 18
+ },
+ {
+  "appid": 1371720,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3327,
+  "positive_all": 2990,
+  "reviews_ko": 195,
+  "positive_ko": 177,
+  "current_players": 25
  },
  {
   "appid": 350080,
@@ -119242,15 +119602,6 @@
  },
  {
   "appid": 979110,
-  "at": "2026-10-14T08:29:44+00:00",
-  "reviews_all": 11194,
-  "positive_all": 9599,
-  "reviews_ko": 160,
-  "positive_ko": 120,
-  "current_players": 495
- },
- {
-  "appid": 979110,
   "at": "2026-10-14T20:33:12+00:00",
   "reviews_all": 11200,
   "positive_all": 9602,
@@ -119473,6 +119824,15 @@
   "reviews_ko": 162,
   "positive_ko": 122,
   "current_players": 340
+ },
+ {
+  "appid": 979110,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11651,
+  "positive_all": 10005,
+  "reviews_ko": 162,
+  "positive_ko": 122,
+  "current_players": 464
  },
  {
   "appid": 2361770,
@@ -121141,15 +121501,6 @@
  },
  {
   "appid": 108710,
-  "at": "2026-10-15T17:24:34+00:00",
-  "reviews_all": 60456,
-  "positive_all": 54348,
-  "reviews_ko": 1123,
-  "positive_ko": 945,
-  "current_players": 450
- },
- {
-  "appid": 108710,
   "at": "2026-10-16T05:24:42+00:00",
   "reviews_all": 60462,
   "positive_all": 54355,
@@ -121372,6 +121723,15 @@
   "reviews_ko": 1124,
   "positive_ko": 946,
   "current_players": 154
+ },
+ {
+  "appid": 108710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 61356,
+  "positive_all": 55148,
+  "reviews_ko": 1124,
+  "positive_ko": 946,
+  "current_players": 283
  },
  {
   "appid": 1937500,
@@ -123436,15 +123796,6 @@
  },
  {
   "appid": 359320,
-  "at": "2026-10-10T03:39:21+00:00",
-  "reviews_all": 107922,
-  "positive_all": 83411,
-  "reviews_ko": 313,
-  "positive_ko": 215,
-  "current_players": 4071
- },
- {
-  "appid": 359320,
   "at": "2026-10-11T01:38:36+00:00",
   "reviews_all": 107939,
   "positive_all": 83429,
@@ -123667,6 +124018,15 @@
   "reviews_ko": 313,
   "positive_ko": 217,
   "current_players": 3446
+ },
+ {
+  "appid": 359320,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 108883,
+  "positive_all": 84214,
+  "reviews_ko": 313,
+  "positive_ko": 217,
+  "current_players": 4886
  },
  {
   "appid": 688420,
@@ -124891,6 +125251,15 @@
   "reviews_ko": 358,
   "positive_ko": 291,
   "current_players": 315
+ },
+ {
+  "appid": 586140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12568,
+  "positive_all": 11813,
+  "reviews_ko": 358,
+  "positive_ko": 291,
+  "current_players": 267
  },
  {
   "appid": 1610440,
@@ -126378,6 +126747,15 @@
   "current_players": 290
  },
  {
+  "appid": 3693650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1638,
+  "positive_all": 1600,
+  "reviews_ko": 34,
+  "positive_ko": 33,
+  "current_players": 272
+ },
+ {
   "appid": 2667120,
   "at": "2026-10-08T21:51:23+00:00",
   "reviews_all": 2736,
@@ -127306,15 +127684,6 @@
  },
  {
   "appid": 1164940,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 20274,
-  "positive_all": 18782,
-  "reviews_ko": 299,
-  "positive_ko": 267,
-  "current_players": 157
- },
- {
-  "appid": 1164940,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 20280,
   "positive_all": 18788,
@@ -127537,6 +127906,15 @@
   "reviews_ko": 301,
   "positive_ko": 269,
   "current_players": 168
+ },
+ {
+  "appid": 1164940,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 20431,
+  "positive_all": 18922,
+  "reviews_ko": 301,
+  "positive_ko": 269,
+  "current_players": 186
  },
  {
   "appid": 936790,
@@ -128068,6 +128446,15 @@
   "reviews_ko": 55,
   "positive_ko": 49,
   "current_players": 14
+ },
+ {
+  "appid": 2714620,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2874,
+  "positive_all": 2778,
+  "reviews_ko": 55,
+  "positive_ko": 49,
+  "current_players": 8
  },
  {
   "appid": 2272540,
@@ -131065,6 +131452,15 @@
   "reviews_ko": 199,
   "positive_ko": 156,
   "current_players": 26
+ },
+ {
+  "appid": 411370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4937,
+  "positive_all": 4619,
+  "reviews_ko": 199,
+  "positive_ko": 157,
+  "current_players": 20
  },
  {
   "appid": 225540,
@@ -134197,6 +134593,15 @@
   "reviews_ko": 243,
   "positive_ko": 161,
   "current_players": 70
+ },
+ {
+  "appid": 1307550,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 20301,
+  "positive_all": 15397,
+  "reviews_ko": 242,
+  "positive_ko": 161,
+  "current_players": 50
  },
  {
   "appid": 641990,
@@ -138088,15 +138493,6 @@
  },
  {
   "appid": 815370,
-  "at": "2026-11-25T17:42:38+00:00",
-  "reviews_all": 105038,
-  "positive_all": 88819,
-  "reviews_ko": 2059,
-  "positive_ko": 1628,
-  "current_players": 3761
- },
- {
-  "appid": 815370,
   "at": "2026-11-26T05:44:08+00:00",
   "reviews_all": 105051,
   "positive_all": 88828,
@@ -138319,6 +138715,15 @@
   "reviews_ko": 2064,
   "positive_ko": 1631,
   "current_players": 2884
+ },
+ {
+  "appid": 815370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 105610,
+  "positive_all": 89239,
+  "reviews_ko": 2065,
+  "positive_ko": 1631,
+  "current_players": 5029
  },
  {
   "appid": 2495100,
@@ -138790,15 +139195,6 @@
  },
  {
   "appid": 1049410,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 34398,
-  "positive_all": 32538,
-  "reviews_ko": 923,
-  "positive_ko": 867,
-  "current_players": 115
- },
- {
-  "appid": 1049410,
   "at": "2026-10-17T17:32:55+00:00",
   "reviews_all": 34410,
   "positive_all": 32546,
@@ -139021,6 +139417,15 @@
   "reviews_ko": 931,
   "positive_ko": 873,
   "current_players": 62
+ },
+ {
+  "appid": 1049410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 34723,
+  "positive_all": 32830,
+  "reviews_ko": 931,
+  "positive_ko": 873,
+  "current_players": 65
  },
  {
   "appid": 1245480,
@@ -140164,6 +140569,15 @@
   "reviews_ko": 321,
   "positive_ko": 278,
   "current_players": 106
+ },
+ {
+  "appid": 1574580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 16446,
+  "positive_all": 15529,
+  "reviews_ko": 321,
+  "positive_ko": 278,
+  "current_players": 172
  },
  {
   "appid": 1368820,
@@ -142414,6 +142828,15 @@
   "reviews_ko": 88,
   "positive_ko": 71,
   "current_players": 22
+ },
+ {
+  "appid": 2020710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1985,
+  "positive_all": 1571,
+  "reviews_ko": 88,
+  "positive_ko": 71,
+  "current_players": 31
  },
  {
   "appid": 1160220,
@@ -144739,15 +145162,6 @@
  },
  {
   "appid": 2254990,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 1629,
-  "positive_all": 1193,
-  "reviews_ko": 71,
-  "positive_ko": 44,
-  "current_players": 1442
- },
- {
-  "appid": 2254990,
   "at": "2026-10-17T17:32:55+00:00",
   "reviews_all": 1673,
   "positive_all": 1226,
@@ -144972,13 +145386,13 @@
   "current_players": 198
  },
  {
-  "appid": 3883570,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 858,
-  "positive_all": 810,
-  "reviews_ko": 20,
-  "positive_ko": 18,
-  "current_players": 2975
+  "appid": 2254990,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2714,
+  "positive_all": 1981,
+  "reviews_ko": 103,
+  "positive_ko": 59,
+  "current_players": 331
  },
  {
   "appid": 3883570,
@@ -145204,6 +145618,15 @@
   "reviews_ko": 84,
   "positive_ko": 81,
   "current_players": 1227
+ },
+ {
+  "appid": 3883570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2709,
+  "positive_all": 2572,
+  "reviews_ko": 84,
+  "positive_ko": 81,
+  "current_players": 1696
  },
  {
   "appid": 3232690,
@@ -147276,6 +147699,15 @@
   "current_players": 10
  },
  {
+  "appid": 2637990,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6807,
+  "positive_all": 6447,
+  "reviews_ko": 106,
+  "positive_ko": 93,
+  "current_players": 19
+ },
+ {
   "appid": 2807960,
   "at": "2026-11-20T17:27:36+00:00",
   "reviews_all": 380510,
@@ -148159,15 +148591,6 @@
  },
  {
   "appid": 4282780,
-  "at": "2026-10-17T05:24:08+00:00",
-  "reviews_all": 530,
-  "positive_all": 431,
-  "reviews_ko": 26,
-  "positive_ko": 20,
-  "current_players": 3698
- },
- {
-  "appid": 4282780,
   "at": "2026-10-17T17:32:55+00:00",
   "reviews_all": 571,
   "positive_all": 464,
@@ -148392,13 +148815,13 @@
   "current_players": 176
  },
  {
-  "appid": 2333000,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 2449,
-  "positive_all": 2337,
-  "reviews_ko": 30,
-  "positive_ko": 29,
-  "current_players": 3483
+  "appid": 4282780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 822,
+  "positive_all": 624,
+  "reviews_ko": 54,
+  "positive_ko": 46,
+  "current_players": 173
  },
  {
   "appid": 2333000,
@@ -148624,6 +149047,15 @@
   "reviews_ko": 76,
   "positive_ko": 74,
   "current_players": 558
+ },
+ {
+  "appid": 2333000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9325,
+  "positive_all": 8947,
+  "reviews_ko": 76,
+  "positive_ko": 74,
+  "current_players": 814
  },
  {
   "appid": 2001070,
@@ -149050,15 +149482,6 @@
  },
  {
   "appid": 3196440,
-  "at": "2026-10-16T05:24:42+00:00",
-  "reviews_all": 1023,
-  "positive_all": 905,
-  "reviews_ko": 66,
-  "positive_ko": 64,
-  "current_players": 124
- },
- {
-  "appid": 3196440,
   "at": "2026-10-16T17:19:12+00:00",
   "reviews_all": 1029,
   "positive_all": 911,
@@ -149283,13 +149706,13 @@
   "current_players": 62
  },
  {
-  "appid": 4149040,
-  "at": "2026-10-15T17:24:34+00:00",
-  "reviews_all": 203,
-  "positive_all": 175,
-  "reviews_ko": 13,
-  "positive_ko": 10,
-  "current_players": 100
+  "appid": 3196440,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1340,
+  "positive_all": 1212,
+  "reviews_ko": 83,
+  "positive_ko": 81,
+  "current_players": 117
  },
  {
   "appid": 4149040,
@@ -149515,6 +149938,15 @@
   "reviews_ko": 16,
   "positive_ko": 13,
   "current_players": 5
+ },
+ {
+  "appid": 4149040,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 302,
+  "positive_all": 261,
+  "reviews_ko": 16,
+  "positive_ko": 13,
+  "current_players": 8
  },
  {
   "appid": 2451010,
@@ -150589,15 +151021,6 @@
  },
  {
   "appid": 1122340,
-  "at": "2026-10-16T17:19:12+00:00",
-  "reviews_all": 2855,
-  "positive_all": 2388,
-  "reviews_ko": 161,
-  "positive_ko": 143,
-  "current_players": 875
- },
- {
-  "appid": 1122340,
   "at": "2026-10-17T05:24:08+00:00",
   "reviews_all": 2858,
   "positive_all": 2389,
@@ -150820,6 +151243,15 @@
   "reviews_ko": 167,
   "positive_ko": 147,
   "current_players": 217
+ },
+ {
+  "appid": 1122340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2997,
+  "positive_all": 2506,
+  "reviews_ko": 167,
+  "positive_ko": 147,
+  "current_players": 206
  },
  {
   "appid": 3205380,
@@ -153406,15 +153838,6 @@
  },
  {
   "appid": 2527160,
-  "at": "2026-10-22T17:23:53+00:00",
-  "reviews_all": 2563,
-  "positive_all": 2455,
-  "reviews_ko": 26,
-  "positive_ko": 23,
-  "current_players": 72
- },
- {
-  "appid": 2527160,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 2572,
   "positive_all": 2463,
@@ -153637,6 +154060,15 @@
   "reviews_ko": 29,
   "positive_ko": 26,
   "current_players": 81
+ },
+ {
+  "appid": 2527160,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2932,
+  "positive_all": 2810,
+  "reviews_ko": 29,
+  "positive_ko": 26,
+  "current_players": 50
  },
  {
   "appid": 1614550,
@@ -154099,15 +154531,6 @@
  },
  {
   "appid": 1159690,
-  "at": "2026-10-20T17:25:43+00:00",
-  "reviews_all": 10135,
-  "positive_all": 7410,
-  "reviews_ko": 109,
-  "positive_ko": 53,
-  "current_players": 529
- },
- {
-  "appid": 1159690,
   "at": "2026-10-21T05:27:37+00:00",
   "reviews_all": 10136,
   "positive_all": 7411,
@@ -154332,13 +154755,13 @@
   "current_players": 112
  },
  {
-  "appid": 2683150,
-  "at": "2026-10-19T17:23:54+00:00",
-  "reviews_all": 10535,
-  "positive_all": 9384,
-  "reviews_ko": 474,
-  "positive_ko": 431,
-  "current_players": 478
+  "appid": 1159690,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10404,
+  "positive_all": 7590,
+  "reviews_ko": 110,
+  "positive_ko": 54,
+  "current_players": 254
  },
  {
   "appid": 2683150,
@@ -154566,13 +154989,13 @@
   "current_players": 182
  },
  {
-  "appid": 2617700,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 4207,
-  "positive_all": 3611,
-  "reviews_ko": 368,
-  "positive_ko": 305,
-  "current_players": 50
+  "appid": 2683150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10752,
+  "positive_all": 9579,
+  "reviews_ko": 479,
+  "positive_ko": 435,
+  "current_players": 308
  },
  {
   "appid": 2617700,
@@ -154798,6 +155221,15 @@
   "reviews_ko": 372,
   "positive_ko": 308,
   "current_players": 256
+ },
+ {
+  "appid": 2617700,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4254,
+  "positive_all": 3652,
+  "reviews_ko": 372,
+  "positive_ko": 308,
+  "current_players": 407
  },
  {
   "appid": 1250410,
@@ -155269,15 +155701,6 @@
  },
  {
   "appid": 2106670,
-  "at": "2026-10-15T17:24:34+00:00",
-  "reviews_all": 3393,
-  "positive_all": 2814,
-  "reviews_ko": 89,
-  "positive_ko": 60,
-  "current_players": 76
- },
- {
-  "appid": 2106670,
   "at": "2026-10-16T05:24:42+00:00",
   "reviews_all": 3396,
   "positive_all": 2817,
@@ -155500,6 +155923,15 @@
   "reviews_ko": 90,
   "positive_ko": 61,
   "current_players": 45
+ },
+ {
+  "appid": 2106670,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3460,
+  "positive_all": 2865,
+  "reviews_ko": 90,
+  "positive_ko": 61,
+  "current_players": 79
  },
  {
   "appid": 5155360,
@@ -156745,15 +157177,6 @@
  },
  {
   "appid": 1509510,
-  "at": "2026-11-02T17:37:47+00:00",
-  "reviews_all": 8156,
-  "positive_all": 6916,
-  "reviews_ko": 165,
-  "positive_ko": 140,
-  "current_players": 298
- },
- {
-  "appid": 1509510,
   "at": "2026-11-03T05:26:44+00:00",
   "reviews_all": 8158,
   "positive_all": 6918,
@@ -156978,13 +157401,13 @@
   "current_players": 195
  },
  {
-  "appid": 1296610,
-  "at": "2026-10-21T05:27:37+00:00",
-  "reviews_all": 17764,
-  "positive_all": 14862,
-  "reviews_ko": 741,
-  "positive_ko": 542,
-  "current_players": 348
+  "appid": 1509510,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8209,
+  "positive_all": 6954,
+  "reviews_ko": 165,
+  "positive_ko": 140,
+  "current_players": 231
  },
  {
   "appid": 1296610,
@@ -157210,6 +157633,15 @@
   "reviews_ko": 747,
   "positive_ko": 547,
   "current_players": 283
+ },
+ {
+  "appid": 1296610,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 17934,
+  "positive_all": 15007,
+  "reviews_ko": 747,
+  "positive_ko": 547,
+  "current_players": 330
  },
  {
   "appid": 2717880,
@@ -159697,15 +160129,6 @@
  },
  {
   "appid": 552500,
-  "at": "2026-10-20T17:25:43+00:00",
-  "reviews_all": 147985,
-  "positive_all": 125839,
-  "reviews_ko": 1727,
-  "positive_ko": 1390,
-  "current_players": 2000
- },
- {
-  "appid": 552500,
   "at": "2026-10-21T05:27:37+00:00",
   "reviews_all": 147989,
   "positive_all": 125841,
@@ -159928,6 +160351,15 @@
   "reviews_ko": 1730,
   "positive_ko": 1392,
   "current_players": 1569
+ },
+ {
+  "appid": 552500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 148420,
+  "positive_all": 126214,
+  "reviews_ko": 1731,
+  "positive_ko": 1393,
+  "current_players": 2218
  },
  {
   "appid": 418240,
@@ -160561,15 +160993,6 @@
  },
  {
   "appid": 218620,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 675167,
-  "positive_all": 603348,
-  "reviews_ko": 8562,
-  "positive_ko": 6884,
-  "current_players": 14379
- },
- {
-  "appid": 218620,
   "at": "2026-11-27T05:44:16+00:00",
   "reviews_all": 676620,
   "positive_all": 604826,
@@ -160792,6 +161215,15 @@
   "reviews_ko": 8557,
   "positive_ko": 6881,
   "current_players": 9528
+ },
+ {
+  "appid": 218620,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 677145,
+  "positive_all": 605370,
+  "reviews_ko": 8557,
+  "positive_ko": 6881,
+  "current_players": 15182
  },
  {
   "appid": 1108590,
@@ -161593,6 +162025,15 @@
   "reviews_ko": 30,
   "positive_ko": 25,
   "current_players": 159
+ },
+ {
+  "appid": 1355090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1340,
+  "positive_all": 1138,
+  "reviews_ko": 30,
+  "positive_ko": 25,
+  "current_players": 237
  },
  {
   "appid": 526160,
@@ -167283,6 +167724,15 @@
   "current_players": 77
  },
  {
+  "appid": 1585180,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10077,
+  "positive_all": 9429,
+  "reviews_ko": 257,
+  "positive_ko": 227,
+  "current_players": 155
+ },
+ {
   "appid": 3048840,
   "at": "2026-10-15T05:48:00+00:00",
   "reviews_all": 277,
@@ -169002,6 +169452,15 @@
   "current_players": 54
  },
  {
+  "appid": 1432050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6977,
+  "positive_all": 6351,
+  "reviews_ko": 174,
+  "positive_ko": 159,
+  "current_players": 66
+ },
+ {
   "appid": 1442530,
   "at": "2026-10-15T05:48:00+00:00",
   "reviews_all": 1137,
@@ -169189,6 +169648,15 @@
   "reviews_ko": 10,
   "positive_ko": 8,
   "current_players": 73
+ },
+ {
+  "appid": 2213700,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1157,
+  "positive_all": 931,
+  "reviews_ko": 10,
+  "positive_ko": 8,
+  "current_players": 67
  },
  {
   "appid": 1088790,
@@ -169405,6 +169873,15 @@
   "reviews_ko": 36,
   "positive_ko": 30,
   "current_players": 6
+ },
+ {
+  "appid": 943370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1080,
+  "positive_all": 833,
+  "reviews_ko": 36,
+  "positive_ko": 30,
+  "current_players": 7
  },
  {
   "appid": 1203620,
@@ -173116,15 +173593,6 @@
  },
  {
   "appid": 3808690,
-  "at": "2026-10-22T17:23:53+00:00",
-  "reviews_all": 4951,
-  "positive_all": 4614,
-  "reviews_ko": 68,
-  "positive_ko": 61,
-  "current_players": 1072
- },
- {
-  "appid": 3808690,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 4974,
   "positive_all": 4637,
@@ -173347,6 +173815,15 @@
   "reviews_ko": 71,
   "positive_ko": 64,
   "current_players": 869
+ },
+ {
+  "appid": 3808690,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6538,
+  "positive_all": 6163,
+  "reviews_ko": 71,
+  "positive_ko": 64,
+  "current_players": 764
  },
  {
   "appid": 1496790,
@@ -174159,6 +174636,15 @@
   "current_players": 4
  },
  {
+  "appid": 2470300,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1456,
+  "positive_all": 1346,
+  "reviews_ko": 138,
+  "positive_ko": 131,
+  "current_players": 5
+ },
+ {
   "appid": 859580,
   "at": "2026-10-16T05:24:42+00:00",
   "reviews_all": 26903,
@@ -174529,15 +175015,6 @@
  },
  {
   "appid": 1534980,
-  "at": "2026-10-23T17:14:09+00:00",
-  "reviews_all": 4518,
-  "positive_all": 4258,
-  "reviews_ko": 880,
-  "positive_ko": 859,
-  "current_players": 73
- },
- {
-  "appid": 1534980,
   "at": "2026-10-24T09:44:21+00:00",
   "reviews_all": 4519,
   "positive_all": 4258,
@@ -174760,6 +175237,15 @@
   "reviews_ko": 881,
   "positive_ko": 860,
   "current_players": 39
+ },
+ {
+  "appid": 1534980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4558,
+  "positive_all": 4296,
+  "reviews_ko": 881,
+  "positive_ko": 860,
+  "current_players": 43
  },
  {
   "appid": 2397250,
@@ -176031,6 +176517,15 @@
   "current_players": 41
  },
  {
+  "appid": 802880,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2150,
+  "positive_all": 2010,
+  "reviews_ko": 16,
+  "positive_ko": 16,
+  "current_players": 33
+ },
+ {
   "appid": 234140,
   "at": "2026-10-16T05:24:42+00:00",
   "reviews_all": 90865,
@@ -176227,6 +176722,15 @@
   "reviews_ko": 211,
   "positive_ko": 198,
   "current_players": 10
+ },
+ {
+  "appid": 375820,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4727,
+  "positive_all": 4435,
+  "reviews_ko": 211,
+  "positive_ko": 198,
+  "current_players": 13
  },
  {
   "appid": 1563180,
@@ -176887,15 +177391,6 @@
  },
  {
   "appid": 4954910,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 4276,
-  "positive_all": 3269,
-  "reviews_ko": 7,
-  "positive_ko": 5,
-  "current_players": 4995
- },
- {
-  "appid": 4954910,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 4344,
   "positive_all": 3325,
@@ -177118,6 +177613,15 @@
   "reviews_ko": 33,
   "positive_ko": 24,
   "current_players": 818
+ },
+ {
+  "appid": 4954910,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7459,
+  "positive_all": 5960,
+  "reviews_ko": 33,
+  "positive_ko": 24,
+  "current_players": 926
  },
  {
   "appid": 818320,
@@ -177895,15 +178399,6 @@
  },
  {
   "appid": 690640,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 14389,
-  "positive_all": 12745,
-  "reviews_ko": 487,
-  "positive_ko": 444,
-  "current_players": 46
- },
- {
-  "appid": 690640,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 14389,
   "positive_all": 12745,
@@ -178126,6 +178621,15 @@
   "reviews_ko": 488,
   "positive_ko": 446,
   "current_players": 86
+ },
+ {
+  "appid": 690640,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 14474,
+  "positive_all": 12794,
+  "reviews_ko": 488,
+  "positive_ko": 446,
+  "current_players": 235
  },
  {
   "appid": 573100,
@@ -178722,6 +179226,15 @@
   "current_players": 191
  },
  {
+  "appid": 2570210,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2943,
+  "positive_all": 2506,
+  "reviews_ko": 26,
+  "positive_ko": 22,
+  "current_players": 194
+ },
+ {
   "appid": 2276930,
   "at": "2026-10-17T05:24:08+00:00",
   "reviews_all": 8452,
@@ -179044,6 +179557,15 @@
   "reviews_ko": 21,
   "positive_ko": 21,
   "current_players": 38
+ },
+ {
+  "appid": 802890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3898,
+  "positive_all": 3735,
+  "reviews_ko": 21,
+  "positive_ko": 21,
+  "current_players": 31
  },
  {
   "appid": 16450,
@@ -180307,15 +180829,6 @@
  },
  {
   "appid": 1137300,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 4607,
-  "positive_all": 3569,
-  "reviews_ko": 181,
-  "positive_ko": 137,
-  "current_players": 67
- },
- {
-  "appid": 1137300,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 4607,
   "positive_all": 3569,
@@ -180540,13 +181053,13 @@
   "current_players": 31
  },
  {
-  "appid": 761830,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 5530,
-  "positive_all": 4407,
-  "reviews_ko": 184,
-  "positive_ko": 138,
-  "current_players": 252
+  "appid": 1137300,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4665,
+  "positive_all": 3608,
+  "reviews_ko": 181,
+  "positive_ko": 137,
+  "current_players": 70
  },
  {
   "appid": 761830,
@@ -180774,13 +181287,13 @@
   "current_players": 76
  },
  {
-  "appid": 2825860,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 2080,
-  "positive_all": 1710,
-  "reviews_ko": 29,
-  "positive_ko": 27,
-  "current_players": 85
+  "appid": 761830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5583,
+  "positive_all": 4449,
+  "reviews_ko": 185,
+  "positive_ko": 139,
+  "current_players": 135
  },
  {
   "appid": 2825860,
@@ -181006,6 +181519,15 @@
   "reviews_ko": 32,
   "positive_ko": 30,
   "current_players": 30
+ },
+ {
+  "appid": 2825860,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2303,
+  "positive_all": 1895,
+  "reviews_ko": 32,
+  "positive_ko": 30,
+  "current_players": 51
  },
  {
   "appid": 2489330,
@@ -181243,15 +181765,6 @@
  },
  {
   "appid": 1949030,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 3049,
-  "positive_all": 2504,
-  "reviews_ko": 91,
-  "positive_ko": 63,
-  "current_players": 22
- },
- {
-  "appid": 1949030,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 3050,
   "positive_all": 2505,
@@ -181474,6 +181987,15 @@
   "reviews_ko": 91,
   "positive_ko": 64,
   "current_players": 20
+ },
+ {
+  "appid": 1949030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3118,
+  "positive_all": 2559,
+  "reviews_ko": 91,
+  "positive_ko": 64,
+  "current_players": 34
  },
  {
   "appid": 418030,
@@ -182070,13 +182592,13 @@
   "current_players": 35
  },
  {
-  "appid": 750130,
-  "at": "2026-10-18T05:24:13+00:00",
-  "reviews_all": 5802,
-  "positive_all": 4375,
-  "reviews_ko": 48,
-  "positive_ko": 32,
-  "current_players": 61
+  "appid": 241260,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8143,
+  "positive_all": 7287,
+  "reviews_ko": 312,
+  "positive_ko": 255,
+  "current_players": 65
  },
  {
   "appid": 750130,
@@ -182304,6 +182826,15 @@
   "current_players": 31
  },
  {
+  "appid": 750130,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5903,
+  "positive_all": 4450,
+  "reviews_ko": 50,
+  "positive_ko": 33,
+  "current_players": 47
+ },
+ {
   "appid": 1538970,
   "at": "2026-10-18T05:24:13+00:00",
   "reviews_all": 2235,
@@ -182437,6 +182968,15 @@
   "reviews_ko": 383,
   "positive_ko": 262,
   "current_players": 20
+ },
+ {
+  "appid": 350640,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 14583,
+  "positive_all": 11634,
+  "reviews_ko": 383,
+  "positive_ko": 262,
+  "current_players": 40
  },
  {
   "appid": 214510,
@@ -182644,6 +183184,15 @@
   "reviews_ko": 149,
   "positive_ko": 129,
   "current_players": 44
+ },
+ {
+  "appid": 471550,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4788,
+  "positive_all": 3683,
+  "reviews_ko": 149,
+  "positive_ko": 129,
+  "current_players": 75
  },
  {
   "appid": 1227530,
@@ -182869,6 +183418,15 @@
   "reviews_ko": 21,
   "positive_ko": 10,
   "current_players": 52
+ },
+ {
+  "appid": 1997660,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1602,
+  "positive_all": 928,
+  "reviews_ko": 21,
+  "positive_ko": 10,
+  "current_players": 46
  },
  {
   "appid": 1054430,
@@ -183132,6 +183690,15 @@
   "current_players": 38
  },
  {
+  "appid": 2237970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3272,
+  "positive_all": 3027,
+  "reviews_ko": 68,
+  "positive_ko": 53,
+  "current_players": 75
+ },
+ {
   "appid": 3744430,
   "at": "2026-10-18T17:19:35+00:00",
   "reviews_all": 1026,
@@ -183310,15 +183877,6 @@
   "reviews_ko": 6,
   "positive_ko": 6,
   "current_players": 17
- },
- {
-  "appid": 2066020,
-  "at": "2026-10-22T05:34:19+00:00",
-  "reviews_all": 26933,
-  "positive_all": 24587,
-  "reviews_ko": 872,
-  "positive_ko": 773,
-  "current_players": 275
  },
  {
   "appid": 2066020,
@@ -183544,6 +184102,15 @@
   "reviews_ko": 872,
   "positive_ko": 773,
   "current_players": 262
+ },
+ {
+  "appid": 2066020,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 27054,
+  "positive_all": 24688,
+  "reviews_ko": 872,
+  "positive_ko": 773,
+  "current_players": 340
  },
  {
   "appid": 2424010,
@@ -184212,6 +184779,15 @@
   "current_players": 100
  },
  {
+  "appid": 760640,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1257,
+  "positive_all": 1210,
+  "reviews_ko": 7,
+  "positive_ko": 7,
+  "current_players": 168
+ },
+ {
   "appid": 2085370,
   "at": "2026-10-19T05:22:45+00:00",
   "reviews_all": 1048,
@@ -184662,6 +185238,15 @@
   "current_players": 40
  },
  {
+  "appid": 1043260,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4143,
+  "positive_all": 3351,
+  "reviews_ko": 201,
+  "positive_ko": 156,
+  "current_players": 44
+ },
+ {
   "appid": 463530,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 19263,
@@ -184897,15 +185482,6 @@
  },
  {
   "appid": 492720,
-  "at": "2026-11-23T17:40:54+00:00",
-  "reviews_all": 29799,
-  "positive_all": 26120,
-  "reviews_ko": 1594,
-  "positive_ko": 1441,
-  "current_players": 843
- },
- {
-  "appid": 492720,
   "at": "2026-11-24T05:44:21+00:00",
   "reviews_all": 29800,
   "positive_all": 26121,
@@ -185128,6 +185704,15 @@
   "reviews_ko": 1594,
   "positive_ko": 1441,
   "current_players": 429
+ },
+ {
+  "appid": 492720,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 29853,
+  "positive_all": 26170,
+  "reviews_ko": 1595,
+  "positive_ko": 1442,
+  "current_players": 770
  },
  {
   "appid": 8870,
@@ -185365,15 +185950,6 @@
  },
  {
   "appid": 1766060,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 14756,
-  "positive_all": 10946,
-  "reviews_ko": 303,
-  "positive_ko": 182,
-  "current_players": 1901
- },
- {
-  "appid": 1766060,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 14765,
   "positive_all": 10953,
@@ -185598,6 +186174,15 @@
   "current_players": 595
  },
  {
+  "appid": 1766060,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15473,
+  "positive_all": 11551,
+  "reviews_ko": 313,
+  "positive_ko": 189,
+  "current_players": 962
+ },
+ {
   "appid": 1783560,
   "at": "2026-10-20T05:23:49+00:00",
   "reviews_all": 14265,
@@ -185776,15 +186361,6 @@
   "reviews_ko": 23,
   "positive_ko": 18,
   "current_players": 4286
- },
- {
-  "appid": 3717070,
-  "at": "2026-11-10T05:02:11+00:00",
-  "reviews_all": 3716,
-  "positive_all": 2077,
-  "reviews_ko": 62,
-  "positive_ko": 32,
-  "current_players": 860
  },
  {
   "appid": 3717070,
@@ -186012,13 +186588,13 @@
   "current_players": 825
  },
  {
-  "appid": 1657630,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 50711,
-  "positive_all": 47926,
-  "reviews_ko": 603,
-  "positive_ko": 492,
-  "current_players": 1216
+  "appid": 3717070,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4011,
+  "positive_all": 2300,
+  "reviews_ko": 65,
+  "positive_ko": 34,
+  "current_players": 1025
  },
  {
   "appid": 1657630,
@@ -186244,6 +186820,15 @@
   "reviews_ko": 608,
   "positive_ko": 493,
   "current_players": 846
+ },
+ {
+  "appid": 1657630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 51637,
+  "positive_all": 48824,
+  "reviews_ko": 608,
+  "positive_ko": 493,
+  "current_players": 1047
  },
  {
   "appid": 206440,
@@ -187849,15 +188434,6 @@
  },
  {
   "appid": 1622910,
-  "at": "2026-10-23T17:14:09+00:00",
-  "reviews_all": 13506,
-  "positive_all": 11810,
-  "reviews_ko": 151,
-  "positive_ko": 121,
-  "current_players": 87
- },
- {
-  "appid": 1622910,
   "at": "2026-10-24T09:44:21+00:00",
   "reviews_all": 13516,
   "positive_all": 11819,
@@ -188080,6 +188656,15 @@
   "reviews_ko": 155,
   "positive_ko": 125,
   "current_players": 38
+ },
+ {
+  "appid": 1622910,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13917,
+  "positive_all": 12167,
+  "reviews_ko": 155,
+  "positive_ko": 125,
+  "current_players": 65
  },
  {
   "appid": 3381680,
@@ -189919,15 +190504,6 @@
  },
  {
   "appid": 433340,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 158441,
-  "positive_all": 155291,
-  "reviews_ko": 2671,
-  "positive_ko": 2532,
-  "current_players": 872
- },
- {
-  "appid": 433340,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 158457,
   "positive_all": 155308,
@@ -190152,6 +190728,15 @@
   "current_players": 1222
  },
  {
+  "appid": 433340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 159540,
+  "positive_all": 156364,
+  "reviews_ko": 2687,
+  "positive_ko": 2547,
+  "current_players": 1683
+ },
+ {
   "appid": 1811500,
   "at": "2026-10-20T05:23:49+00:00",
   "reviews_all": 1094,
@@ -190177,15 +190762,6 @@
   "reviews_ko": 9,
   "positive_ko": 9,
   "current_players": 0
- },
- {
-  "appid": 3645890,
-  "at": "2026-10-25T17:03:33+00:00",
-  "reviews_all": 3875,
-  "positive_all": 3509,
-  "reviews_ko": 33,
-  "positive_ko": 23,
-  "current_players": 1638
  },
  {
   "appid": 3645890,
@@ -190411,6 +190987,15 @@
   "reviews_ko": 44,
   "positive_ko": 31,
   "current_players": 319
+ },
+ {
+  "appid": 3645890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4605,
+  "positive_all": 4168,
+  "reviews_ko": 44,
+  "positive_ko": 31,
+  "current_players": 372
  },
  {
   "appid": 639490,
@@ -191098,15 +191683,6 @@
  },
  {
   "appid": 282140,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 53478,
-  "positive_all": 51245,
-  "reviews_ko": 1072,
-  "positive_ko": 1019,
-  "current_players": 162
- },
- {
-  "appid": 282140,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 53492,
   "positive_all": 51259,
@@ -191329,6 +191905,15 @@
   "reviews_ko": 1078,
   "positive_ko": 1024,
   "current_players": 87
+ },
+ {
+  "appid": 282140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 54096,
+  "positive_all": 51839,
+  "reviews_ko": 1078,
+  "positive_ko": 1024,
+  "current_players": 124
  },
  {
   "appid": 1484720,
@@ -192391,6 +192976,15 @@
   "reviews_ko": 308,
   "positive_ko": 107,
   "current_players": 1028
+ },
+ {
+  "appid": 292000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 30912,
+  "positive_all": 18089,
+  "reviews_ko": 308,
+  "positive_ko": 107,
+  "current_players": 880
  },
  {
   "appid": 574720,
@@ -193627,15 +194221,6 @@
  },
  {
   "appid": 4160210,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 2793,
-  "positive_all": 2729,
-  "reviews_ko": 184,
-  "positive_ko": 176,
-  "current_players": 443
- },
- {
-  "appid": 4160210,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 2796,
   "positive_all": 2732,
@@ -193860,13 +194445,13 @@
   "current_players": 279
  },
  {
-  "appid": 2208570,
-  "at": "2026-10-25T17:03:33+00:00",
-  "reviews_all": 4297,
-  "positive_all": 3510,
-  "reviews_ko": 123,
-  "positive_ko": 94,
-  "current_players": 379
+  "appid": 4160210,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3675,
+  "positive_all": 3607,
+  "reviews_ko": 221,
+  "positive_ko": 214,
+  "current_players": 362
  },
  {
   "appid": 2208570,
@@ -194092,6 +194677,15 @@
   "reviews_ko": 123,
   "positive_ko": 93,
   "current_players": 104
+ },
+ {
+  "appid": 2208570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4414,
+  "positive_all": 3597,
+  "reviews_ko": 123,
+  "positive_ko": 93,
+  "current_players": 176
  },
  {
   "appid": 2475490,
@@ -194553,13 +195147,13 @@
   "current_players": 1
  },
  {
-  "appid": 1817940,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 2616,
-  "positive_all": 2510,
-  "reviews_ko": 2512,
-  "positive_ko": 2413,
-  "current_players": 4
+  "appid": 995460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2277,
+  "positive_all": 2209,
+  "reviews_ko": 2091,
+  "positive_ko": 2033,
+  "current_players": 1
  },
  {
   "appid": 1817940,
@@ -194785,6 +195379,15 @@
   "reviews_ko": 2511,
   "positive_ko": 2411,
   "current_players": 8
+ },
+ {
+  "appid": 1817940,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2618,
+  "positive_all": 2510,
+  "reviews_ko": 2513,
+  "positive_ko": 2413,
+  "current_players": 6
  },
  {
   "appid": 1641960,
@@ -195445,15 +196048,6 @@
  },
  {
   "appid": 677160,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 11416,
-  "positive_all": 8886,
-  "reviews_ko": 721,
-  "positive_ko": 633,
-  "current_players": 122
- },
- {
-  "appid": 677160,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 11422,
   "positive_all": 8891,
@@ -195678,13 +196272,13 @@
   "current_players": 23
  },
  {
-  "appid": 2271930,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 2547,
-  "positive_all": 1908,
-  "reviews_ko": 370,
-  "positive_ko": 310,
-  "current_players": 134
+  "appid": 677160,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11499,
+  "positive_all": 8932,
+  "reviews_ko": 725,
+  "positive_ko": 633,
+  "current_players": 63
  },
  {
   "appid": 2271930,
@@ -195910,6 +196504,15 @@
   "reviews_ko": 373,
   "positive_ko": 313,
   "current_players": 82
+ },
+ {
+  "appid": 2271930,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2608,
+  "positive_all": 1960,
+  "reviews_ko": 373,
+  "positive_ko": 313,
+  "current_players": 113
  },
  {
   "appid": 2230980,
@@ -197254,15 +197857,6 @@
  },
  {
   "appid": 881020,
-  "at": "2026-10-31T17:26:12+00:00",
-  "reviews_all": 56352,
-  "positive_all": 50695,
-  "reviews_ko": 2929,
-  "positive_ko": 2609,
-  "current_players": 3041
- },
- {
-  "appid": 881020,
   "at": "2026-11-01T05:32:54+00:00",
   "reviews_all": 56354,
   "positive_all": 50696,
@@ -197487,13 +198081,13 @@
   "current_players": 1519
  },
  {
-  "appid": 2356560,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 2192,
-  "positive_all": 1990,
-  "reviews_ko": 66,
-  "positive_ko": 61,
-  "current_players": 123
+  "appid": 881020,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 56773,
+  "positive_all": 51049,
+  "reviews_ko": 2952,
+  "positive_ko": 2624,
+  "current_players": 2676
  },
  {
   "appid": 2356560,
@@ -197721,13 +198315,13 @@
   "current_players": 145
  },
  {
-  "appid": 1798010,
-  "at": "2026-10-23T17:14:09+00:00",
-  "reviews_all": 1560,
-  "positive_all": 1369,
-  "reviews_ko": 20,
-  "positive_ko": 19,
-  "current_players": 66
+  "appid": 2356560,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2242,
+  "positive_all": 2034,
+  "reviews_ko": 67,
+  "positive_ko": 62,
+  "current_players": 148
  },
  {
   "appid": 1798010,
@@ -197953,6 +198547,15 @@
   "reviews_ko": 21,
   "positive_ko": 20,
   "current_players": 45
+ },
+ {
+  "appid": 1798010,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1576,
+  "positive_all": 1383,
+  "reviews_ko": 21,
+  "positive_ko": 20,
+  "current_players": 58
  },
  {
   "appid": 909660,
@@ -198181,15 +198784,6 @@
  },
  {
   "appid": 21690,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 69223,
-  "positive_all": 60194,
-  "reviews_ko": 557,
-  "positive_ko": 454,
-  "current_players": 1404
- },
- {
-  "appid": 21690,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 69250,
   "positive_all": 60215,
@@ -198414,13 +199008,13 @@
   "current_players": 965
  },
  {
-  "appid": 1911610,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 10472,
-  "positive_all": 9284,
-  "reviews_ko": 130,
-  "positive_ko": 118,
-  "current_players": 290
+  "appid": 21690,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 70296,
+  "positive_all": 61116,
+  "reviews_ko": 568,
+  "positive_ko": 463,
+  "current_players": 1021
  },
  {
   "appid": 1911610,
@@ -198648,13 +199242,13 @@
   "current_players": 116
  },
  {
-  "appid": 2852190,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 9216,
-  "positive_all": 7081,
-  "reviews_ko": 409,
-  "positive_ko": 269,
-  "current_players": 505
+  "appid": 1911610,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 10626,
+  "positive_all": 9442,
+  "reviews_ko": 130,
+  "positive_ko": 118,
+  "current_players": 125
  },
  {
   "appid": 2852190,
@@ -198880,6 +199474,15 @@
   "reviews_ko": 416,
   "positive_ko": 272,
   "current_players": 527
+ },
+ {
+  "appid": 2852190,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9826,
+  "positive_all": 7631,
+  "reviews_ko": 417,
+  "positive_ko": 272,
+  "current_players": 758
  },
  {
   "appid": 1272160,
@@ -199333,15 +199936,6 @@
  },
  {
   "appid": 221040,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 72713,
-  "positive_all": 56019,
-  "reviews_ko": 1092,
-  "positive_ko": 842,
-  "current_players": 1306
- },
- {
-  "appid": 221040,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 72728,
   "positive_all": 56030,
@@ -199566,6 +200160,15 @@
   "current_players": 975
  },
  {
+  "appid": 221040,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 73732,
+  "positive_all": 56730,
+  "reviews_ko": 1098,
+  "positive_ko": 845,
+  "current_players": 1057
+ },
+ {
   "appid": 3438850,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 3378,
@@ -199762,15 +200365,6 @@
   "reviews_ko": 91,
   "positive_ko": 87,
   "current_players": 87
- },
- {
-  "appid": 1967430,
-  "at": "2026-10-25T17:03:33+00:00",
-  "reviews_all": 8802,
-  "positive_all": 8573,
-  "reviews_ko": 329,
-  "positive_ko": 314,
-  "current_players": 76
  },
  {
   "appid": 1967430,
@@ -199998,6 +200592,15 @@
   "current_players": 46
  },
  {
+  "appid": 1967430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8956,
+  "positive_all": 8721,
+  "reviews_ko": 335,
+  "positive_ko": 320,
+  "current_players": 43
+ },
+ {
   "appid": 907650,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 5340,
@@ -200032,6 +200635,15 @@
   "reviews_ko": 1,
   "positive_ko": 0,
   "current_players": 15
+ },
+ {
+  "appid": 1373090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1625,
+  "positive_all": 1261,
+  "reviews_ko": 1,
+  "positive_ko": 0,
+  "current_players": 19
  },
  {
   "appid": 2678640,
@@ -200122,15 +200734,6 @@
   "reviews_ko": 18,
   "positive_ko": 18,
   "current_players": 16
- },
- {
-  "appid": 1385380,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 13140,
-  "positive_all": 10540,
-  "reviews_ko": 159,
-  "positive_ko": 141,
-  "current_players": 345
  },
  {
   "appid": 1385380,
@@ -200351,6 +200954,15 @@
  {
   "appid": 1385380,
   "at": "2026-12-10T05:29:03+00:00",
+  "reviews_all": 13245,
+  "positive_all": 10604,
+  "reviews_ko": 162,
+  "positive_ko": 143,
+  "current_players": 517
+ },
+ {
+  "appid": 1385380,
+  "at": "2026-12-10T17:27:49+00:00",
   "reviews_all": 13245,
   "positive_all": 10604,
   "reviews_ko": 162,
@@ -200773,15 +201385,6 @@
  },
  {
   "appid": 743890,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 5054,
-  "positive_all": 3982,
-  "reviews_ko": 275,
-  "positive_ko": 197,
-  "current_players": 97
- },
- {
-  "appid": 743890,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 5057,
   "positive_all": 3983,
@@ -201006,6 +201609,15 @@
   "current_players": 76
  },
  {
+  "appid": 743890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5121,
+  "positive_all": 4035,
+  "reviews_ko": 275,
+  "positive_ko": 198,
+  "current_players": 68
+ },
+ {
   "appid": 2658510,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 1650,
@@ -201184,6 +201796,15 @@
   "reviews_ko": 25,
   "positive_ko": 20,
   "current_players": 66
+ },
+ {
+  "appid": 2658510,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1711,
+  "positive_all": 1394,
+  "reviews_ko": 25,
+  "positive_ko": 20,
+  "current_players": 73
  },
  {
   "appid": 367500,
@@ -201402,6 +202023,15 @@
   "current_players": 404
  },
  {
+  "appid": 367500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 49581,
+  "positive_all": 43836,
+  "reviews_ko": 826,
+  "positive_ko": 715,
+  "current_players": 396
+ },
+ {
   "appid": 2560240,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 1131,
@@ -201616,15 +202246,6 @@
   "reviews_ko": 39,
   "positive_ko": 19,
   "current_players": 67
- },
- {
-  "appid": 2936290,
-  "at": "2026-10-22T05:34:19+00:00",
-  "reviews_all": 1759,
-  "positive_all": 1332,
-  "reviews_ko": 35,
-  "positive_ko": 28,
-  "current_players": 21
  },
  {
   "appid": 2936290,
@@ -201850,6 +202471,15 @@
   "reviews_ko": 36,
   "positive_ko": 28,
   "current_players": 53
+ },
+ {
+  "appid": 2936290,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1986,
+  "positive_all": 1533,
+  "reviews_ko": 36,
+  "positive_ko": 28,
+  "current_players": 41
  },
  {
   "appid": 1607680,
@@ -202896,6 +203526,15 @@
   "current_players": 189
  },
  {
+  "appid": 287290,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 32643,
+  "positive_all": 25605,
+  "reviews_ko": 616,
+  "positive_ko": 494,
+  "current_players": 246
+ },
+ {
   "appid": 1286320,
   "at": "2026-10-22T05:34:19+00:00",
   "reviews_all": 4427,
@@ -202921,15 +203560,6 @@
   "reviews_ko": 138,
   "positive_ko": 86,
   "current_players": 9
- },
- {
-  "appid": 304240,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 37204,
-  "positive_all": 34347,
-  "reviews_ko": 393,
-  "positive_ko": 325,
-  "current_players": 543
  },
  {
   "appid": 304240,
@@ -203155,6 +203785,15 @@
   "reviews_ko": 400,
   "positive_ko": 331,
   "current_players": 297
+ },
+ {
+  "appid": 304240,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 37782,
+  "positive_all": 34877,
+  "reviews_ko": 400,
+  "positive_ko": 331,
+  "current_players": 386
  },
  {
   "appid": 1990110,
@@ -203443,6 +204082,15 @@
   "reviews_ko": 49,
   "positive_ko": 37,
   "current_players": 50
+ },
+ {
+  "appid": 2183650,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2033,
+  "positive_all": 1627,
+  "reviews_ko": 49,
+  "positive_ko": 37,
+  "current_players": 56
  },
  {
   "appid": 229480,
@@ -204031,15 +204679,6 @@
  },
  {
   "appid": 2646460,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 22658,
-  "positive_all": 17431,
-  "reviews_ko": 399,
-  "positive_ko": 307,
-  "current_players": 1774
- },
- {
-  "appid": 2646460,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 22659,
   "positive_all": 17431,
@@ -204262,6 +204901,15 @@
   "reviews_ko": 402,
   "positive_ko": 312,
   "current_players": 826
+ },
+ {
+  "appid": 2646460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 23071,
+  "positive_all": 17785,
+  "reviews_ko": 402,
+  "positive_ko": 312,
+  "current_players": 1343
  },
  {
   "appid": 999020,
@@ -204723,6 +205371,15 @@
   "current_players": 43
  },
  {
+  "appid": 742300,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5600,
+  "positive_all": 4996,
+  "reviews_ko": 378,
+  "positive_ko": 351,
+  "current_players": 44
+ },
+ {
   "appid": 1184370,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 44788,
@@ -204958,15 +205615,6 @@
  },
  {
   "appid": 254700,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 99303,
-  "positive_all": 93567,
-  "reviews_ko": 566,
-  "positive_ko": 464,
-  "current_players": 749
- },
- {
-  "appid": 254700,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 99311,
   "positive_all": 93575,
@@ -205191,6 +205839,15 @@
   "current_players": 715
  },
  {
+  "appid": 254700,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 100367,
+  "positive_all": 94608,
+  "reviews_ko": 569,
+  "positive_ko": 467,
+  "current_players": 924
+ },
+ {
   "appid": 495050,
   "at": "2026-10-22T17:23:53+00:00",
   "reviews_all": 1885,
@@ -205306,6 +205963,15 @@
   "reviews_ko": 74,
   "positive_ko": 61,
   "current_players": 24
+ },
+ {
+  "appid": 495050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1912,
+  "positive_all": 1622,
+  "reviews_ko": 74,
+  "positive_ko": 61,
+  "current_players": 18
  },
  {
   "appid": 550080,
@@ -205551,13 +206217,13 @@
   "current_players": 37
  },
  {
-  "appid": 1277400,
-  "at": "2026-10-24T09:44:21+00:00",
-  "reviews_all": 17267,
-  "positive_all": 14260,
-  "reviews_ko": 1171,
-  "positive_ko": 1068,
-  "current_players": 229
+  "appid": 363440,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5502,
+  "positive_all": 4765,
+  "reviews_ko": 176,
+  "positive_ko": 148,
+  "current_players": 37
  },
  {
   "appid": 1277400,
@@ -205783,6 +206449,15 @@
   "reviews_ko": 1174,
   "positive_ko": 1070,
   "current_players": 148
+ },
+ {
+  "appid": 1277400,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 17328,
+  "positive_all": 14316,
+  "reviews_ko": 1174,
+  "positive_ko": 1070,
+  "current_players": 174
  },
  {
   "appid": 1414180,
@@ -206110,15 +206785,6 @@
  },
  {
   "appid": 3816930,
-  "at": "2026-10-22T17:23:53+00:00",
-  "reviews_all": 1474,
-  "positive_all": 1048,
-  "reviews_ko": 81,
-  "positive_ko": 47,
-  "current_players": 19
- },
- {
-  "appid": 3816930,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 1479,
   "positive_all": 1053,
@@ -206341,6 +207007,15 @@
   "reviews_ko": 83,
   "positive_ko": 49,
   "current_players": 60
+ },
+ {
+  "appid": 3816930,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1568,
+  "positive_all": 1130,
+  "reviews_ko": 83,
+  "positive_ko": 49,
+  "current_players": 62
  },
  {
   "appid": 882100,
@@ -206893,15 +207568,6 @@
  },
  {
   "appid": 3624140,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 3529,
-  "positive_all": 2729,
-  "reviews_ko": 98,
-  "positive_ko": 66,
-  "current_players": 667
- },
- {
-  "appid": 3624140,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 3543,
   "positive_all": 2738,
@@ -207126,6 +207792,15 @@
   "current_players": 156
  },
  {
+  "appid": 3624140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4195,
+  "positive_all": 3296,
+  "reviews_ko": 116,
+  "positive_ko": 78,
+  "current_players": 272
+ },
+ {
   "appid": 2087540,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 1082,
@@ -207340,15 +208015,6 @@
   "reviews_ko": 24,
   "positive_ko": 12,
   "current_players": 431
- },
- {
-  "appid": 1449690,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 48038,
-  "positive_all": 46361,
-  "reviews_ko": 27,
-  "positive_ko": 26,
-  "current_players": 2664
  },
  {
   "appid": 1449690,
@@ -207576,13 +208242,13 @@
   "current_players": 1384
  },
  {
-  "appid": 613100,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 112595,
-  "positive_all": 105804,
-  "reviews_ko": 3150,
-  "positive_ko": 2866,
-  "current_players": 2944
+  "appid": 1449690,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 50317,
+  "positive_all": 48543,
+  "reviews_ko": 29,
+  "positive_ko": 28,
+  "current_players": 1923
  },
  {
   "appid": 613100,
@@ -207808,6 +208474,15 @@
   "reviews_ko": 3171,
   "positive_ko": 2884,
   "current_players": 1305
+ },
+ {
+  "appid": 613100,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 113530,
+  "positive_all": 106680,
+  "reviews_ko": 3171,
+  "positive_ko": 2884,
+  "current_players": 2230
  },
  {
   "appid": 219740,
@@ -208045,15 +208720,6 @@
  },
  {
   "appid": 740130,
-  "at": "2026-11-01T17:39:32+00:00",
-  "reviews_all": 36868,
-  "positive_all": 31893,
-  "reviews_ko": 1690,
-  "positive_ko": 1433,
-  "current_players": 291
- },
- {
-  "appid": 740130,
   "at": "2026-11-02T05:53:50+00:00",
   "reviews_all": 36868,
   "positive_all": 31892,
@@ -208276,6 +208942,15 @@
   "reviews_ko": 1691,
   "positive_ko": 1433,
   "current_players": 122
+ },
+ {
+  "appid": 740130,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 36962,
+  "positive_all": 31964,
+  "reviews_ko": 1691,
+  "positive_ko": 1433,
+  "current_players": 156
  },
  {
   "appid": 1020790,
@@ -209206,15 +209881,6 @@
  },
  {
   "appid": 3920610,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 4273,
-  "positive_all": 3738,
-  "reviews_ko": 110,
-  "positive_ko": 88,
-  "current_players": 86
- },
- {
-  "appid": 3920610,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 4276,
   "positive_all": 3740,
@@ -209437,6 +210103,15 @@
   "reviews_ko": 112,
   "positive_ko": 91,
   "current_players": 74
+ },
+ {
+  "appid": 3920610,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4642,
+  "positive_all": 4088,
+  "reviews_ko": 112,
+  "positive_ko": 91,
+  "current_players": 46
  },
  {
   "appid": 1562940,
@@ -210060,6 +210735,15 @@
   "current_players": 207
  },
  {
+  "appid": 207610,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 81433,
+  "positive_all": 79264,
+  "reviews_ko": 1545,
+  "positive_ko": 1493,
+  "current_players": 286
+ },
+ {
   "appid": 866800,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 21603,
@@ -210229,6 +210913,15 @@
   "reviews_ko": 444,
   "positive_ko": 409,
   "current_players": 32
+ },
+ {
+  "appid": 866800,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 21741,
+  "positive_all": 20658,
+  "reviews_ko": 444,
+  "positive_ko": 409,
+  "current_players": 54
  },
  {
   "appid": 1245560,
@@ -211282,6 +211975,15 @@
   "reviews_ko": 681,
   "positive_ko": 647,
   "current_players": 36
+ },
+ {
+  "appid": 261030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 34203,
+  "positive_all": 33034,
+  "reviews_ko": 681,
+  "positive_ko": 647,
+  "current_players": 72
  },
  {
   "appid": 429570,
@@ -212626,15 +213328,6 @@
  },
  {
   "appid": 3226530,
-  "at": "2026-10-26T05:07:09+00:00",
-  "reviews_all": 5678,
-  "positive_all": 4866,
-  "reviews_ko": 131,
-  "positive_ko": 116,
-  "current_players": 352
- },
- {
-  "appid": 3226530,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 5680,
   "positive_all": 4868,
@@ -212857,6 +213550,15 @@
   "reviews_ko": 136,
   "positive_ko": 119,
   "current_players": 257
+ },
+ {
+  "appid": 3226530,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5796,
+  "positive_all": 4956,
+  "reviews_ko": 136,
+  "positive_ko": 119,
+  "current_players": 391
  },
  {
   "appid": 1730700,
@@ -214029,6 +214731,15 @@
   "current_players": 374
  },
  {
+  "appid": 12200,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 43059,
+  "positive_all": 36347,
+  "reviews_ko": 219,
+  "positive_ko": 184,
+  "current_players": 503
+ },
+ {
   "appid": 1249970,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 12508,
@@ -214180,6 +214891,15 @@
   "reviews_ko": 93,
   "positive_ko": 32,
   "current_players": 43
+ },
+ {
+  "appid": 1249970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12726,
+  "positive_all": 4711,
+  "reviews_ko": 93,
+  "positive_ko": 32,
+  "current_players": 162
  },
  {
   "appid": 1072500,
@@ -214387,15 +215107,6 @@
   "reviews_ko": 5,
   "positive_ko": 3,
   "current_players": 38
- },
- {
-  "appid": 1462810,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 4105,
-  "positive_all": 2986,
-  "reviews_ko": 92,
-  "positive_ko": 52,
-  "current_players": 266
  },
  {
   "appid": 1462810,
@@ -214621,6 +215332,15 @@
   "reviews_ko": 93,
   "positive_ko": 53,
   "current_players": 219
+ },
+ {
+  "appid": 1462810,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4240,
+  "positive_all": 3093,
+  "reviews_ko": 93,
+  "positive_ko": 53,
+  "current_players": 290
  },
  {
   "appid": 1140270,
@@ -215155,15 +215875,6 @@
  },
  {
   "appid": 1519090,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 1430,
-  "positive_all": 976,
-  "reviews_ko": 104,
-  "positive_ko": 72,
-  "current_players": 53
- },
- {
-  "appid": 1519090,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 1430,
   "positive_all": 976,
@@ -215388,6 +216099,15 @@
   "current_players": 31
  },
  {
+  "appid": 1519090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1465,
+  "positive_all": 998,
+  "reviews_ko": 105,
+  "positive_ko": 72,
+  "current_players": 35
+ },
+ {
   "appid": 1267540,
   "at": "2026-10-23T17:14:09+00:00",
   "reviews_all": 4475,
@@ -215503,6 +216223,15 @@
   "reviews_ko": 37,
   "positive_ko": 27,
   "current_players": 431
+ },
+ {
+  "appid": 1267540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4698,
+  "positive_all": 3630,
+  "reviews_ko": 37,
+  "positive_ko": 27,
+  "current_players": 491
  },
  {
   "appid": 3151270,
@@ -216963,6 +217692,15 @@
   "current_players": 260
  },
  {
+  "appid": 2686630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2782,
+  "positive_all": 2378,
+  "reviews_ko": 30,
+  "positive_ko": 15,
+  "current_players": 414
+ },
+ {
   "appid": 203160,
   "at": "2026-10-24T17:06:41+00:00",
   "reviews_all": 271529,
@@ -218311,6 +219049,15 @@
   "reviews_ko": 94,
   "positive_ko": 83,
   "current_players": 4
+ },
+ {
+  "appid": 2404370,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1092,
+  "positive_all": 1009,
+  "reviews_ko": 94,
+  "positive_ko": 83,
+  "current_players": 0
  },
  {
   "appid": 1343240,
@@ -219691,15 +220438,6 @@
  },
  {
   "appid": 4594150,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 4776,
-  "positive_all": 4130,
-  "reviews_ko": 270,
-  "positive_ko": 223,
-  "current_players": 384
- },
- {
-  "appid": 4594150,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 4779,
   "positive_all": 4132,
@@ -219922,6 +220660,15 @@
   "reviews_ko": 289,
   "positive_ko": 237,
   "current_players": 403
+ },
+ {
+  "appid": 4594150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5360,
+  "positive_all": 4631,
+  "reviews_ko": 289,
+  "positive_ko": 237,
+  "current_players": 498
  },
  {
   "appid": 232090,
@@ -220501,15 +221248,6 @@
  },
  {
   "appid": 3100310,
-  "at": "2026-10-25T05:07:23+00:00",
-  "reviews_all": 2006,
-  "positive_all": 1767,
-  "reviews_ko": 59,
-  "positive_ko": 46,
-  "current_players": 215
- },
- {
-  "appid": 3100310,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 2011,
   "positive_all": 1770,
@@ -220734,6 +221472,15 @@
   "current_players": 121
  },
  {
+  "appid": 3100310,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2297,
+  "positive_all": 2036,
+  "reviews_ko": 63,
+  "positive_ko": 50,
+  "current_players": 194
+ },
+ {
   "appid": 482400,
   "at": "2026-10-25T05:07:23+00:00",
   "reviews_all": 13128,
@@ -220887,6 +221634,15 @@
   "current_players": 52
  },
  {
+  "appid": 482400,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13308,
+  "positive_all": 12015,
+  "reviews_ko": 86,
+  "positive_ko": 68,
+  "current_players": 72
+ },
+ {
   "appid": 212680,
   "at": "2026-10-25T05:07:23+00:00",
   "reviews_all": 79050,
@@ -221031,6 +221787,15 @@
   "current_players": 315
  },
  {
+  "appid": 1144400,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 37689,
+  "positive_all": 37103,
+  "reviews_ko": 57,
+  "positive_ko": 54,
+  "current_players": 334
+ },
+ {
   "appid": 1386780,
   "at": "2026-10-25T05:07:23+00:00",
   "reviews_all": 1569,
@@ -221047,6 +221812,15 @@
   "reviews_ko": 13,
   "positive_ko": 8,
   "current_players": 107
+ },
+ {
+  "appid": 1386780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1584,
+  "positive_all": 1158,
+  "reviews_ko": 13,
+  "positive_ko": 8,
+  "current_players": 199
  },
  {
   "appid": 2399160,
@@ -221328,6 +222102,15 @@
   "current_players": 30
  },
  {
+  "appid": 866570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2371,
+  "positive_all": 2080,
+  "reviews_ko": 12,
+  "positive_ko": 12,
+  "current_players": 26
+ },
+ {
   "appid": 3583210,
   "at": "2026-10-25T17:03:33+00:00",
   "reviews_all": 1243,
@@ -221542,6 +222325,15 @@
   "reviews_ko": 118,
   "positive_ko": 34,
   "current_players": 100
+ },
+ {
+  "appid": 604540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6336,
+  "positive_all": 3044,
+  "reviews_ko": 118,
+  "positive_ko": 34,
+  "current_players": 118
  },
  {
   "appid": 3199650,
@@ -221866,6 +222658,15 @@
   "reviews_ko": 196,
   "positive_ko": 167,
   "current_players": 167
+ },
+ {
+  "appid": 1330000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4043,
+  "positive_all": 3396,
+  "reviews_ko": 196,
+  "positive_ko": 167,
+  "current_players": 123
  },
  {
   "appid": 858810,
@@ -222751,15 +223552,6 @@
  },
  {
   "appid": 602960,
-  "at": "2026-10-26T17:11:02+00:00",
-  "reviews_all": 90639,
-  "positive_all": 85178,
-  "reviews_ko": 553,
-  "positive_ko": 488,
-  "current_players": 3434
- },
- {
-  "appid": 602960,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 90676,
   "positive_all": 85201,
@@ -222982,6 +223774,15 @@
   "reviews_ko": 561,
   "positive_ko": 495,
   "current_players": 5781
+ },
+ {
+  "appid": 602960,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 92953,
+  "positive_all": 87030,
+  "reviews_ko": 561,
+  "positive_ko": 495,
+  "current_players": 9162
  },
  {
   "appid": 245390,
@@ -223435,15 +224236,6 @@
  },
  {
   "appid": 1737870,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 3696,
-  "positive_all": 3059,
-  "reviews_ko": 17,
-  "positive_ko": 15,
-  "current_players": 1099
- },
- {
-  "appid": 1737870,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 3705,
   "positive_all": 3068,
@@ -223666,6 +224458,15 @@
   "reviews_ko": 19,
   "positive_ko": 17,
   "current_players": 306
+ },
+ {
+  "appid": 1737870,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4974,
+  "positive_all": 4280,
+  "reviews_ko": 19,
+  "positive_ko": 17,
+  "current_players": 439
  },
  {
   "appid": 1566390,
@@ -224523,6 +225324,15 @@
   "current_players": 19
  },
  {
+  "appid": 2454960,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1663,
+  "positive_all": 1419,
+  "reviews_ko": 223,
+  "positive_ko": 187,
+  "current_players": 26
+ },
+ {
   "appid": 846470,
   "at": "2026-10-26T17:11:02+00:00",
   "reviews_all": 3470,
@@ -224947,15 +225757,6 @@
  },
  {
   "appid": 2315050,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 1174,
-  "positive_all": 534,
-  "reviews_ko": 65,
-  "positive_ko": 26,
-  "current_players": 1816
- },
- {
-  "appid": 2315050,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 1228,
   "positive_all": 546,
@@ -225178,6 +225979,15 @@
   "reviews_ko": 182,
   "positive_ko": 48,
   "current_players": 133
+ },
+ {
+  "appid": 2315050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3358,
+  "positive_all": 1410,
+  "reviews_ko": 182,
+  "positive_ko": 48,
+  "current_players": 222
  },
  {
   "appid": 2713000,
@@ -225628,6 +226438,15 @@
   "reviews_ko": 146,
   "positive_ko": 99,
   "current_players": 86
+ },
+ {
+  "appid": 867210,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13747,
+  "positive_all": 11764,
+  "reviews_ko": 146,
+  "positive_ko": 99,
+  "current_players": 197
  },
  {
   "appid": 2887580,
@@ -226107,6 +226926,15 @@
   "current_players": 46
  },
  {
+  "appid": 3195580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2161,
+  "positive_all": 2094,
+  "reviews_ko": 27,
+  "positive_ko": 26,
+  "current_players": 29
+ },
+ {
   "appid": 1901370,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 5366,
@@ -226494,13 +227322,13 @@
   "current_players": 169
  },
  {
-  "appid": 2101960,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 12313,
-  "positive_all": 10817,
-  "reviews_ko": 207,
-  "positive_ko": 174,
-  "current_players": 251
+  "appid": 1244090,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15993,
+  "positive_all": 14124,
+  "reviews_ko": 243,
+  "positive_ko": 163,
+  "current_players": 202
  },
  {
   "appid": 2101960,
@@ -226728,13 +227556,13 @@
   "current_players": 290
  },
  {
-  "appid": 1663850,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 10439,
-  "positive_all": 8890,
-  "reviews_ko": 101,
-  "positive_ko": 65,
-  "current_players": 138
+  "appid": 2101960,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12957,
+  "positive_all": 11358,
+  "reviews_ko": 210,
+  "positive_ko": 177,
+  "current_players": 463
  },
  {
   "appid": 1663850,
@@ -226960,6 +227788,15 @@
   "reviews_ko": 106,
   "positive_ko": 69,
   "current_players": 63
+ },
+ {
+  "appid": 1663850,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12064,
+  "positive_all": 10437,
+  "reviews_ko": 106,
+  "positive_ko": 69,
+  "current_players": 99
  },
  {
   "appid": 414700,
@@ -227457,6 +228294,15 @@
   "current_players": 180
  },
  {
+  "appid": 2828860,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 25506,
+  "positive_all": 17301,
+  "reviews_ko": 390,
+  "positive_ko": 247,
+  "current_players": 241
+ },
+ {
   "appid": 601430,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 31178,
@@ -227914,6 +228760,15 @@
   "reviews_ko": 422,
   "positive_ko": 399,
   "current_players": 275
+ },
+ {
+  "appid": 2073250,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6774,
+  "positive_all": 6379,
+  "reviews_ko": 423,
+  "positive_ko": 400,
+  "current_players": 249
  },
  {
   "appid": 1670870,
@@ -228943,15 +229798,6 @@
  },
  {
   "appid": 1989270,
-  "at": "2026-10-28T17:35:24+00:00",
-  "reviews_all": 34969,
-  "positive_all": 33790,
-  "reviews_ko": 323,
-  "positive_ko": 262,
-  "current_players": 355
- },
- {
-  "appid": 1989270,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 34989,
   "positive_all": 33810,
@@ -229174,6 +230020,15 @@
   "reviews_ko": 330,
   "positive_ko": 266,
   "current_players": 180
+ },
+ {
+  "appid": 1989270,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 36219,
+  "positive_all": 34967,
+  "reviews_ko": 331,
+  "positive_ko": 267,
+  "current_players": 178
  },
  {
   "appid": 2255370,
@@ -230275,15 +231130,6 @@
  },
  {
   "appid": 1395520,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 4191,
-  "positive_all": 3989,
-  "reviews_ko": 14,
-  "positive_ko": 11,
-  "current_players": 93
- },
- {
-  "appid": 1395520,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 4195,
   "positive_all": 3993,
@@ -230508,6 +231354,15 @@
   "current_players": 53
  },
  {
+  "appid": 1395520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4392,
+  "positive_all": 4179,
+  "reviews_ko": 21,
+  "positive_ko": 17,
+  "current_players": 48
+ },
+ {
   "appid": 2975950,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 3455,
@@ -230569,6 +231424,15 @@
   "reviews_ko": 11,
   "positive_ko": 7,
   "current_players": 157
+ },
+ {
+  "appid": 2975950,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3675,
+  "positive_all": 2789,
+  "reviews_ko": 11,
+  "positive_ko": 7,
+  "current_players": 172
  },
  {
   "appid": 304430,
@@ -230733,6 +231597,15 @@
   "current_players": 139
  },
  {
+  "appid": 304430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 76851,
+  "positive_all": 74531,
+  "reviews_ko": 1568,
+  "positive_ko": 1464,
+  "current_players": 178
+ },
+ {
   "appid": 3590290,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 1482,
@@ -230839,6 +231712,15 @@
   "reviews_ko": 44,
   "positive_ko": 42,
   "current_players": 24
+ },
+ {
+  "appid": 3590290,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1596,
+  "positive_all": 1464,
+  "reviews_ko": 44,
+  "positive_ko": 42,
+  "current_players": 34
  },
  {
   "appid": 692850,
@@ -231874,6 +232756,15 @@
   "reviews_ko": 107,
   "positive_ko": 101,
   "current_players": 9
+ },
+ {
+  "appid": 1376200,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4709,
+  "positive_all": 4275,
+  "reviews_ko": 107,
+  "positive_ko": 101,
+  "current_players": 14
  },
  {
   "appid": 872670,
@@ -233595,6 +234486,15 @@
   "current_players": 11
  },
  {
+  "appid": 1203630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7567,
+  "positive_all": 7035,
+  "reviews_ko": 229,
+  "positive_ko": 211,
+  "current_players": 11
+ },
+ {
   "appid": 541570,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 30283,
@@ -233944,6 +234844,15 @@
   "reviews_ko": 1499,
   "positive_ko": 1375,
   "current_players": 105
+ },
+ {
+  "appid": 470310,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9975,
+  "positive_all": 9307,
+  "reviews_ko": 1499,
+  "positive_ko": 1375,
+  "current_players": 101
  },
  {
   "appid": 3334660,
@@ -234927,6 +235836,15 @@
   "current_players": 64
  },
  {
+  "appid": 2179850,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4500,
+  "positive_all": 4320,
+  "reviews_ko": 92,
+  "positive_ko": 89,
+  "current_players": 71
+ },
+ {
   "appid": 4294490,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 3316,
@@ -235087,15 +236005,6 @@
   "reviews_ko": 45,
   "positive_ko": 24,
   "current_players": 465
- },
- {
-  "appid": 686810,
-  "at": "2026-11-06T17:10:53+00:00",
-  "reviews_all": 150329,
-  "positive_all": 122888,
-  "reviews_ko": 1017,
-  "positive_ko": 750,
-  "current_players": 2469
  },
  {
   "appid": 686810,
@@ -235321,6 +236230,15 @@
   "reviews_ko": 1021,
   "positive_ko": 752,
   "current_players": 2539
+ },
+ {
+  "appid": 686810,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 150743,
+  "positive_all": 123236,
+  "reviews_ko": 1021,
+  "positive_ko": 752,
+  "current_players": 2119
  },
  {
   "appid": 2669410,
@@ -235971,6 +236889,15 @@
   "current_players": 44
  },
  {
+  "appid": 1382070,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13842,
+  "positive_all": 13093,
+  "reviews_ko": 229,
+  "positive_ko": 219,
+  "current_players": 67
+ },
+ {
   "appid": 692890,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 24551,
@@ -236122,15 +237049,6 @@
   "reviews_ko": 322,
   "positive_ko": 294,
   "current_players": 175
- },
- {
-  "appid": 1608230,
-  "at": "2026-10-27T17:43:37+00:00",
-  "reviews_all": 10880,
-  "positive_all": 10120,
-  "reviews_ko": 296,
-  "positive_ko": 267,
-  "current_players": 50
  },
  {
   "appid": 1608230,
@@ -236356,6 +237274,15 @@
   "reviews_ko": 301,
   "positive_ko": 270,
   "current_players": 32
+ },
+ {
+  "appid": 1608230,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11125,
+  "positive_all": 10345,
+  "reviews_ko": 301,
+  "positive_ko": 270,
+  "current_players": 87
  },
  {
   "appid": 3690010,
@@ -237672,6 +238599,15 @@
   "current_players": 156
  },
  {
+  "appid": 2644610,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2728,
+  "positive_all": 2301,
+  "reviews_ko": 91,
+  "positive_ko": 69,
+  "current_players": 132
+ },
+ {
   "appid": 4643090,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 2917,
@@ -238131,6 +239067,15 @@
   "current_players": 1
  },
  {
+  "appid": 1257410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1598,
+  "positive_all": 1499,
+  "reviews_ko": 624,
+  "positive_ko": 599,
+  "current_players": 4
+ },
+ {
   "appid": 541300,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 6838,
@@ -238246,15 +239191,6 @@
   "reviews_ko": 79,
   "positive_ko": 63,
   "current_players": 31
- },
- {
-  "appid": 698670,
-  "at": "2026-11-01T17:39:32+00:00",
-  "reviews_all": 20215,
-  "positive_all": 15476,
-  "reviews_ko": 178,
-  "positive_ko": 109,
-  "current_players": 128
  },
  {
   "appid": 698670,
@@ -238480,6 +239416,15 @@
   "reviews_ko": 179,
   "positive_ko": 108,
   "current_players": 95
+ },
+ {
+  "appid": 698670,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 20599,
+  "positive_all": 15778,
+  "reviews_ko": 179,
+  "positive_ko": 108,
+  "current_players": 140
  },
  {
   "appid": 3060170,
@@ -239256,6 +240201,15 @@
   "current_players": 130
  },
  {
+  "appid": 247080,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 26631,
+  "positive_all": 25412,
+  "reviews_ko": 2247,
+  "positive_ko": 2158,
+  "current_players": 161
+ },
+ {
   "appid": 2793370,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 1153,
@@ -239353,15 +240307,6 @@
   "reviews_ko": 6,
   "positive_ko": 6,
   "current_players": 41
- },
- {
-  "appid": 431240,
-  "at": "2026-11-08T05:09:40+00:00",
-  "reviews_all": 76190,
-  "positive_all": 66470,
-  "reviews_ko": 194,
-  "positive_ko": 165,
-  "current_players": 1628
  },
  {
   "appid": 431240,
@@ -239587,6 +240532,15 @@
   "reviews_ko": 196,
   "positive_ko": 166,
   "current_players": 745
+ },
+ {
+  "appid": 431240,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 76488,
+  "positive_all": 66718,
+  "reviews_ko": 196,
+  "positive_ko": 166,
+  "current_players": 696
  },
  {
   "appid": 916840,
@@ -239902,6 +240856,15 @@
   "reviews_ko": 36,
   "positive_ko": 34,
   "current_players": 1
+ },
+ {
+  "appid": 2671230,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1527,
+  "positive_all": 1363,
+  "reviews_ko": 36,
+  "positive_ko": 34,
+  "current_players": 13
  },
  {
   "appid": 2698780,
@@ -241623,6 +242586,15 @@
   "current_players": 71
  },
  {
+  "appid": 553540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4735,
+  "positive_all": 3848,
+  "reviews_ko": 163,
+  "positive_ko": 124,
+  "current_players": 87
+ },
+ {
   "appid": 48000,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 62374,
@@ -242100,6 +243072,15 @@
   "current_players": 22
  },
  {
+  "appid": 851100,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15067,
+  "positive_all": 14659,
+  "reviews_ko": 813,
+  "positive_ko": 793,
+  "current_players": 28
+ },
+ {
   "appid": 2564520,
   "at": "2026-10-27T17:43:37+00:00",
   "reviews_all": 1018,
@@ -242533,15 +243514,6 @@
  },
  {
   "appid": 3569420,
-  "at": "2026-10-28T05:39:58+00:00",
-  "reviews_all": 1001,
-  "positive_all": 837,
-  "reviews_ko": 22,
-  "positive_ko": 19,
-  "current_players": 885
- },
- {
-  "appid": 3569420,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 1018,
   "positive_all": 848,
@@ -242764,6 +243736,15 @@
   "reviews_ko": 32,
   "positive_ko": 27,
   "current_players": 356
+ },
+ {
+  "appid": 3569420,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1857,
+  "positive_all": 1612,
+  "reviews_ko": 32,
+  "positive_ko": 27,
+  "current_players": 346
  },
  {
   "appid": 3115220,
@@ -244332,6 +245313,15 @@
   "current_players": 32
  },
  {
+  "appid": 3467710,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2094,
+  "positive_all": 1509,
+  "reviews_ko": 41,
+  "positive_ko": 22,
+  "current_players": 66
+ },
+ {
   "appid": 483980,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 6890,
@@ -244674,6 +245664,15 @@
   "current_players": 55
  },
  {
+  "appid": 2346410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1961,
+  "positive_all": 1699,
+  "reviews_ko": 34,
+  "positive_ko": 28,
+  "current_players": 29
+ },
+ {
   "appid": 992300,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 39406,
@@ -244980,6 +245979,15 @@
   "current_players": 119
  },
  {
+  "appid": 658850,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12987,
+  "positive_all": 12137,
+  "reviews_ko": 792,
+  "positive_ko": 735,
+  "current_players": 107
+ },
+ {
   "appid": 2427410,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 8892,
@@ -245097,6 +246105,15 @@
   "current_players": 229
  },
  {
+  "appid": 2427410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9072,
+  "positive_all": 5771,
+  "reviews_ko": 59,
+  "positive_ko": 45,
+  "current_players": 225
+ },
+ {
   "appid": 3027930,
   "at": "2026-10-28T05:39:58+00:00",
   "reviews_all": 3441,
@@ -245199,6 +246216,15 @@
   "appid": 3027930,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 3487,
+  "positive_all": 2965,
+  "reviews_ko": 422,
+  "positive_ko": 353,
+  "current_players": 29
+ },
+ {
+  "appid": 3027930,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3488,
   "positive_all": 2965,
   "reviews_ko": 422,
   "positive_ko": 353,
@@ -246123,6 +247149,15 @@
   "current_players": 20
  },
  {
+  "appid": 2272250,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2593,
+  "positive_all": 2114,
+  "reviews_ko": 7,
+  "positive_ko": 6,
+  "current_players": 36
+ },
+ {
   "appid": 1683150,
   "at": "2026-10-28T17:35:24+00:00",
   "reviews_all": 3670,
@@ -246202,6 +247237,15 @@
   "reviews_ko": 26,
   "positive_ko": 25,
   "current_players": 130
+ },
+ {
+  "appid": 842780,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2609,
+  "positive_all": 2339,
+  "reviews_ko": 26,
+  "positive_ko": 25,
+  "current_players": 119
  },
  {
   "appid": 2997980,
@@ -247507,6 +248551,15 @@
   "reviews_ko": 428,
   "positive_ko": 402,
   "current_players": 88
+ },
+ {
+  "appid": 990630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 21481,
+  "positive_all": 20935,
+  "reviews_ko": 428,
+  "positive_ko": 402,
+  "current_players": 77
  },
  {
   "appid": 2416100,
@@ -249264,6 +250317,15 @@
   "current_players": 260
  },
  {
+  "appid": 2776450,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2717,
+  "positive_all": 2187,
+  "reviews_ko": 22,
+  "positive_ko": 19,
+  "current_players": 255
+ },
+ {
   "appid": 2880730,
   "at": "2026-10-29T05:37:54+00:00",
   "reviews_all": 2650,
@@ -249325,6 +250387,15 @@
   "reviews_ko": 59,
   "positive_ko": 48,
   "current_players": 4
+ },
+ {
+  "appid": 2081400,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1446,
+  "positive_all": 1160,
+  "reviews_ko": 59,
+  "positive_ko": 48,
+  "current_players": 5
  },
  {
   "appid": 1549970,
@@ -249604,6 +250675,15 @@
   "reviews_ko": 419,
   "positive_ko": 378,
   "current_players": 26
+ },
+ {
+  "appid": 597760,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9667,
+  "positive_all": 9178,
+  "reviews_ko": 419,
+  "positive_ko": 378,
+  "current_players": 30
  },
  {
   "appid": 1562420,
@@ -250596,6 +251676,15 @@
   "current_players": 176
  },
  {
+  "appid": 967050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 42900,
+  "positive_all": 36878,
+  "reviews_ko": 593,
+  "positive_ko": 471,
+  "current_players": 171
+ },
+ {
   "appid": 2772990,
   "at": "2026-10-29T17:31:06+00:00",
   "reviews_all": 1304,
@@ -250702,6 +251791,15 @@
   "reviews_ko": 21,
   "positive_ko": 17,
   "current_players": 73
+ },
+ {
+  "appid": 2772990,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1373,
+  "positive_all": 1205,
+  "reviews_ko": 21,
+  "positive_ko": 17,
+  "current_players": 36
  },
  {
   "appid": 2523770,
@@ -251260,6 +252358,15 @@
   "reviews_ko": 288,
   "positive_ko": 261,
   "current_players": 488
+ },
+ {
+  "appid": 1588550,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 26705,
+  "positive_all": 25319,
+  "reviews_ko": 289,
+  "positive_ko": 261,
+  "current_players": 524
  },
  {
   "appid": 1875580,
@@ -252052,6 +253159,15 @@
   "reviews_ko": 25,
   "positive_ko": 19,
   "current_players": 50
+ },
+ {
+  "appid": 2380050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5527,
+  "positive_all": 4320,
+  "reviews_ko": 25,
+  "positive_ko": 19,
+  "current_players": 154
  },
  {
   "appid": 1380910,
@@ -254178,6 +255294,15 @@
   "current_players": 61
  },
  {
+  "appid": 2980270,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1228,
+  "positive_all": 1101,
+  "reviews_ko": 18,
+  "positive_ko": 16,
+  "current_players": 104
+ },
+ {
   "appid": 2405060,
   "at": "2026-10-31T05:30:19+00:00",
   "reviews_all": 1458,
@@ -254773,15 +255898,6 @@
  },
  {
   "appid": 2572040,
-  "at": "2026-11-09T17:07:22+00:00",
-  "reviews_all": 1713,
-  "positive_all": 1689,
-  "reviews_ko": 39,
-  "positive_ko": 39,
-  "current_players": 60
- },
- {
-  "appid": 2572040,
   "at": "2026-11-26T05:44:08+00:00",
   "reviews_all": 2023,
   "positive_all": 1995,
@@ -255004,6 +256120,15 @@
   "reviews_ko": 53,
   "positive_ko": 53,
   "current_players": 35
+ },
+ {
+  "appid": 2572040,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2269,
+  "positive_all": 2239,
+  "reviews_ko": 54,
+  "positive_ko": 54,
+  "current_players": 60
  },
  {
   "appid": 3054820,
@@ -255310,6 +256435,15 @@
   "reviews_ko": 96,
   "positive_ko": 61,
   "current_players": 361
+ },
+ {
+  "appid": 4731620,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4735,
+  "positive_all": 3946,
+  "reviews_ko": 96,
+  "positive_ko": 61,
+  "current_players": 484
  },
  {
   "appid": 1372280,
@@ -256032,6 +257166,15 @@
   "current_players": 34
  },
  {
+  "appid": 793460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7421,
+  "positive_all": 6578,
+  "reviews_ko": 262,
+  "positive_ko": 232,
+  "current_players": 54
+ },
+ {
   "appid": 858210,
   "at": "2026-10-31T05:30:19+00:00",
   "reviews_all": 14694,
@@ -256372,6 +257515,15 @@
   "reviews_ko": 532,
   "positive_ko": 360,
   "current_players": 622
+ },
+ {
+  "appid": 1465460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 19197,
+  "positive_all": 15533,
+  "reviews_ko": 532,
+  "positive_ko": 360,
+  "current_players": 945
  },
  {
   "appid": 813230,
@@ -256788,6 +257940,15 @@
   "current_players": 150
  },
  {
+  "appid": 1321440,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11348,
+  "positive_all": 10658,
+  "reviews_ko": 133,
+  "positive_ko": 122,
+  "current_players": 124
+ },
+ {
   "appid": 1295500,
   "at": "2026-11-01T05:32:54+00:00",
   "reviews_all": 6925,
@@ -257092,6 +258253,15 @@
   "reviews_ko": 244,
   "positive_ko": 207,
   "current_players": 276
+ },
+ {
+  "appid": 780290,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 16278,
+  "positive_all": 13309,
+  "reviews_ko": 244,
+  "positive_ko": 207,
+  "current_players": 227
  },
  {
   "appid": 489630,
@@ -258570,6 +259740,15 @@
   "current_players": 342
  },
  {
+  "appid": 2103140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 17184,
+  "positive_all": 15950,
+  "reviews_ko": 358,
+  "positive_ko": 351,
+  "current_players": 2279
+ },
+ {
   "appid": 356650,
   "at": "2026-11-01T05:32:54+00:00",
   "reviews_all": 5626,
@@ -259965,6 +261144,15 @@
   "current_players": 134
  },
  {
+  "appid": 1481170,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2033,
+  "positive_all": 1698,
+  "reviews_ko": 75,
+  "positive_ko": 61,
+  "current_players": 184
+ },
+ {
   "appid": 1324780,
   "at": "2026-11-02T05:53:50+00:00",
   "reviews_all": 15618,
@@ -261054,6 +262242,15 @@
   "current_players": 63
  },
  {
+  "appid": 1769830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1493,
+  "positive_all": 1294,
+  "reviews_ko": 61,
+  "positive_ko": 51,
+  "current_players": 27
+ },
+ {
   "appid": 2582320,
   "at": "2026-11-01T17:39:32+00:00",
   "reviews_all": 8831,
@@ -261619,6 +262816,15 @@
   "reviews_ko": 148,
   "positive_ko": 140,
   "current_players": 5679
+ },
+ {
+  "appid": 1799840,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 17386,
+  "positive_all": 16773,
+  "reviews_ko": 152,
+  "positive_ko": 144,
+  "current_players": 6377
  },
  {
   "appid": 3035570,
@@ -262539,6 +263745,15 @@
   "current_players": 426
  },
  {
+  "appid": 1127500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 24812,
+  "positive_all": 23887,
+  "reviews_ko": 974,
+  "positive_ko": 935,
+  "current_players": 541
+ },
+ {
   "appid": 2891020,
   "at": "2026-11-02T05:53:50+00:00",
   "reviews_all": 2027,
@@ -262843,6 +264058,15 @@
   "reviews_ko": 212,
   "positive_ko": 205,
   "current_players": 15
+ },
+ {
+  "appid": 1663220,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2857,
+  "positive_all": 2754,
+  "reviews_ko": 212,
+  "positive_ko": 205,
+  "current_players": 13
  },
  {
   "appid": 1433140,
@@ -263889,6 +265113,15 @@
   "current_players": 32
  },
  {
+  "appid": 914800,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 12739,
+  "positive_all": 12049,
+  "reviews_ko": 1003,
+  "positive_ko": 928,
+  "current_players": 29
+ },
+ {
   "appid": 287980,
   "at": "2026-11-02T05:53:50+00:00",
   "reviews_all": 16824,
@@ -264076,6 +265309,15 @@
   "reviews_ko": 34,
   "positive_ko": 24,
   "current_players": 36
+ },
+ {
+  "appid": 203350,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2113,
+  "positive_all": 1674,
+  "reviews_ko": 34,
+  "positive_ko": 24,
+  "current_players": 115
  },
  {
   "appid": 323470,
@@ -264895,6 +266137,15 @@
   "reviews_ko": 389,
   "positive_ko": 357,
   "current_players": 1246
+ },
+ {
+  "appid": 1167630,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 139801,
+  "positive_all": 134017,
+  "reviews_ko": 389,
+  "positive_ko": 357,
+  "current_players": 2962
  },
  {
   "appid": 1114150,
@@ -265849,6 +267100,15 @@
   "reviews_ko": 43,
   "positive_ko": 37,
   "current_players": 24
+ },
+ {
+  "appid": 3132930,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2476,
+  "positive_all": 2314,
+  "reviews_ko": 43,
+  "positive_ko": 37,
+  "current_players": 17
  },
  {
   "appid": 227100,
@@ -274167,6 +275427,15 @@
   "current_players": 24
  },
  {
+  "appid": 2814990,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1411,
+  "positive_all": 1151,
+  "reviews_ko": 12,
+  "positive_ko": 10,
+  "current_players": 20
+ },
+ {
   "appid": 3285500,
   "at": "2026-11-03T17:29:31+00:00",
   "reviews_all": 2173,
@@ -277020,6 +278289,15 @@
   "current_players": 24
  },
  {
+  "appid": 844590,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5667,
+  "positive_all": 5471,
+  "reviews_ko": 22,
+  "positive_ko": 21,
+  "current_players": 33
+ },
+ {
   "appid": 2451100,
   "at": "2026-11-04T05:24:36+00:00",
   "reviews_all": 1342,
@@ -278026,6 +279304,15 @@
   "reviews_ko": 222,
   "positive_ko": 219,
   "current_players": 34
+ },
+ {
+  "appid": 1927720,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9139,
+  "positive_all": 8970,
+  "reviews_ko": 222,
+  "positive_ko": 219,
+  "current_players": 29
  },
  {
   "appid": 1007040,
@@ -291601,15 +292888,6 @@
  },
  {
   "appid": 1498570,
-  "at": "2026-11-19T05:19:28+00:00",
-  "reviews_all": 9410,
-  "positive_all": 7877,
-  "reviews_ko": 483,
-  "positive_ko": 362,
-  "current_players": 260
- },
- {
-  "appid": 1498570,
   "at": "2026-11-19T17:19:57+00:00",
   "reviews_all": 9411,
   "positive_all": 7878,
@@ -291832,6 +293110,15 @@
   "reviews_ko": 486,
   "positive_ko": 364,
   "current_players": 270
+ },
+ {
+  "appid": 1498570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9489,
+  "positive_all": 7941,
+  "reviews_ko": 486,
+  "positive_ko": 364,
+  "current_players": 257
  },
  {
   "appid": 4227400,
@@ -315397,15 +316684,6 @@
  },
  {
   "appid": 1479730,
-  "at": "2026-11-21T05:39:33+00:00",
-  "reviews_all": 2630,
-  "positive_all": 2074,
-  "reviews_ko": 74,
-  "positive_ko": 41,
-  "current_players": 64
- },
- {
-  "appid": 1479730,
   "at": "2026-11-21T17:34:26+00:00",
   "reviews_all": 2631,
   "positive_all": 2075,
@@ -315628,6 +316906,15 @@
   "reviews_ko": 74,
   "positive_ko": 41,
   "current_players": 85
+ },
+ {
+  "appid": 1479730,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2653,
+  "positive_all": 2091,
+  "reviews_ko": 74,
+  "positive_ko": 41,
+  "current_players": 206
  },
  {
   "appid": 1227280,
@@ -351046,15 +352333,6 @@
  },
  {
   "appid": 703080,
-  "at": "2026-11-26T05:44:08+00:00",
-  "reviews_all": 98504,
-  "positive_all": 89585,
-  "reviews_ko": 1641,
-  "positive_ko": 1378,
-  "current_players": 1014
- },
- {
-  "appid": 703080,
   "at": "2026-11-26T17:45:02+00:00",
   "reviews_all": 98505,
   "positive_all": 89585,
@@ -351277,6 +352555,15 @@
   "reviews_ko": 1641,
   "positive_ko": 1378,
   "current_players": 982
+ },
+ {
+  "appid": 703080,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 98601,
+  "positive_all": 89674,
+  "reviews_ko": 1641,
+  "positive_ko": 1378,
+  "current_players": 1579
  },
  {
   "appid": 527430,
@@ -351628,6 +352915,15 @@
   "reviews_ko": 190,
   "positive_ko": 171,
   "current_players": 871
+ },
+ {
+  "appid": 2591280,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7219,
+  "positive_all": 6069,
+  "reviews_ko": 190,
+  "positive_ko": 171,
+  "current_players": 891
  },
  {
   "appid": 758870,
@@ -353134,15 +354430,6 @@
  },
  {
   "appid": 4078430,
-  "at": "2026-11-26T17:45:02+00:00",
-  "reviews_all": 12269,
-  "positive_all": 10871,
-  "reviews_ko": 46,
-  "positive_ko": 37,
-  "current_players": 1307
- },
- {
-  "appid": 4078430,
   "at": "2026-11-27T05:44:16+00:00",
   "reviews_all": 12389,
   "positive_all": 10987,
@@ -353365,6 +354652,15 @@
   "reviews_ko": 51,
   "positive_ko": 41,
   "current_players": 1763
+ },
+ {
+  "appid": 4078430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13444,
+  "positive_all": 11941,
+  "reviews_ko": 52,
+  "positive_ko": 42,
+  "current_players": 932
  },
  {
   "appid": 1301390,
@@ -356004,6 +357300,15 @@
   "current_players": 591
  },
  {
+  "appid": 1244460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 47532,
+  "positive_all": 42970,
+  "reviews_ko": 1060,
+  "positive_ko": 891,
+  "current_players": 569
+ },
+ {
   "appid": 1485590,
   "at": "2026-11-26T17:45:02+00:00",
   "reviews_all": 3864,
@@ -356182,15 +357487,6 @@
   "reviews_ko": 300,
   "positive_ko": 284,
   "current_players": 954
- },
- {
-  "appid": 1335830,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 8032,
-  "positive_all": 6386,
-  "reviews_ko": 269,
-  "positive_ko": 212,
-  "current_players": 60
  },
  {
   "appid": 1335830,
@@ -356416,6 +357712,15 @@
   "reviews_ko": 269,
   "positive_ko": 212,
   "current_players": 115
+ },
+ {
+  "appid": 1335830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8062,
+  "positive_all": 6408,
+  "reviews_ko": 269,
+  "positive_ko": 212,
+  "current_players": 202
  },
  {
   "appid": 2119830,
@@ -356697,6 +358002,15 @@
   "current_players": 780
  },
  {
+  "appid": 1602000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2909,
+  "positive_all": 2750,
+  "reviews_ko": 40,
+  "positive_ko": 35,
+  "current_players": 1102
+ },
+ {
   "appid": 801800,
   "at": "2026-11-27T05:44:16+00:00",
   "reviews_all": 6084,
@@ -356959,15 +358273,6 @@
  },
  {
   "appid": 3314580,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 1487,
-  "positive_all": 1440,
-  "reviews_ko": 27,
-  "positive_ko": 26,
-  "current_players": 543
- },
- {
-  "appid": 3314580,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 1497,
   "positive_all": 1450,
@@ -357190,6 +358495,15 @@
   "reviews_ko": 34,
   "positive_ko": 32,
   "current_players": 209
+ },
+ {
+  "appid": 3314580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1728,
+  "positive_all": 1663,
+  "reviews_ko": 34,
+  "positive_ko": 32,
+  "current_players": 187
  },
  {
   "appid": 960090,
@@ -357868,15 +359182,6 @@
  },
  {
   "appid": 20920,
-  "at": "2026-11-27T05:44:16+00:00",
-  "reviews_all": 91128,
-  "positive_all": 81880,
-  "reviews_ko": 786,
-  "positive_ko": 611,
-  "current_players": 186
- },
- {
-  "appid": 20920,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 91133,
   "positive_all": 81882,
@@ -358099,6 +359404,15 @@
   "reviews_ko": 786,
   "positive_ko": 611,
   "current_players": 218
+ },
+ {
+  "appid": 20920,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 91260,
+  "positive_all": 81987,
+  "reviews_ko": 786,
+  "positive_ko": 611,
+  "current_players": 534
  },
  {
   "appid": 5527800,
@@ -358477,6 +359791,15 @@
   "reviews_ko": 39,
   "positive_ko": 29,
   "current_players": 140
+ },
+ {
+  "appid": 2871520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1562,
+  "positive_all": 1281,
+  "reviews_ko": 39,
+  "positive_ko": 29,
+  "current_players": 151
  },
  {
   "appid": 3424610,
@@ -358920,6 +360243,15 @@
   "current_players": 41
  },
  {
+  "appid": 1242980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2630,
+  "positive_all": 2370,
+  "reviews_ko": 71,
+  "positive_ko": 66,
+  "current_players": 92
+ },
+ {
   "appid": 1113120,
   "at": "2026-11-27T17:42:37+00:00",
   "reviews_all": 18062,
@@ -359116,6 +360448,15 @@
   "reviews_ko": 638,
   "positive_ko": 444,
   "current_players": 248
+ },
+ {
+  "appid": 1113120,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 18149,
+  "positive_all": 14312,
+  "reviews_ko": 638,
+  "positive_ko": 444,
+  "current_players": 411
  },
  {
   "appid": 1593030,
@@ -359460,6 +360801,15 @@
   "current_players": 97
  },
  {
+  "appid": 973760,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 17583,
+  "positive_all": 15782,
+  "reviews_ko": 603,
+  "positive_ko": 538,
+  "current_players": 171
+ },
+ {
   "appid": 632470,
   "at": "2026-11-28T05:44:09+00:00",
   "reviews_all": 133144,
@@ -359674,6 +361024,15 @@
   "reviews_ko": 2084,
   "positive_ko": 1766,
   "current_players": 1058
+ },
+ {
+  "appid": 632470,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 133525,
+  "positive_all": 123566,
+  "reviews_ko": 2084,
+  "positive_ko": 1766,
+  "current_players": 1372
  },
  {
   "appid": 1874880,
@@ -360207,6 +361566,15 @@
   "current_players": 1990
  },
  {
+  "appid": 5228920,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2265,
+  "positive_all": 2026,
+  "reviews_ko": 184,
+  "positive_ko": 161,
+  "current_players": 2367
+ },
+ {
   "appid": 3155730,
   "at": "2026-11-29T05:44:16+00:00",
   "reviews_all": 1000,
@@ -360313,6 +361681,15 @@
   "reviews_ko": 64,
   "positive_ko": 41,
   "current_players": 39
+ },
+ {
+  "appid": 1161830,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2609,
+  "positive_all": 1858,
+  "reviews_ko": 64,
+  "positive_ko": 41,
+  "current_players": 40
  },
  {
   "appid": 320430,
@@ -360630,6 +362007,15 @@
   "current_players": 777
  },
  {
+  "appid": 3224600,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3618,
+  "positive_all": 3569,
+  "reviews_ko": 58,
+  "positive_ko": 56,
+  "current_players": 505
+ },
+ {
   "appid": 3562120,
   "at": "2026-11-30T23:42:49+00:00",
   "reviews_all": 9076,
@@ -360808,6 +362194,15 @@
   "reviews_ko": 281,
   "positive_ko": 273,
   "current_players": 179
+ },
+ {
+  "appid": 3562120,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9182,
+  "positive_all": 8882,
+  "reviews_ko": 281,
+  "positive_ko": 273,
+  "current_players": 272
  },
  {
   "appid": 2949320,
@@ -361123,6 +362518,15 @@
   "reviews_ko": 42,
   "positive_ko": 34,
   "current_players": 68
+ },
+ {
+  "appid": 2530980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1095,
+  "positive_all": 953,
+  "reviews_ko": 42,
+  "positive_ko": 34,
+  "current_players": 80
  },
  {
   "appid": 1253920,
@@ -361681,6 +363085,15 @@
   "reviews_ko": 159,
   "positive_ko": 141,
   "current_players": 7
+ },
+ {
+  "appid": 1747760,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3345,
+  "positive_all": 3077,
+  "reviews_ko": 159,
+  "positive_ko": 141,
+  "current_players": 14
  },
  {
   "appid": 3071240,
@@ -362529,6 +363942,15 @@
   "current_players": 1651
  },
  {
+  "appid": 3020510,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9657,
+  "positive_all": 8493,
+  "reviews_ko": 498,
+  "positive_ko": 474,
+  "current_players": 2762
+ },
+ {
   "appid": 4304900,
   "at": "2026-12-03T05:44:29+00:00",
   "reviews_all": 1059,
@@ -362815,6 +364237,15 @@
   "reviews_ko": 20,
   "positive_ko": 14,
   "current_players": 699
+ },
+ {
+  "appid": 3907790,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1453,
+  "positive_all": 1169,
+  "reviews_ko": 20,
+  "positive_ko": 14,
+  "current_players": 629
  },
  {
   "appid": 1778840,
@@ -363312,6 +364743,15 @@
   "current_players": 3333
  },
  {
+  "appid": 5279840,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4860,
+  "positive_all": 4745,
+  "reviews_ko": 159,
+  "positive_ko": 157,
+  "current_players": 3764
+ },
+ {
   "appid": 3010460,
   "at": "2026-12-03T17:44:40+00:00",
   "reviews_all": 1010,
@@ -363400,6 +364840,15 @@
   "reviews_ko": 221,
   "positive_ko": 192,
   "current_players": 11
+ },
+ {
+  "appid": 3010460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1020,
+  "positive_all": 881,
+  "reviews_ko": 221,
+  "positive_ko": 192,
+  "current_players": 16
  },
  {
   "appid": 2681030,
@@ -363600,6 +365049,15 @@
   "current_players": 252
  },
  {
+  "appid": 20900,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 88554,
+  "positive_all": 79227,
+  "reviews_ko": 691,
+  "positive_ko": 474,
+  "current_players": 627
+ },
+ {
   "appid": 207350,
   "at": "2026-12-03T17:44:40+00:00",
   "reviews_all": 3685,
@@ -363780,6 +365238,15 @@
   "current_players": 8483
  },
  {
+  "appid": 1752080,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4158,
+  "positive_all": 3083,
+  "reviews_ko": 61,
+  "positive_ko": 41,
+  "current_players": 9657
+ },
+ {
   "appid": 2054970,
   "at": "2026-12-04T05:44:21+00:00",
   "reviews_all": 122046,
@@ -363895,6 +365362,15 @@
   "reviews_ko": 3430,
   "positive_ko": 1955,
   "current_players": 3519
+ },
+ {
+  "appid": 2054970,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 122269,
+  "positive_all": 78040,
+  "reviews_ko": 3431,
+  "positive_ko": 1956,
+  "current_players": 4796
  },
  {
   "appid": 2638890,
@@ -364014,6 +365490,15 @@
   "current_players": 1213
  },
  {
+  "appid": 2638890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 35590,
+  "positive_all": 32390,
+  "reviews_ko": 1177,
+  "positive_ko": 1109,
+  "current_players": 1932
+ },
+ {
   "appid": 628070,
   "at": "2026-12-04T05:44:21+00:00",
   "reviews_all": 4159,
@@ -364120,6 +365605,15 @@
   "reviews_ko": 230,
   "positive_ko": 197,
   "current_players": 783
+ },
+ {
+  "appid": 628070,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4175,
+  "positive_all": 3858,
+  "reviews_ko": 230,
+  "positive_ko": 197,
+  "current_players": 880
  },
  {
   "appid": 3219030,
@@ -364239,6 +365733,15 @@
   "current_players": 2496
  },
  {
+  "appid": 3219030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9978,
+  "positive_all": 6868,
+  "reviews_ko": 197,
+  "positive_ko": 84,
+  "current_players": 4223
+ },
+ {
   "appid": 1812450,
   "at": "2026-12-04T05:44:21+00:00",
   "reviews_all": 22187,
@@ -364345,6 +365848,15 @@
   "reviews_ko": 328,
   "positive_ko": 248,
   "current_players": 2169
+ },
+ {
+  "appid": 1812450,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 22304,
+  "positive_all": 17917,
+  "reviews_ko": 328,
+  "positive_ko": 248,
+  "current_players": 3998
  },
  {
   "appid": 2421750,
@@ -364671,6 +366183,15 @@
   "current_players": 2530
  },
  {
+  "appid": 1366540,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 92653,
+  "positive_all": 90250,
+  "reviews_ko": 497,
+  "positive_ko": 490,
+  "current_players": 3188
+ },
+ {
   "appid": 2307350,
   "at": "2026-12-04T05:44:21+00:00",
   "reviews_all": 6370,
@@ -364840,6 +366361,15 @@
   "reviews_ko": 195,
   "positive_ko": 162,
   "current_players": 140
+ },
+ {
+  "appid": 2751000,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8058,
+  "positive_all": 6714,
+  "reviews_ko": 195,
+  "positive_ko": 162,
+  "current_players": 264
  },
  {
   "appid": 687800,
@@ -365047,6 +366577,15 @@
   "reviews_ko": 914,
   "positive_ko": 815,
   "current_players": 1884
+ },
+ {
+  "appid": 3405340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 108142,
+  "positive_all": 101769,
+  "reviews_ko": 914,
+  "positive_ko": 815,
+  "current_players": 2349
  },
  {
   "appid": 3098140,
@@ -365733,6 +367272,15 @@
   "current_players": 145
  },
  {
+  "appid": 2878420,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5539,
+  "positive_all": 4849,
+  "reviews_ko": 438,
+  "positive_ko": 380,
+  "current_players": 219
+ },
+ {
   "appid": 1082710,
   "at": "2026-12-04T05:44:21+00:00",
   "reviews_all": 6137,
@@ -365902,6 +367450,15 @@
   "reviews_ko": 27,
   "positive_ko": 25,
   "current_players": 254
+ },
+ {
+  "appid": 3846120,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4959,
+  "positive_all": 4787,
+  "reviews_ko": 27,
+  "positive_ko": 25,
+  "current_players": 232
  },
  {
   "appid": 2334170,
@@ -366246,6 +367803,15 @@
   "current_players": 552
  },
  {
+  "appid": 3669570,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3581,
+  "positive_all": 3196,
+  "reviews_ko": 48,
+  "positive_ko": 41,
+  "current_players": 921
+ },
+ {
   "appid": 1803400,
   "at": "2026-12-04T17:42:42+00:00",
   "reviews_all": 1744,
@@ -366379,6 +367945,15 @@
   "reviews_ko": 198,
   "positive_ko": 142,
   "current_players": 157
+ },
+ {
+  "appid": 327030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 15142,
+  "positive_all": 12898,
+  "reviews_ko": 198,
+  "positive_ko": 142,
+  "current_players": 179
  },
  {
   "appid": 3079210,
@@ -366516,6 +368091,15 @@
   "current_players": 139
  },
  {
+  "appid": 4369130,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1891,
+  "positive_all": 1730,
+  "reviews_ko": 13,
+  "positive_ko": 10,
+  "current_players": 211
+ },
+ {
   "appid": 2294660,
   "at": "2026-12-04T17:42:42+00:00",
   "reviews_all": 13159,
@@ -366559,6 +368143,15 @@
   "reviews_ko": 89,
   "positive_ko": 29,
   "current_players": 280
+ },
+ {
+  "appid": 2294660,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 13186,
+  "positive_all": 6689,
+  "reviews_ko": 89,
+  "positive_ko": 29,
+  "current_players": 423
  },
  {
   "appid": 3069120,
@@ -366649,6 +368242,15 @@
   "reviews_ko": 84,
   "positive_ko": 81,
   "current_players": 22
+ },
+ {
+  "appid": 3069120,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3618,
+  "positive_all": 3449,
+  "reviews_ko": 84,
+  "positive_ko": 81,
+  "current_players": 43
  },
  {
   "appid": 1018010,
@@ -366885,6 +368487,15 @@
   "current_players": 268
  },
  {
+  "appid": 493340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 72370,
+  "positive_all": 66091,
+  "reviews_ko": 2066,
+  "positive_ko": 1860,
+  "current_players": 382
+ },
+ {
   "appid": 1323470,
   "at": "2026-12-04T17:42:42+00:00",
   "reviews_all": 1147,
@@ -367092,6 +368703,15 @@
   "current_players": 15
  },
  {
+  "appid": 2976870,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1047,
+  "positive_all": 892,
+  "reviews_ko": 114,
+  "positive_ko": 99,
+  "current_players": 5
+ },
+ {
   "appid": 1018800,
   "at": "2026-12-04T17:42:42+00:00",
   "reviews_all": 4876,
@@ -367270,6 +368890,15 @@
   "reviews_ko": 10,
   "positive_ko": 5,
   "current_players": 237
+ },
+ {
+  "appid": 3710840,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1214,
+  "positive_all": 907,
+  "reviews_ko": 10,
+  "positive_ko": 5,
+  "current_players": 413
  },
  {
   "appid": 648350,
@@ -367830,6 +369459,15 @@
   "current_players": 18
  },
  {
+  "appid": 428660,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9705,
+  "positive_all": 8545,
+  "reviews_ko": 196,
+  "positive_ko": 162,
+  "current_players": 21
+ },
+ {
   "appid": 3167180,
   "at": "2026-12-05T17:38:44+00:00",
   "reviews_all": 2397,
@@ -367956,6 +369594,15 @@
   "current_players": 4
  },
  {
+  "appid": 2997230,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1295,
+  "positive_all": 1209,
+  "reviews_ko": 26,
+  "positive_ko": 19,
+  "current_players": 20
+ },
+ {
   "appid": 1920430,
   "at": "2026-12-06T05:37:27+00:00",
   "reviews_all": 3153,
@@ -368073,6 +369720,15 @@
   "current_players": 61
  },
  {
+  "appid": 1135910,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1226,
+  "positive_all": 840,
+  "reviews_ko": 27,
+  "positive_ko": 14,
+  "current_players": 112
+ },
+ {
   "appid": 5275590,
   "at": "2026-12-06T17:38:40+00:00",
   "reviews_all": 1023,
@@ -368134,6 +369790,15 @@
   "reviews_ko": 4,
   "positive_ko": 4,
   "current_players": 11045
+ },
+ {
+  "appid": 5275590,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2384,
+  "positive_all": 2300,
+  "reviews_ko": 4,
+  "positive_ko": 4,
+  "current_players": 10803
  },
  {
   "appid": 2100160,
@@ -368242,6 +369907,15 @@
   "reviews_ko": 14,
   "positive_ko": 8,
   "current_players": 30
+ },
+ {
+  "appid": 1120320,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2311,
+  "positive_all": 1645,
+  "reviews_ko": 14,
+  "positive_ko": 8,
+  "current_players": 67
  },
  {
   "appid": 333980,
@@ -368406,6 +370080,15 @@
   "current_players": 24
  },
  {
+  "appid": 2438680,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1012,
+  "positive_all": 881,
+  "reviews_ko": 33,
+  "positive_ko": 21,
+  "current_players": 21
+ },
+ {
   "appid": 1359980,
   "at": "2026-12-07T17:35:38+00:00",
   "reviews_all": 11513,
@@ -368514,6 +370197,15 @@
   "current_players": 15317
  },
  {
+  "appid": 1030300,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 442072,
+  "positive_all": 397448,
+  "reviews_ko": 7009,
+  "positive_ko": 5934,
+  "current_players": 24629
+ },
+ {
   "appid": 2870790,
   "at": "2026-12-08T05:25:02+00:00",
   "reviews_all": 1001,
@@ -368557,6 +370249,15 @@
   "reviews_ko": 22,
   "positive_ko": 21,
   "current_players": 3571
+ },
+ {
+  "appid": 2870790,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1313,
+  "positive_all": 1258,
+  "reviews_ko": 26,
+  "positive_ko": 25,
+  "current_players": 4245
  },
  {
   "appid": 367520,
@@ -368604,6 +370305,15 @@
   "current_players": 8313
  },
  {
+  "appid": 367520,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 572124,
+  "positive_all": 554460,
+  "reviews_ko": 12822,
+  "positive_ko": 12253,
+  "current_players": 12572
+ },
+ {
   "appid": 5152560,
   "at": "2026-12-08T05:25:02+00:00",
   "reviews_all": 1007,
@@ -368647,6 +370357,15 @@
   "reviews_ko": 57,
   "positive_ko": 52,
   "current_players": 4815
+ },
+ {
+  "appid": 5152560,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1375,
+  "positive_all": 1231,
+  "reviews_ko": 62,
+  "positive_ko": 55,
+  "current_players": 5533
  },
  {
   "appid": 505460,
@@ -368694,6 +370413,15 @@
   "current_players": 2039
  },
  {
+  "appid": 505460,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 53753,
+  "positive_all": 42736,
+  "reviews_ko": 286,
+  "positive_ko": 214,
+  "current_players": 3159
+ },
+ {
   "appid": 3271280,
   "at": "2026-12-08T05:25:02+00:00",
   "reviews_all": 2663,
@@ -368737,6 +370465,15 @@
   "reviews_ko": 35,
   "positive_ko": 33,
   "current_players": 685
+ },
+ {
+  "appid": 3271280,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2706,
+  "positive_all": 2553,
+  "reviews_ko": 35,
+  "positive_ko": 33,
+  "current_players": 643
  },
  {
   "appid": 2464530,
@@ -368829,6 +370566,15 @@
   "current_players": 410
  },
  {
+  "appid": 1069660,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8074,
+  "positive_all": 4902,
+  "reviews_ko": 108,
+  "positive_ko": 66,
+  "current_players": 507
+ },
+ {
   "appid": 885810,
   "at": "2026-12-08T05:25:02+00:00",
   "reviews_all": 4244,
@@ -368872,6 +370618,15 @@
   "reviews_ko": 428,
   "positive_ko": 407,
   "current_players": 11
+ },
+ {
+  "appid": 885810,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4249,
+  "positive_all": 4030,
+  "reviews_ko": 428,
+  "positive_ko": 407,
+  "current_players": 7
  },
  {
   "appid": 1694600,
@@ -369018,6 +370773,15 @@
   "current_players": 91
  },
  {
+  "appid": 1082430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 24694,
+  "positive_all": 24169,
+  "reviews_ko": 138,
+  "positive_ko": 129,
+  "current_players": 72
+ },
+ {
   "appid": 1299690,
   "at": "2026-12-08T05:25:02+00:00",
   "reviews_all": 1855,
@@ -369063,6 +370827,15 @@
   "current_players": 3570
  },
  {
+  "appid": 5427110,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1386,
+  "positive_all": 1160,
+  "reviews_ko": 33,
+  "positive_ko": 17,
+  "current_players": 6873
+ },
+ {
   "appid": 2543180,
   "at": "2026-12-08T17:32:41+00:00",
   "reviews_all": 4294,
@@ -369097,6 +370870,15 @@
   "reviews_ko": 95,
   "positive_ko": 89,
   "current_players": 19
+ },
+ {
+  "appid": 2543180,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4296,
+  "positive_all": 3724,
+  "reviews_ko": 95,
+  "positive_ko": 89,
+  "current_players": 32
  },
  {
   "appid": 2428980,
@@ -369142,6 +370924,15 @@
   "reviews_ko": 60,
   "positive_ko": 53,
   "current_players": 159
+ },
+ {
+  "appid": 1028310,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4582,
+  "positive_all": 4049,
+  "reviews_ko": 60,
+  "positive_ko": 53,
+  "current_players": 136
  },
  {
   "appid": 1116050,
@@ -369261,6 +371052,15 @@
   "current_players": 206
  },
  {
+  "appid": 1229240,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 8349,
+  "positive_all": 7384,
+  "reviews_ko": 307,
+  "positive_ko": 254,
+  "current_players": 260
+ },
+ {
   "appid": 1677310,
   "at": "2026-12-09T05:31:53+00:00",
   "reviews_all": 9219,
@@ -369288,6 +371088,15 @@
   "current_players": 74
  },
  {
+  "appid": 1677310,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 9228,
+  "positive_all": 8932,
+  "reviews_ko": 72,
+  "positive_ko": 60,
+  "current_players": 77
+ },
+ {
   "appid": 1166860,
   "at": "2026-12-09T05:31:53+00:00",
   "reviews_all": 5415,
@@ -369304,6 +371113,15 @@
   "reviews_ko": 53,
   "positive_ko": 37,
   "current_players": 276
+ },
+ {
+  "appid": 1166860,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5415,
+  "positive_all": 4978,
+  "reviews_ko": 53,
+  "positive_ko": 37,
+  "current_players": 295
  },
  {
   "appid": 718670,
@@ -369331,6 +371149,15 @@
   "reviews_ko": 241,
   "positive_ko": 193,
   "current_players": 181
+ },
+ {
+  "appid": 718670,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 14435,
+  "positive_all": 11542,
+  "reviews_ko": 241,
+  "positive_ko": 193,
+  "current_players": 193
  },
  {
   "appid": 245620,
@@ -369378,6 +371205,15 @@
   "current_players": 30
  },
  {
+  "appid": 1263240,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 3572,
+  "positive_all": 3455,
+  "reviews_ko": 20,
+  "positive_ko": 19,
+  "current_players": 41
+ },
+ {
   "appid": 1325890,
   "at": "2026-12-09T05:31:53+00:00",
   "reviews_all": 1042,
@@ -369405,6 +371241,15 @@
   "current_players": 948
  },
  {
+  "appid": 2753900,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 11027,
+  "positive_all": 9804,
+  "reviews_ko": 204,
+  "positive_ko": 184,
+  "current_players": 1581
+ },
+ {
   "appid": 3215050,
   "at": "2026-12-09T17:31:43+00:00",
   "reviews_all": 2620,
@@ -369421,6 +371266,15 @@
   "reviews_ko": 17,
   "positive_ko": 9,
   "current_players": 565
+ },
+ {
+  "appid": 3215050,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2630,
+  "positive_all": 1504,
+  "reviews_ko": 17,
+  "positive_ko": 9,
+  "current_players": 940
  },
  {
   "appid": 3265060,
@@ -369495,6 +371349,15 @@
   "current_players": 164
  },
  {
+  "appid": 3845070,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1307,
+  "positive_all": 1133,
+  "reviews_ko": 73,
+  "positive_ko": 56,
+  "current_players": 271
+ },
+ {
   "appid": 745880,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 4551,
@@ -369502,6 +371365,15 @@
   "reviews_ko": 125,
   "positive_ko": 120,
   "current_players": 3
+ },
+ {
+  "appid": 745880,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4551,
+  "positive_all": 4477,
+  "reviews_ko": 125,
+  "positive_ko": 120,
+  "current_players": 11
  },
  {
   "appid": 1079160,
@@ -369513,6 +371385,15 @@
   "current_players": 2
  },
  {
+  "appid": 1079160,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1085,
+  "positive_all": 1053,
+  "reviews_ko": 45,
+  "positive_ko": 44,
+  "current_players": 4
+ },
+ {
   "appid": 1566410,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 1843,
@@ -369520,6 +371401,15 @@
   "reviews_ko": 98,
   "positive_ko": 92,
   "current_players": 6
+ },
+ {
+  "appid": 1566410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1844,
+  "positive_all": 1802,
+  "reviews_ko": 98,
+  "positive_ko": 92,
+  "current_players": 12
  },
  {
   "appid": 1140150,
@@ -369531,6 +371421,15 @@
   "current_players": 93
  },
  {
+  "appid": 1140150,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 2219,
+  "positive_all": 2062,
+  "reviews_ko": 235,
+  "positive_ko": 218,
+  "current_players": 140
+ },
+ {
   "appid": 2400340,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 1241,
@@ -369538,6 +371437,15 @@
   "reviews_ko": 36,
   "positive_ko": 30,
   "current_players": 8
+ },
+ {
+  "appid": 2400340,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1242,
+  "positive_all": 1153,
+  "reviews_ko": 36,
+  "positive_ko": 30,
+  "current_players": 5
  },
  {
   "appid": 1128860,
@@ -369549,6 +371457,15 @@
   "current_players": 49
  },
  {
+  "appid": 1128860,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 7559,
+  "positive_all": 4536,
+  "reviews_ko": 65,
+  "positive_ko": 36,
+  "current_players": 111
+ },
+ {
   "appid": 937580,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 1664,
@@ -369556,6 +371473,15 @@
   "reviews_ko": 103,
   "positive_ko": 98,
   "current_players": 14
+ },
+ {
+  "appid": 937580,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1665,
+  "positive_all": 1630,
+  "reviews_ko": 104,
+  "positive_ko": 99,
+  "current_players": 22
  },
  {
   "appid": 244450,
@@ -369567,6 +371493,15 @@
   "current_players": 472
  },
  {
+  "appid": 244450,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 46913,
+  "positive_all": 42812,
+  "reviews_ko": 237,
+  "positive_ko": 201,
+  "current_players": 896
+ },
+ {
   "appid": 1970030,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 1329,
@@ -369576,6 +371511,15 @@
   "current_players": 25
  },
  {
+  "appid": 1970030,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1331,
+  "positive_all": 1288,
+  "reviews_ko": 68,
+  "positive_ko": 66,
+  "current_players": 29
+ },
+ {
   "appid": 1118240,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 6015,
@@ -369583,6 +371527,15 @@
   "reviews_ko": 5,
   "positive_ko": 1,
   "current_players": 41
+ },
+ {
+  "appid": 1118240,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 6017,
+  "positive_all": 5222,
+  "reviews_ko": 5,
+  "positive_ko": 1,
+  "current_players": 84
  },
  {
   "appid": 1490610,
@@ -369603,6 +371556,15 @@
   "current_players": 27
  },
  {
+  "appid": 1100140,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1735,
+  "positive_all": 1707,
+  "reviews_ko": 73,
+  "positive_ko": 72,
+  "current_players": 34
+ },
+ {
   "appid": 3020,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 4673,
@@ -369610,6 +371572,15 @@
   "reviews_ko": 35,
   "positive_ko": 25,
   "current_players": 21
+ },
+ {
+  "appid": 3020,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4673,
+  "positive_all": 3757,
+  "reviews_ko": 35,
+  "positive_ko": 25,
+  "current_players": 46
  },
  {
   "appid": 25900,
@@ -369648,6 +371619,15 @@
   "current_players": 13
  },
  {
+  "appid": 21980,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5204,
+  "positive_all": 4531,
+  "reviews_ko": 55,
+  "positive_ko": 41,
+  "current_players": 45
+ },
+ {
   "appid": 1839810,
   "at": "2026-12-10T05:29:03+00:00",
   "reviews_all": 1556,
@@ -369664,5 +371644,50 @@
   "reviews_ko": 13,
   "positive_ko": 12,
   "current_players": 2
+ },
+ {
+  "appid": 931500,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1845,
+  "positive_all": 1712,
+  "reviews_ko": 38,
+  "positive_ko": 37,
+  "current_players": 31
+ },
+ {
+  "appid": 408410,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 4287,
+  "positive_all": 3911,
+  "reviews_ko": 126,
+  "positive_ko": 113,
+  "current_players": 13
+ },
+ {
+  "appid": 1135300,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 5613,
+  "positive_all": 3493,
+  "reviews_ko": 173,
+  "positive_ko": 78,
+  "current_players": 53
+ },
+ {
+  "appid": 2695430,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 1466,
+  "positive_all": 1216,
+  "reviews_ko": 14,
+  "positive_ko": 7,
+  "current_players": 6
+ },
+ {
+  "appid": 232890,
+  "at": "2026-12-10T17:27:49+00:00",
+  "reviews_all": 18230,
+  "positive_all": 13217,
+  "reviews_ko": 37,
+  "positive_ko": 15,
+  "current_players": 406
  }
 ]
