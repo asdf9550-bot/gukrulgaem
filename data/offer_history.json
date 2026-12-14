@@ -58750,5 +58750,101 @@
   "price_krw": 21200,
   "price_original": 21200,
   "currency": "KRW"
+ },
+ {
+  "appid": 3768760,
+  "store_id": "microsoft",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 79000,
+  "price_original": 79000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 3768760,
+  "store_id": "microsoft",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 88000,
+  "price_original": 88000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 681280,
+  "store_id": "microsoft",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 26000,
+  "price_original": 26000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 999220,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 6400,
+  "price_original": 6400,
+  "currency": "KRW"
+ },
+ {
+  "appid": 999220,
+  "store_id": "epic",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 30000,
+  "price_original": 30000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 2748340,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 22500,
+  "price_original": 22500,
+  "currency": "KRW"
+ },
+ {
+  "appid": 57300,
+  "store_id": "epic",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 5000,
+  "price_original": 5000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 400080,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 3870,
+  "price_original": 3870,
+  "currency": "KRW"
+ },
+ {
+  "appid": 893850,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 11550,
+  "price_original": 11550,
+  "currency": "KRW"
+ },
+ {
+  "appid": 239200,
+  "store_id": "epic",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 4000,
+  "price_original": 4000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 239200,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 4300,
+  "price_original": 4300,
+  "currency": "KRW"
+ },
+ {
+  "appid": 2181720,
+  "store_id": "steam",
+  "at": "2026-12-14T17:38:22+00:00",
+  "price_krw": 5600,
+  "price_original": 5600,
+  "currency": "KRW"
  }
 ]
