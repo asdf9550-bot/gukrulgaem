@@ -19,6 +19,25 @@
   "decided_at": null
  },
  {
+  "id": "directg:cfbd552a-6bc4-4c47-a7f0-19b0c75e584e",
+  "store_id": "directg",
+  "product_id": "cfbd552a-6bc4-4c47-a7f0-19b0c75e584e",
+  "product_url": "https://directg.net/game/game_view.html?product_id=cfbd552a-6bc4-4c47-a7f0-19b0c75e584e",
+  "title_raw": "플래닛 코스터 2",
+  "edition": "standard",
+  "price": 24800,
+  "candidates": [
+   {
+    "appid": 3219030,
+    "name": "플래닛 주 2",
+    "score": 0.67
+   }
+  ],
+  "status": "pending",
+  "appid": null,
+  "decided_at": null
+ },
+ {
   "id": "directg:6a9cfb6d-f755-478b-ab21-22186bd499d7",
   "store_id": "directg",
   "product_id": "6a9cfb6d-f755-478b-ab21-22186bd499d7",
