@@ -64398,5 +64398,109 @@
   "price_krw": 5360,
   "price_original": 5360,
   "currency": "KRW"
+ },
+ {
+  "appid": 3768760,
+  "store_id": "microsoft",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 39500,
+  "price_original": 39500,
+  "currency": "KRW"
+ },
+ {
+  "appid": 3768760,
+  "store_id": "microsoft",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 88000,
+  "price_original": 88000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 4435490,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 56000,
+  "price_original": 56000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 4435490,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 80000,
+  "price_original": 80000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 233450,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 3300,
+  "price_original": 3300,
+  "currency": "KRW"
+ },
+ {
+  "appid": 233450,
+  "store_id": "epic",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 33000,
+  "price_original": 33000,
+  "currency": "KRW"
+ },
+ {
+  "appid": 666150,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 21700,
+  "price_original": 21700,
+  "currency": "KRW"
+ },
+ {
+  "appid": 666150,
+  "store_id": "epic",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 22500,
+  "price_original": 22500,
+  "currency": "KRW"
+ },
+ {
+  "appid": 397540,
+  "store_id": "epic",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 6490,
+  "price_original": 6490,
+  "currency": "KRW"
+ },
+ {
+  "appid": 397540,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 6490,
+  "price_original": 6490,
+  "currency": "KRW"
+ },
+ {
+  "appid": 2798330,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 21160,
+  "price_original": 21160,
+  "currency": "KRW"
+ },
+ {
+  "appid": 2373990,
+  "store_id": "steam",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 32200,
+  "price_original": 32200,
+  "currency": "KRW"
+ },
+ {
+  "appid": 2373990,
+  "store_id": "microsoft",
+  "at": "2026-12-23T05:40:52+00:00",
+  "price_krw": 36800,
+  "price_original": 36800,
+  "currency": "KRW"
  }
 ]
